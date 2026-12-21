@@ -1,0 +1,17 @@
+{
+ "slug": "kscl-hsgqg-2026-2027-swlights",
+ "title": "Bật tắt đèn",
+ "code": "SWLIGHTS",
+ "label": "A",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "swlights",
+ "points": [1.05, 1.75, 1.75, 1.05, 1.4],
+ "constraints": {
+  "variables": {
+   "t": {"min": 1, "max": 50000, "display": "1 ≤ t ≤ 50 000"},
+   "n": {"min": 1, "max": 100000, "display": "1 ≤ n ≤ 10⁵, tổng n ≤ 10⁵"},
+   "m": {"min": 0, "max": 200000, "display": "0 ≤ m ≤ 2·10⁵, tổng m ≤ 2·10⁵"}
+  }
+ }
+}

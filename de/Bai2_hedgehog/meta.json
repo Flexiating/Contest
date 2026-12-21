@@ -1,0 +1,17 @@
+{
+ "slug": "kscl-hsgqg-2026-2027-hedgehog",
+ "title": "Nhím - Táo - Lê",
+ "code": "HEDGEHOG",
+ "label": "B",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "points": [0.7, 1.05, 1.4, 1.75, 2.1],
+ "constraints": {
+  "variables": {
+   "N": {"min": 1, "max": 90000, "display": "1 ≤ N ≤ 9·10⁴"},
+   "X": {"min": 1, "max": 90000, "display": "1 ≤ Xᵢ, Yᵢ ≤ N"},
+   "T": {"min": 1, "max": 2, "display": "1 ≤ Tᵢ ≤ 2"}
+  }
+ }
+}

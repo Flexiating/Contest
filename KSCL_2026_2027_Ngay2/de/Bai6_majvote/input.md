@@ -1,0 +1,2 @@
+- Dòng đầu chứa ba số nguyên $N, M, MOD$ $(1 \le N \le 4000,\ 1 \le M \le 1000,\ 2 \le MOD \le 10^9 + 7$, $MOD$ là số nguyên tố$)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ là một xâu gồm $M$ kí tự $0$ hoặc $1$; kí tự thứ $j$ là ý kiến của bạn thứ $i$ về địa điểm $j$.

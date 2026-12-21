@@ -1,0 +1,17 @@
+{
+ "slug": "kscl-hsgqg-2026-2027-confer",
+ "title": "Hội nghị",
+ "code": "CONFER",
+ "label": "B",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "confer",
+ "points": [0.35, 1.75, 1.75, 1.4, 1.75],
+ "constraints": {
+  "variables": {
+   "t": {"min": 1, "max": 50000, "display": "1 ≤ t ≤ 50 000"},
+   "n": {"min": 2, "max": 100000, "display": "2 ≤ n ≤ 100 000, n chẵn, tổng n ≤ 100 000"},
+   "l": {"min": 1, "max": 1000000000, "display": "1 ≤ lᵢ < rᵢ ≤ 10⁹"}
+  }
+ }
+}

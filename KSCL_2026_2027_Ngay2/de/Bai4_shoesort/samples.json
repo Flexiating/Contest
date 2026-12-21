@@ -1,0 +1,4 @@
+[
+  {"test": 1, "explanation": "An có thể làm hàng giày ngăn nắp bằng $4$ lần đổi chỗ: đổi $1$ và $-1$, rồi $1$ và $-2$, rồi $-1$ và $-2$, cuối cùng $2$ và $-2$, được $[-2, 2, -1, 1]$. Không thể làm với ít hơn $4$ lần."},
+  {"test": 2, "explanation": "Đổi hai chiếc ở vị trí $2$ và $3$ được $[-2, 2, -2, 2, -2, 2]$, nên đáp án là $1$."}
+]

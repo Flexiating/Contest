@@ -1,0 +1,17 @@
+{
+ "slug": "kscl-hsgqg-2026-2027-majvote",
+ "title": "Đa số phiếu",
+ "code": "MAJVOTE",
+ "label": "C",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "points": [0.6, 0.6, 2.1, 2.7],
+ "constraints": {
+  "variables": {
+   "N": {"min": 1, "max": 4000, "display": "1 ≤ N ≤ 4000"},
+   "M": {"min": 1, "max": 1000, "display": "1 ≤ M ≤ 1000"},
+   "MOD": {"min": 2, "max": 1000000007, "display": "2 ≤ MOD ≤ 10⁹ + 7, MOD nguyên tố"}
+  }
+ }
+}

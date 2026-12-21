@@ -1,0 +1,16 @@
+{
+ "slug": "kscl-hsgqg-2026-2027-shoesort",
+ "title": "Sắp xếp giày",
+ "code": "SHOESORT",
+ "label": "A",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "points": [1.05, 1.4, 1.05, 1.4, 2.1],
+ "constraints": {
+  "variables": {
+   "N": {"min": 1, "max": 100000, "display": "1 ≤ N ≤ 10⁵"},
+   "A": {"min": -100000, "max": 100000, "display": "Aᵢ ≠ 0, 1 ≤ |Aᵢ| ≤ N"}
+  }
+ }
+}

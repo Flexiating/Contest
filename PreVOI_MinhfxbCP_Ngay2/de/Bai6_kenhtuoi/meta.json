@@ -1,0 +1,64 @@
+{
+ "slug": "prevoi-minhfxbcp-n2-kenhtuoi",
+ "title": "Kênh tưới",
+ "code": "KENHTUOI",
+ "label": "C",
+ "bai": 6,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "total": 6,
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000,
+    "display": "1 ≤ N ≤ 10^5"
+   },
+   "a_v": {
+    "min": -1000000000,
+    "max": 1000000000,
+    "display": "|a_v| ≤ 10^9"
+   },
+   "w_v": {
+    "min": 1,
+    "max": 1000,
+    "display": "1 ≤ w_v ≤ 1000"
+   },
+   "d_v": {
+    "min": 0,
+    "max": 1000,
+    "display": "0 ≤ d_v ≤ 1000"
+   }
+  }
+ },
+ "points": [
+  0.6,
+  1.2,
+  1.2,
+  1.5,
+  1.5
+ ],
+ "subtasks": [
+  {
+   "percent": 10,
+   "text": "$N \\le 7$."
+  },
+  {
+   "percent": 20,
+   "text": "$N \\le 2000$."
+  },
+  {
+   "percent": 20,
+   "text": "$p_v = v - 1$ với mọi $2 \\le v \\le N$."
+  },
+  {
+   "percent": 25,
+   "text": "$w_v = 1$ với mọi $1 \\le v \\le N$."
+  },
+  {
+   "percent": 25,
+   "text": "Không có ràng buộc gì thêm."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+[
+ {
+  "test": 1,
+  "explanation": "Trong $10$ cặp trạm chỉ có hai cặp không phát sóng được. Đường đi giữa trạm $3$ và trạm $4$ chỉ cùng hoạt động từ thời điểm $4$ đến $6$; đường đi giữa trạm $3$ và trạm $5$ chỉ cùng hoạt động từ $4$ đến $5$. Cả hai đều ngắn hơn $K = 3$. Đáp án là $10 - 2 = 8$."
+ },
+ {
+  "test": 2,
+  "explanation": "Cặp $(2, 3)$ không phát sóng được vì hai đường truyền chỉ cùng hoạt động từ thời điểm $2$ đến $3$. Năm cặp còn lại đều phát sóng được; ví dụ cặp $(2, 4)$ phát từ thời điểm $1$ đến $3$."
+ }
+]

@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên $N, K$ $(1 \le N \le 10^5,\ 1 \le K \le 10^9)$.
+- Dòng thứ $i$ trong $N - 1$ dòng tiếp theo chứa bốn số nguyên $u_i, v_i, l_i, r_i$ $(1 \le u_i, v_i \le N,\ u_i \ne v_i,\ 0 \le l_i < r_i \le 10^9)$ mô tả đường truyền thứ $i$.

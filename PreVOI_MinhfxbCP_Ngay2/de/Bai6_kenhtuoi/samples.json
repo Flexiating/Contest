@@ -1,0 +1,10 @@
+[
+ {
+  "test": 1,
+  "explanation": "Một phương án tối ưu: đắp hồ $1$ từ $5$ lên $7$ (tốn $2 \\times 2 = 4$), giữ nguyên hồ $2$ ở độ cao $6$ và hồ $3$ ở độ cao $3$, đào hồ $4$ từ $7$ xuống $6$ (tốn $1 \\times 3 = 3$). Khi đó $h_1 = 7 \\ge h_2 + 1$, $h_1 = 7 \\ge h_3 + 1$ và $h_2 = 6 \\ge h_4 + 0$. Tổng chi phí là $7$."
+ },
+ {
+  "test": 2,
+  "explanation": "Nước đã chảy được qua cả hai con kênh nên không phải cải tạo hồ nào."
+ }
+]

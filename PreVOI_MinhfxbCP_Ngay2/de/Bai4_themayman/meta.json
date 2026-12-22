@@ -1,0 +1,59 @@
+{
+ "slug": "prevoi-minhfxbcp-n2-themayman",
+ "title": "Thẻ may mắn",
+ "code": "THEMAYMAN",
+ "label": "A",
+ "bai": 4,
+ "time_limit_ms": 1500,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "total": 7,
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 200000,
+    "display": "1 ≤ N ≤ 2·10^5"
+   },
+   "K": {
+    "min": 2,
+    "max": 1000000000,
+    "display": "2 ≤ K ≤ 10^9"
+   },
+   "a_i": {
+    "min": 1,
+    "max": 1000000,
+    "display": "1 ≤ a_i ≤ 10^6"
+   }
+  }
+ },
+ "points": [
+  1.05,
+  1.4,
+  1.4,
+  1.4,
+  1.75
+ ],
+ "subtasks": [
+  {
+   "percent": 15,
+   "text": "$N \\le 200$ và $a_i \\le 50$ với mọi $i$."
+  },
+  {
+   "percent": 20,
+   "text": "$N \\le 5000$."
+  },
+  {
+   "percent": 20,
+   "text": "$a_i \\le 10$ với mọi $i$."
+  },
+  {
+   "percent": 20,
+   "text": "$K = 2$."
+  },
+  {
+   "percent": 25,
+   "text": "Không có ràng buộc gì thêm."
+  }
+ ]
+}

@@ -7,6 +7,7 @@
 | `KSCL_2026_2027_Ngay1` | KSCL HSGQG 2026-2027, ngày thi thứ nhất | SWLIGHTS, HEDGEHOG, AMUSEPARK |
 | `KSCL_2026_2027_Ngay2` | KSCL HSGQG 2026-2027, ngày thi thứ hai | SHOESORT, CONFER, MAJVOTE |
 | `PreVOI_HTT` | Đề thi thử lần 3 HSG quốc gia 2026-2027 (22/12/2026) | TASK, MAP, DISTANCE |
+| `PreVOI_MinhfxbCP_Ngay2` | PreVOI MinhfxbCP ngày 2 (đề do AI soạn) | THEMAYMAN, PHATSONG, KENHTUOI |
 
 Mỗi ngày thi có:
 
@@ -15,3 +16,5 @@ Mỗi ngày thi có:
 - `tools/`: `make_pdf.mjs` in đề ra PDF, `make_sql.py` đưa đề và test lên trang web.
 
 Sinh lại test của một bài: `python3 gen_tests.py tests` trong thư mục của bài, rồi chạy lời giải chính để có file `.out`.
+
+`PreVOI_MinhfxbCP_Ngay2` có thêm code mẫu cho từng subtask (`sub1.cpp` tới `sub4.cpp`; subtask 5 là lời giải chính `<TEN>.cpp`), code chậm (`cham*`) và `HUONG_DAN.md` giải thích cách làm từng subtask.

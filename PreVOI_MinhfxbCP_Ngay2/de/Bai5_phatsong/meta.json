@@ -1,0 +1,59 @@
+{
+ "slug": "prevoi-minhfxbcp-n2-phatsong",
+ "title": "Phát sóng trực tiếp",
+ "code": "PHATSONG",
+ "label": "B",
+ "bai": 5,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "total": 7,
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000,
+    "display": "1 ≤ N ≤ 10^5"
+   },
+   "K": {
+    "min": 1,
+    "max": 1000000000,
+    "display": "1 ≤ K ≤ 10^9"
+   },
+   "r_i": {
+    "min": 1,
+    "max": 1000000000,
+    "display": "0 ≤ l_i < r_i ≤ 10^9"
+   }
+  }
+ },
+ "points": [
+  1.05,
+  1.4,
+  1.4,
+  1.4,
+  1.75
+ ],
+ "subtasks": [
+  {
+   "percent": 15,
+   "text": "$N \\le 300$."
+  },
+  {
+   "percent": 20,
+   "text": "$N \\le 5000$."
+  },
+  {
+   "percent": 20,
+   "text": "$u_i = i$ và $v_i = i + 1$ với mọi $1 \\le i \\le N - 1$."
+  },
+  {
+   "percent": 20,
+   "text": "$r_i \\le 20$ với mọi $i$."
+  },
+  {
+   "percent": 25,
+   "text": "Không có ràng buộc gì thêm."
+  }
+ ]
+}

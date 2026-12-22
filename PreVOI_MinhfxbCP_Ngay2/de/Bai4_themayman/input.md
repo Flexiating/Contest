@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên $N, K$ $(1 \le N \le 2 \times 10^5,\ 2 \le K \le 10^9)$.
+- Dòng thứ hai chứa $N$ số nguyên $a_1, a_2, \ldots, a_N$ $(1 \le a_i \le 10^6)$.

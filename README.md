@@ -6,6 +6,7 @@
 |---|---|---|
 | `KSCL_2026_2027_Ngay1` | KSCL HSGQG 2026-2027, ngày thi thứ nhất | SWLIGHTS, HEDGEHOG, AMUSEPARK |
 | `KSCL_2026_2027_Ngay2` | KSCL HSGQG 2026-2027, ngày thi thứ hai | SHOESORT, CONFER, MAJVOTE |
+| `PreVOI_HTT` | Đề thi thử lần 3 HSG quốc gia 2026-2027 (22/12/2026) | TASK, MAP, DISTANCE |
 
 Mỗi ngày thi có:
 

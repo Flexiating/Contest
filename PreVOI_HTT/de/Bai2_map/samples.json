@@ -1,0 +1,4 @@
+[
+  {"test": 1, "explanation": "Hình chữ nhật chung lớn nhất là khối $3 \\times 4$ gồm ba dòng `ange`, `plep`, `apes`, nằm ở hàng $2$ đến $4$, cột $3$ đến $6$ trong cả hai bảng. Diện tích lớn nhất là $3 \\times 4 = 12$."},
+  {"test": 13, "explanation": "Xâu `acbc` nằm ở cột $1$ đến $4$ của bảng $A$ và cột $2$ đến $5$ của bảng $B$, diện tích là $4$."}
+]

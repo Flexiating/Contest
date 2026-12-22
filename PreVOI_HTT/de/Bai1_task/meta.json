@@ -1,0 +1,9 @@
+{
+ "slug": "prevoi-htt-task", "title": "Xử lí công việc", "code": "TASK", "label": "A",
+ "time_limit_ms": 2000, "memory_limit_mb": 256, "checker": "tokens",
+ "points": [0.6, 1.2, 1.2, 1.5, 1.5],
+ "constraints": {"variables": {
+   "n": {"min": 1, "max": 100000, "display": "1 ≤ n ≤ 10⁵, n·k ≤ 10⁶"},
+   "k": {"min": 1, "max": 100, "display": "1 ≤ k ≤ min(n, 100)"},
+   "a": {"min": 1, "max": 1000000000, "display": "1 ≤ aᵢ, bᵢ ≤ 10⁹"}}}
+}

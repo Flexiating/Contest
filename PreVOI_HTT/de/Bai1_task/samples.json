@@ -1,0 +1,5 @@
+[
+  {"test": 6, "explanation": "Chia $6$ tác vụ thành $3$ lô liên tiếp là $[1, 2], [3, 4], [5, 6]$. Chi phí thuê nhỏ nhất bằng $(4 + 2) + (3 + 3) + (1 + 7) = 20$."},
+  {"test": 7, "explanation": "Chia $6$ tác vụ thành $3$ lô liên tiếp là $[1], [2, 3, 4], [5, 6]$. Chi phí thuê nhỏ nhất bằng $(8 + 3) + (3 + 9) + (7 + 7) = 37$."},
+  {"test": 1, "explanation": "Có $2$ cách chia $4$ tác vụ thành $2$ lô đạt chi phí thuê nhỏ nhất là $8$: $[1], [2, 3, 4]$ hoặc $[1, 2, 3], [4]$."}
+]

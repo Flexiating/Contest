@@ -1,0 +1,9 @@
+{
+ "slug": "prevoi-htt-distance", "title": "Distance", "code": "DISTANCE", "label": "C",
+ "time_limit_ms": 1000, "memory_limit_mb": 256, "checker": "tokens",
+ "points": [1.4, 1.4, 1.75, 2.45],
+ "constraints": {"variables": {
+   "N": {"min": 1, "max": 200000, "display": "1 ≤ N ≤ 2·10⁵"},
+   "T": {"min": 1, "max": 100000, "display": "1 ≤ T ≤ 10⁵"},
+   "x": {"min": -1000000000, "max": 1000000000, "display": "|x|, |y| ≤ 10⁹"}}}
+}

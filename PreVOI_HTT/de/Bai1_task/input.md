@@ -1,0 +1,3 @@
+- Dòng 1 chứa hai số nguyên dương $n, k$ $(n \le 10^5,\ k \le \min(n, 100),\ n \times k \le 10^6)$: số tác vụ và số lô.
+- Dòng 2 chứa $n$ số nguyên dương $a_1, a_2, \ldots, a_n$ $(a_i \le 10^9)$.
+- Dòng 3 chứa $n$ số nguyên dương $b_1, b_2, \ldots, b_n$ $(b_i \le 10^9)$.

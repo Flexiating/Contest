@@ -1,0 +1,4 @@
+- Dòng đầu tiên chứa số nguyên $N$ $(1 \le N \le 10^5)$.
+- Tiếp theo là $N$ dòng, mỗi dòng chứa hai số nguyên $x_i$ và $y_i$ $(|x_i|, |y_i| \le 500)$.
+- Dòng tiếp theo chứa số nguyên $M$ là số thao tác truy vấn $(1 \le M \le 3 \times 10^5)$.
+- Tiếp theo là $M$ dòng, mỗi dòng mô tả một trong 4 truy vấn trên $(|nx|, |ny| \le 500)$.

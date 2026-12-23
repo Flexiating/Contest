@@ -1,0 +1,29 @@
+{
+ "slug": "prevoi-co-thu-n1-lottery",
+ "title": "Lottery",
+ "code": "LOTTERY",
+ "label": "C",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 1024,
+ "checker": "tokens",
+ "points": [
+  1.75,
+  1.75,
+  1.75,
+  1.75
+ ],
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 4000,
+    "display": "1 ≤ N ≤ 4000"
+   },
+   "M": {
+    "min": 0,
+    "max": 100000,
+    "display": "0 ≤ M ≤ 10^5"
+   }
+  }
+ }
+}

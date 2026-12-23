@@ -1,0 +1,2 @@
+- Dòng đầu tiên chứa số nguyên $n$ $(1 \le n \le 10^5)$.
+- Dòng thứ hai chứa $n$ số nguyên $a_i$ $(1 \le a_i \le 10^9)$.

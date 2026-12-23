@@ -1,0 +1,2 @@
+- Dòng đầu tiên chứa hai số nguyên $N$ và $M$ $(1 \le N \le 4000,\ 0 \le M \le 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng mô tả một cặp số có thể đứng cạnh nhau. Dữ liệu đảm bảo không có cặp số nào xuất hiện quá một lần trong dữ liệu.

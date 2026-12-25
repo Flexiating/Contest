@@ -7,6 +7,10 @@ Test lay tu <bai>/tests/subK/NN.inp|.out (sinh bang gen_tests.py cua tung bai).
 """
 import json, sys, pathlib
 
+# python3 -I khong tu them thu muc nao vao sys.path.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "tools"))
+from judge_sql import tests, write_tests
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = pathlib.Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
 BAI = ["Bai4_shoesort", "Bai5_confer", "Bai6_majvote"]
@@ -19,14 +23,6 @@ SRC = "kscl-hsgqg"
 def dq(text, tag):
     assert f"${tag}$" not in text
     return f"${tag}${text}${tag}$"
-
-def tests(bai):
-    out = []
-    for f in sorted((ROOT / bai / "tests").glob("sub*/*.inp")):
-        out.append((int(f.stem), int(f.parent.name[3:]), f.read_text(), f.with_suffix(".out").read_text()))
-    out.sort()
-    assert [t[0] for t in out] == list(range(1, 51)), bai
-    return out
 
 NOTE = "Lời giải đã đối chiếu với lời giải trâu; test sinh bằng gen_tests.py và chạy chéo các subtask."
 PERM = "Đề do quản trị viên của đội cung cấp để tổ chức kỳ thi nội bộ."
@@ -43,7 +39,7 @@ sql = ["do $setup$", "declare v_src uuid; v_p uuid; v_c uuid;", "begin",
 for i, b in enumerate(BAI):
     d = ROOT / "de" / b; m = json.loads((d / "meta.json").read_text())
     samples = []
-    ts = {t[0]: t for t in tests(b)}
+    ts = {t[0]: t for t in tests(ROOT, b)}
     for s in json.loads((d / "samples.json").read_text()):
         t = ts[s["test"]]; samples.append({"input": t[2], "output": t[3], "explanation": s["explanation"]})
     sql += [
@@ -67,7 +63,7 @@ sql += ["end", "$setup$;"]
 upd = ["do $upd$", "begin"]
 for b in BAI:
     d = ROOT / "de" / b; m = json.loads((d / "meta.json").read_text())
-    ts = {t[0]: t for t in tests(b)}
+    ts = {t[0]: t for t in tests(ROOT, b)}
     samples = [{"input": ts[s["test"]][2], "output": ts[s["test"]][3], "explanation": s["explanation"]} for s in json.loads((d / "samples.json").read_text())]
     upd += [f"update public.problem_statements st set body_md = {dq((d / 'body.md').read_text().strip(), 'b')}, input_md = {dq((d / 'input.md').read_text().strip(), 'b')},",
             f"  output_md = {dq((d / 'output.md').read_text().strip(), 'b')}, notes_md = {dq((d / 'notes.md').read_text().strip(), 'b')},",
@@ -77,37 +73,4 @@ for b in BAI:
 upd += ["end", "$upd$;"]
 (OUT / "01b_statements.sql").write_text("\n".join(upd) + "\n")
 
-LIMIT = 1_900_000
-n = 1
-for b in BAI:
-    slug = json.loads((ROOT / "de" / b / "meta.json").read_text())["slug"]
-    samples = {s["test"] for s in json.loads((ROOT / "de" / b / "samples.json").read_text())}
-    chunk, size = [], 0
-    def flush():
-        global n
-        if not chunk: return
-        n += 1
-        rows = ",\n".join(f"({pos}, {sub}, {'true' if pos in samples else 'false'}, '{inp}', '{out}')" for pos, sub, inp, out in chunk)
-        (OUT / f"{n:02d}_tests_{b}.sql").write_text(
-            "insert into public.judge_tests (problem_id, position, subtask, is_sample, input, output)\n"
-            f"select p.id, v.position, v.subtask::smallint, v.is_sample, v.input, v.output from public.problems p,\n(values {rows}) as v(position, subtask, is_sample, input, output)\n"
-            f"where p.slug = '{slug}';\n")
-        chunk.clear()
-    for pos, sub, inp, out in tests(b):
-        assert "'" not in inp + out
-        if len(inp) + len(out) > LIMIT:  # qua lon cho mot lenh: chen phan dau, roi noi tung phan bang update
-            flush(); size = 0
-            parts = [("input", inp[i:i + LIMIT]) for i in range(0, len(inp), LIMIT)] + [("output", out[i:i + LIMIT]) for i in range(0, len(out), LIMIT)]
-            n += 1
-            (OUT / f"{n:02d}_tests_{b}.sql").write_text(
-                "insert into public.judge_tests (problem_id, position, subtask, is_sample, input, output)\n"
-                f"select p.id, {pos}, {sub}, {'true' if pos in samples else 'false'}, '{parts[0][1]}', '' from public.problems p where p.slug = '{slug}';\n")
-            for col, piece in parts[1:]:
-                n += 1
-                (OUT / f"{n:02d}_tests_{b}.sql").write_text(
-                    f"update public.judge_tests t set {col} = t.{col} || '{piece}' from public.problems p where t.problem_id = p.id and p.slug = '{slug}' and t.position = {pos};\n")
-            continue
-        if size + len(inp) + len(out) > LIMIT: flush(); size = 0
-        chunk.append((pos, sub, inp, out)); size += len(inp) + len(out)
-    flush()
-print("files:", sorted(p.name for p in OUT.iterdir()))
+write_tests(ROOT, OUT, BAI)

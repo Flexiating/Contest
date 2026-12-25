@@ -17,6 +17,8 @@ Mỗi ngày thi có:
 - `BaiK_<ten>/`: lời giải chính (`<TEN>.cpp`), lời giải trâu (`trau*`), lời giải sai để thử test (`sai*`), checker nếu bài có nhiều đáp án, `gen_tests.py` và thư mục `tests/subK/NN.inp|out`;
 - `tools/`: `make_pdf.mjs` in đề ra PDF, `make_sql.py` đưa đề và test lên trang web.
 
+Thư mục `tools/` ở gốc repo chứa phần dùng chung (`judge_sql.py`, `markdown.mjs`), nên phải chạy các script trên trong repo đầy đủ, không tách riêng một thư mục kỳ thi.
+
 Sinh lại test của một bài: `python3 gen_tests.py tests` trong thư mục của bài, rồi chạy lời giải chính để có file `.out`.
 
 `PreVOI_MinhfxbCP_Ngay2` có thêm code mẫu cho từng subtask (`sub1.cpp` tới `sub4.cpp`; subtask 5 là lời giải chính `<TEN>.cpp`), code chậm (`cham*`) và `HUONG_DAN.md` giải thích cách làm từng subtask.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên $n$ $(2 \le n \le 2000)$ là số quầy đồ ăn.
+- Tiếp theo là $n$ dòng, mỗi dòng chứa một xâu ký tự viết thường, không rỗng, độ dài $< 20$, biểu thị loại món tại quầy tương ứng. Dữ liệu bảo đảm tổng số loại món khác nhau nằm trong khoảng từ $2$ đến $50$.

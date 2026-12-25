@@ -1,0 +1,31 @@
+{
+ "slug": "prevoi-lql-n5-drone",
+ "title": "Hệ thống điều hướng Drone",
+ "code": "DRONE",
+ "label": "B",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 1024,
+ "checker": "tokens",
+ "points": [
+  1.4,
+  1.05,
+  1.05,
+  1.05,
+  1.05,
+  1.4
+ ],
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 2000,
+    "display": "1 ≤ N ≤ 2000"
+   },
+   "M": {
+    "min": 1,
+    "max": 2000,
+    "display": "1 ≤ M ≤ 2000"
+   }
+  }
+ }
+}

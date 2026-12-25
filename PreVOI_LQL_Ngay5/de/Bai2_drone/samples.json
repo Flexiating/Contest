@@ -1,0 +1,10 @@
+[
+ {
+  "test": 18,
+  "explanation": "Bốn chuỗi an toàn là bốn chuỗi gồm đúng một lệnh: lên, xuống, trái, phải."
+ },
+ {
+  "test": 11,
+  "explanation": "Mỗi chuỗi một lệnh đều an toàn ($4$ chuỗi). Chuỗi hai lệnh an toàn khi có một lệnh dọc và một lệnh ngang: $2 \\cdot 2 \\cdot 2 = 8$ chuỗi. Tổng cộng $12$."
+ }
+]

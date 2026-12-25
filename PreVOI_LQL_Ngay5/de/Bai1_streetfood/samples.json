@@ -1,0 +1,6 @@
+[
+ {
+  "test": 1,
+  "explanation": "Có năm loại món: pho, bun, tra, banhmi, xoi. Chọn các quầy từ $6$ đến $10$ (tra, bun, xoi, banhmi, pho), coi như hai đoạn kề nhau, được tổng độ dài $5$. Có năm loại nên không thể ít hơn $5$ quầy."
+ }
+]

@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên dương $N$ và $M$ $(1 \le N, M \le 2000)$.
+- $N$ dòng tiếp theo, mỗi dòng gồm $M$ ký tự `0` hoặc `1`, viết liền nhau.

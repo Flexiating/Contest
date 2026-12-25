@@ -1,0 +1,35 @@
+{
+ "slug": "prevoi-lql-n5-isasignal",
+ "title": "Điều chỉnh cường độ",
+ "code": "ISASIGNAL",
+ "label": "C",
+ "time_limit_ms": 5000,
+ "memory_limit_mb": 1024,
+ "checker": "tokens",
+ "points": [
+  1.2,
+  1.2,
+  1.2,
+  1.2,
+  1.2
+ ],
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 300000,
+    "display": "2 ≤ n ≤ 3·10^5"
+   },
+   "b_i": {
+    "min": 1,
+    "max": 1000000000000000,
+    "display": "1 ≤ b_i ≤ 10^15"
+   },
+   "d_i": {
+    "min": 0,
+    "max": 1000000000,
+    "display": "0 ≤ d_i ≤ 10^9"
+   }
+  }
+ }
+}

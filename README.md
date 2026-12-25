@@ -9,6 +9,7 @@
 | `PreVOI_HTT` | Đề thi thử lần 3 HSG quốc gia 2026-2027 (22/12/2026) | TASK, MAP, DISTANCE |
 | `PreVOI_MinhfxbCP_Ngay2` | PreVOI MinhfxbCP ngày 2 (đề do AI soạn) | THEMAYMAN, PHATSONG, KENHTUOI |
 | `PREVOI_CoThu_Ngay1` | PREVOI cô Thu, ngày 1 | EVENSUB, SIMULATION, LOTTERY |
+| `PreVOI_LQL_Ngay5` | PREVOI LQL ngày 5 | STREETFOOD, DRONE, ISASIGNAL |
 
 Mỗi ngày thi có:
 

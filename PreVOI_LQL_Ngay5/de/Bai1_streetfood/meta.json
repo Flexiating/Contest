@@ -1,0 +1,25 @@
+{
+ "slug": "prevoi-lql-n5-streetfood",
+ "title": "Lễ hội Ẩm thực Đường phố",
+ "code": "STREETFOOD",
+ "label": "A",
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 1024,
+ "checker": "tokens",
+ "points": [
+  1.4,
+  1.4,
+  1.4,
+  1.4,
+  1.4
+ ],
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 2000,
+    "display": "2 ≤ n ≤ 2000"
+   }
+  }
+ }
+}

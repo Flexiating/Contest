@@ -28,7 +28,7 @@ def tests(bai):
     assert [t[0] for t in out] == list(range(1, 51)), bai
     return out
 
-NOTE = "Đề, test và lời giải do AI (Claude) soạn. Lời giải đã đối chiếu với lời giải trâu; test sinh bằng gen_tests.py và chạy chéo các subtask."
+NOTE = "Lời giải đã đối chiếu với lời giải trâu; test sinh bằng gen_tests.py và chạy chéo các subtask."
 sql = ["do $setup$", "declare v_src uuid; v_p uuid; v_c uuid;", "begin",
        f"select id into v_src from public.problem_sources where slug = '{SRC}';", "if v_src is null then raise exception 'missing source'; end if;",
        "insert into public.play_contests (slug, title, description, starts_at, ends_at, status, penalty_minutes, allow_hints, feedback_mode, kind, code_scoring, max_submissions, is_rated)",

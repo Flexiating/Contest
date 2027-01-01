@@ -13,4 +13,4 @@ Contest trên site: slug `prevoi-lql-ngay-5`. Giờ thi ghi trong `tools/make_sq
 - `de/PREVOI_LQL_Ngay5.pdf`: đề. Đề gốc dùng file `.INP/.OUT`; trên site bài làm đọc stdin, in stdout.
 - Bài 3: site giới hạn 4 MB mỗi file và 64 MB mỗi bài, nên test n = 3·10⁵ dùng số nhỏ, test số lớn (b tới 10¹⁵) dùng n tới 10⁵.
 - Máy chấm của site cấp tối đa 500 MB cho mỗi lần chạy, dù đề ghi 1 GB.
-- Đề do quản trị viên của đội cung cấp. Test và lời giải do AI (Claude) soạn.
+- Đề do quản trị viên của đội cung cấp.

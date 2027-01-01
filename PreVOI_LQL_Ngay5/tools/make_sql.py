@@ -24,7 +24,7 @@ def dq(text, tag):
     assert f"${tag}$" not in text
     return f"${tag}${text}${tag}$"
 
-NOTE = "Test và lời giải do AI (Claude) soạn. Lời giải đã đối chiếu với lời giải trâu; test sinh bằng gen_tests.py và chạy chéo các subtask."
+NOTE = "Lời giải đã đối chiếu với lời giải trâu; test sinh bằng gen_tests.py và chạy chéo các subtask."
 PERM = "Đề do quản trị viên của đội cung cấp để tổ chức kỳ thi nội bộ."
 sql = ["do $setup$", "declare v_src uuid; v_p uuid; v_c uuid;", "begin",
        "insert into public.problem_sources (slug, name, source_type, country, attribution_requirements, redistribution_policy, notes)",

@@ -6,4 +6,4 @@ Bài C. Kênh tưới (KENHTUOI): 2 giây, 256 MB, 6 điểm.
 
 Mỗi bài được nộp tối đa 10 lần; lần nộp bị lỗi máy chấm không tính. Điểm tính theo subtask: một subtask chỉ được điểm khi đúng mọi test của nó. Mỗi bài có 50 test. Đọc dữ liệu từ bàn phím (stdin), in kết quả ra màn hình (stdout), không dùng file.
 
-Đề, test và lời giải do AI (Claude) soạn; lời giải đã được đối chiếu với lời giải trâu.
+Lời giải đã được đối chiếu với lời giải trâu.

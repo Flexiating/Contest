@@ -2,7 +2,7 @@
 
 Mỗi bài có 5 subtask. Trong thư mục của bài, `sub1.cpp` tới `sub4.cpp` là code mẫu cho subtask 1 đến 4, `<TEN>.cpp` là lời giải đầy đủ (subtask 5). Mọi code đều có chú thích.
 
-Đề, test và lời giải do AI (Claude) soạn. Ý tưởng có thể trùng với các bài đã có ở nơi khác.
+Ý tưởng có thể trùng với các bài đã có ở nơi khác.
 
 ## Bài 4. Thẻ may mắn (THEMAYMAN)
 

@@ -8,11 +8,6 @@
  "memory_limit_mb": 256,
  "checker": "tokens",
  "constraints": {
-  "variables": {
-   "|S|": {
-    "min": 1,
-    "max": 100000
-   }
-  }
+  "variables": {}
  }
 }

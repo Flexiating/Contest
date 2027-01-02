@@ -1,0 +1,2 @@
+- Dòng đầu chứa $m, n$ $(1 \le m, n \le 1000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $n$ kí tự: `#` là ô có kiện hàng, `.` là ô trống, `R` là ô robot đang chiếm. Các ô `R` tạo thành một hình chữ nhật.

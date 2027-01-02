@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M, C$ $(2 \le N \le 10\,000;\ 1 \le M \le 500;\ 1 \le C \le 1000)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $x_i$ $(1 \le x_i \le 1000)$.

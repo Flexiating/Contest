@@ -1,0 +1,12 @@
+[
+ {
+  "input": "4\n1 1\n2 2 3\n0\n0\n",
+  "output": "2\n",
+  "explanation": "Một robot đi $0 \\to 1 \\to 2$, một robot ở lồng $3$."
+ },
+ {
+  "input": "7\n2 3 4\n1 0\n1 0\n0\n0\n0\n1 1\n",
+  "output": "4\n",
+  "explanation": "Các đường $6 \\to 1 \\to 0 \\to 3$, $2$, $4$, $5$."
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2025-dt-quantrac",
+ "title": "Trạm quan trắc",
+ "code": "QUANTRAC",
+ "label": "Bài 1",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 2000
+   },
+   "K": {
+    "min": 1,
+    "max": 10
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, K$ $(1 \le N \le 2000;\ 1 \le K \le 10)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $x_i, g_i, r_i$ $(|x_i| \le 10^9;\ 1 \le g_i \le 10^9;\ 1 \le r_i \le 10^6)$.

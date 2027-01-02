@@ -1,0 +1,3 @@
+- Dòng đầu chứa $X, Y, Z$ $(1 \le X, Y, Z \le 1000;\ X \cdot Y \cdot (Z + 1) \le 4 \cdot 10^6)$.
+- Dòng thứ hai chứa $x_s, y_s, z_s, x_d, y_d, z_d$: ô xuất phát và ô đích. Hai ô này đều trống.
+- $X \cdot Y$ dòng tiếp theo, mỗi dòng là một xâu $Z$ kí tự, `1` là ô bị chặn, `0` là ô trống. Các dòng lần lượt ứng với $(x, y) = (0, 0), (0, 1), \ldots, (0, Y - 1), (1, 0), \ldots$

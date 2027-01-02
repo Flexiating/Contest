@@ -1,0 +1,2 @@
+- Dòng đầu ghi số lượng chữ số trong xâu.
+- Dòng thứ hai ghi số nguyên tố lớn nhất, hoặc $0$ nếu không có.

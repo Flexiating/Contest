@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-dong-nai-2025-dt-trochoi",
+ "title": "Trò chơi kẹo",
+ "code": "TROCHOI",
+ "label": "Bài 4",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 10000
+   },
+   "M": {
+    "min": 1,
+    "max": 500
+   },
+   "C": {
+    "min": 1,
+    "max": 1000
+   }
+  }
+ }
+}

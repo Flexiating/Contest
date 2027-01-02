@@ -1,0 +1,3 @@
+- Dòng đầu chứa $m, n, T$ $(1 \le m, n \le 500;\ 1 \le T \le m \cdot n)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $n$ nhiệt độ, là các số nguyên từ $0$ tới $10^9$.
+- $m$ dòng cuối, mỗi dòng chứa $n$ số $0$ hoặc $1$; số $1$ ứng với phòng được đánh dấu.

@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_N$ $(1 \le a_i \le 10^6)$.
+- $M$ dòng cuối, mỗi dòng chứa một yêu cầu $(1 \le u, v \le N;\ 1 \le k \le 10^6)$.

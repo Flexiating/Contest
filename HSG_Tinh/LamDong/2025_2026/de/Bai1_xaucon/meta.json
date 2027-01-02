@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-lam-dong-2026-xaucon",
+ "title": "Xâu con",
+ "code": "XAUCON",
+ "label": "Bài 1",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

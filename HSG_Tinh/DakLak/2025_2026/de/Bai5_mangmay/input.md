@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ n - 1 \le m \le 2 \cdot 10^5)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u_k, v_k, c_k$ $(1 \le u_k, v_k \le n;\ u_k \ne v_k;\ 1 \le c_k \le 10^6)$.

@@ -1,0 +1,5 @@
+- Dòng đầu chứa $m, n, k$ $(1 \le m, n \le 10^5;\ 1 \le k \le 500)$.
+- Dòng thứ hai chứa $x_1, x_2, \ldots, x_m$.
+- Dòng thứ ba chứa $y_1, y_2, \ldots, y_n$.
+- Dòng thứ tư chứa $k$ số $s$ của các câu hỏi.
+- Mọi số trong ba dòng cuối có giá trị tuyệt đối không quá $10^9$.

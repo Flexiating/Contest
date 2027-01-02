@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n01\nzzzzzz\n001\ncucucucute\n",
+  "output": "4\n2\n",
+  "explanation": "Bộ đầu: $(p, q)$ có thể là (`z`, `zzzzz`), (`zz`, `zzzz`), (`zzzz`, `zz`), (`zzzzz`, `z`). Cặp (`zzz`, `zzz`) không được vì $p = q$."
+ }
+]

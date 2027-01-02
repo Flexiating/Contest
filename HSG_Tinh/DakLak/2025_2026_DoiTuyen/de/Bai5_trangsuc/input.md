@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, X, Y$ $(2 \le N \le 10^5;\ 1 \le X \le 7;\ Y \ge 1;\ X + Y \le N;\ N (X + 1) \le 380\,000)$.
+- Dòng thứ hai chứa $b_1, b_2, \ldots, b_N$ $(1 \le b_i \le 10^9)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $a_{i1}, a_{i2}, \ldots, a_{iX}$ $(1 \le a_{ij} \le 10^9)$.

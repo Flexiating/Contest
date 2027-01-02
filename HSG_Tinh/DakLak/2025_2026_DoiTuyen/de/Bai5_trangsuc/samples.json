@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 1 2\n6 3 5 2\n3\n2\n4\n3\n",
+  "output": "14\n",
+  "explanation": "Viên $4$ gắn vào nhẫn, viên $1$ và viên $3$ làm dây chuyền: $3 + 6 + 5 = 14$."
+ }
+]

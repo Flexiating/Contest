@@ -1,0 +1,12 @@
+[
+ {
+  "input": "1 1\n",
+  "output": "18\n",
+  "explanation": "Chọn hai màu trong ba màu, rồi chọn hai cạnh cho màu thứ nhất: $3 \\cdot 6 = 18$."
+ },
+ {
+  "input": "1 2\n",
+  "output": "108\n",
+  "explanation": ""
+ }
+]

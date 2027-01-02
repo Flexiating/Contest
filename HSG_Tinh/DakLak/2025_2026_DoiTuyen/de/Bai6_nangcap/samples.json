@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 3\n2 6 3 4\n2 4 1\n1 2 1\n2 1 4\n",
+  "output": "8\n6\n",
+  "explanation": "Sau khi $a_2 = 1$, đi $1 - 2 - 4$ tốn $2 \\cdot 1 + 1 \\cdot 4 = 6$."
+ }
+]

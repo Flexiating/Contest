@@ -18,6 +18,7 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `NgheAn/2026_2027_BangA` | Nghệ An lớp 12, bảng A, năm học 2026-2027 | KYDIEU, HANGHOA, ROBOT |
 | `NgheAn/2026_2027_DoiTuyen` | Chọn đội tuyển Nghệ An, buổi đầu 11/09/2026 | DUDAY, KIMTUTAP, DANHSACH, XEPHAU, NGAPLUT, TAXI |
 | `NgheAn/2025_2026_BangA` | Nghệ An lớp 12, bảng A, năm học 2025-2026 | MAHANG, NHIENLIEU, HOADEP |
+| `NgheAn/2023_2024` | Nghệ An lớp 12, năm học 2023-2024 | SHENYUN, TENGOI, CUOCTHI, TROCHOI |
 | `ThanhHoa/2026_2027` | Thanh Hóa, năm học 2026-2027 | TONGUOC, TINHNGUYEN, NONGLEN, LEOBAC, HUYETMACH |
 | `ThanhHoa/2026_2027_DoiTuyen` | Chọn đội tuyển Thanh Hóa, 11 và 12/09/2026 | NUMPATHS, SPANEDGE, BARRIER, MONITOR, STATION, PLAYDOM |
 | `ThanhHoa/2025_2026` | Thanh Hóa, năm học 2025-2026 | CAPSO, OTOBAY, CUNGNHAU, XAUCON, BOHOA |
@@ -25,8 +26,13 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `ThanhHoa/2024_2025` | Thanh Hóa, năm học 2024-2025 | CHIAHET, DAYCON, MATMA, SANDAU, NGANXEP |
 | `Hue/2026_2027_DoiTuyen` | Chọn đội tuyển Huế, năm học 2026-2027 | LIGHT, SUGGEST, ABGAME, FULLPATH |
 | `KhanhHoa/2026_2027` | Khánh Hòa, 22 và 23/09/2026 | SOSANH, HAINAM, HANHTRINH, LAYHANG, SAPXEP, CAYTHAN |
+| `KhanhHoa/2024_2025` | Khánh Hòa, 06/12/2024 | DAYSO, SODEP, DICHUYEN |
 | `DakLak/2026_2027_DoiTuyen` | Chọn đội tuyển Đắk Lắk, 22 và 23/09/2026 | ANNINH, LOINHUAN, XEBUYT, TAPTHUAN, MANG, MECUNG |
+| `DakLak/2025_2026` | Đắk Lắk, 10/03/2026 | PHUONGTRINH, MATKHAU, DAYSO, TROCHOI, MANGMAY |
+| `DakLak/2025_2026_DoiTuyen` | Chọn đội tuyển Đắk Lắk, 17 và 18/09/2025 | SOHOC, TENLUA, THAMQUAN, MAKIEMSOAT, TRANGSUC, NANGCAP |
 | `LamDong/2026_2027_DoiTuyen` | Chọn đội tuyển Lâm Đồng, 15/09/2026 | THAPPHAO, HOANVI, LOTRINH |
+| `LamDong/2025_2026` | Lâm Đồng, 15/01/2026 | XAUCON, CAMBAY, MATMA, DULICH |
+| `LamDong/2025_2026_DoiTuyen` | Chọn đội tuyển Lâm Đồng, 19/09/2025 | KYTU, KINHDOANH, TOMAU |
 | `DongNai/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Nai, 27 và 28/08/2026 | ANHSANG, OKHOA, GIAOTHONG, XEPHANG, XAUNGOAC, MAUVAT |
 | `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
 | `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |

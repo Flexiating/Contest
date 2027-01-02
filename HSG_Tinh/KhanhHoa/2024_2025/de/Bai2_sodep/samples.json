@@ -1,0 +1,7 @@
+[
+ {
+  "input": "10\n",
+  "output": "588\n",
+  "explanation": "Các số đẹp có ba chữ số bắt đầu từ vị trí $7$: $555, 558, 585, 588$."
+ }
+]

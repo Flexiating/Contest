@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 9\n5 4 2 6\n",
+  "output": "1 2 4\n",
+  "explanation": "Tổ hợp $\\{1, 2\\}$ cho thấy tên lửa $1$ và $2$ thiết yếu, tổ hợp $\\{1, 4\\}$ cho thấy tên lửa $4$ thiết yếu."
+ }
+]

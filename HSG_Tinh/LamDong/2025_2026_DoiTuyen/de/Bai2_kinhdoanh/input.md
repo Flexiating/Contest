@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 200\,000;\ 0 \le m \le n - 1)$.
+- Dòng thứ hai chứa $m$ số khác nhau là các phường đã có chi nhánh. Nếu $m = 0$ thì dòng này trống.
+- $n - 1$ dòng cuối, mỗi dòng chứa hai đầu của một con đường.

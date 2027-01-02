@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 4 2\n1 3 2\n-1 5 3 1\n2 9\n",
+  "output": "0\n1\n",
+  "explanation": "Với $s = 2$ chọn $3 + (-1)$ hoặc $1 + 1$. Với $s = 9$ chọn $3 + 5 = 8$."
+ }
+]

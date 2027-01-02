@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 100)$.
+- Dòng thứ hai chứa $b_1, b_2, \ldots, b_N$ $(1 \le b_i \le 10^9)$. Dữ liệu đảm bảo các số $a_i$ đều nguyên dương.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 < N \le 10^4)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa một xâu có độ dài không quá $10^4$. Tổng độ dài các xâu không quá $4 \cdot 10^6$.

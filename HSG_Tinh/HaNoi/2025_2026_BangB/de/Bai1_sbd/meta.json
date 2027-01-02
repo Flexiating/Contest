@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-ha-noi-2025-b-sbd",
+ "title": "Số báo danh",
+ "code": "SBD",
+ "label": "Bài 1",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

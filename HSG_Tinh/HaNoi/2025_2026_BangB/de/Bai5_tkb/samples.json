@@ -1,0 +1,12 @@
+[
+ {
+  "input": "4 8\n@0011011\n11111011\n1001101#\n11111011\n",
+  "output": "2\n",
+  "explanation": ""
+ },
+ {
+  "input": "1 9\n@1011101#\n",
+  "output": "3\n",
+  "explanation": "Nhảy qua ô $2$, qua các ô $4$ tới $6$, rồi qua ô $8$."
+ }
+]

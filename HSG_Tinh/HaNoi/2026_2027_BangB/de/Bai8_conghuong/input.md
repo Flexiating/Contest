@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên dương $N, Q$ $(1 \le N, Q \le 10^5)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(1 \le A_i \le 10^9)$.
+- $Q$ dòng tiếp theo, mỗi dòng mô tả một thao tác $(1 \le L \le R \le N;\ 1 \le X \le 10^9)$.

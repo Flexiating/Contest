@@ -1,0 +1,17 @@
+[
+ {
+  "input": "CH3OH\n",
+  "output": "32\n",
+  "explanation": "$12 + 3 \\cdot 1 + 16 + 1 = 32$."
+ },
+ {
+  "input": "C6H12O6\n",
+  "output": "180\n",
+  "explanation": ""
+ },
+ {
+  "input": "C2H5OH\n",
+  "output": "46\n",
+  "explanation": ""
+ }
+]

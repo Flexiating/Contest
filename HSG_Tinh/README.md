@@ -5,7 +5,9 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | Thư mục | Đề | Bài |
 |---|---|---|
 | `HaNoi/2026_2027_BangA` | Hà Nội lớp 12, bảng A, 14/09/2026 | LATSAN, THANHKIEM, DADANG, XOANGOAC, CHIANHOM |
+| `HaNoi/2026_2027_BangB` | Hà Nội lớp 12, bảng B, 15/09/2026 | CHINHPHUONG, SANLAP, CONGHUONG, TUYENXE |
 | `HaNoi/2025_2026_BangA` | Hà Nội lớp 12, bảng A, 22/09/2025 | TTNT, DL, RC, DF, TT |
+| `HaNoi/2025_2026_BangB` | Hà Nội lớp 12, bảng B, 22/09/2025 | SBD, CHC, DDC, XDB, TKB |
 
 Trong mỗi đề:
 

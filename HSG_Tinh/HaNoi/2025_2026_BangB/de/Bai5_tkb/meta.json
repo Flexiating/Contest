@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ha-noi-2025-b-tkb",
+ "title": "Tìm kho báu",
+ "code": "TKB",
+ "label": "Bài 5",
+ "exam_points": 3,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "M": {
+    "min": 1,
+    "max": 1000
+   },
+   "N": {
+    "min": 1,
+    "max": 1000
+   }
+  }
+ }
+}

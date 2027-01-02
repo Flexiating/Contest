@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 100)$.
+- Mỗi bộ gồm hai dòng: dòng đầu chứa $n, k$ $(1 \le k \le n)$, dòng sau chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^9)$.
+- Tổng các $n$ không quá $350\,000$.

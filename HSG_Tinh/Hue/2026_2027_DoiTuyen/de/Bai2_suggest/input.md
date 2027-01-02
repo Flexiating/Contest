@@ -1,0 +1,4 @@
+- Dòng đầu chứa $q$ $(1 \le q \le 220\,000)$.
+- $q$ dòng tiếp theo, mỗi dòng là một thao tác. Các xâu gồm chữ cái `a` tới `z`, dài từ $1$ tới $200$; $1 \le x \le 10^9$.
+- Có không quá $2 \cdot 10^5$ thao tác loại 1, không quá $2 \cdot 10^4$ thao tác loại 2 và có ít nhất một thao tác loại 2.
+- Tổng độ dài mọi xâu không quá $5 \cdot 10^5$. Các lệnh được thêm đều khác nhau.

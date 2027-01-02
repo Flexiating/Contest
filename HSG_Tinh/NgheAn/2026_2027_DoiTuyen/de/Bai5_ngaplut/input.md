@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(2 \le N \le 180\,000)$.
+- Dòng thứ hai chứa $H_1, H_2, \ldots, H_N$ $(1 \le H_i \le 10^9)$.
+- Dòng thứ ba chứa $Q, K$ $(1 \le Q \le 180\,000;\ 0 \le K \le 10^9)$.
+- Dòng thứ tư chứa $W_1, W_2, \ldots, W_Q$ $(1 \le W_i \le 10^9)$.

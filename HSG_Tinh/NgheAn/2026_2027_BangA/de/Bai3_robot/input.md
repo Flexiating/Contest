@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, X$ $(1 \le N \le 2 \cdot 10^5;\ 1 \le X \le 10^9)$.
+- Dòng thứ hai chứa $W_1, W_2, \ldots, W_N$ $(1 \le W_i \le 10^6)$.

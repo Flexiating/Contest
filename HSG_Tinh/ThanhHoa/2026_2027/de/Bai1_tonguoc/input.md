@@ -1,0 +1,2 @@
+- Dòng đầu chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng tiếp theo, mỗi dòng chứa $L, R$ $(1 \le L \le R \le 10^{18})$.

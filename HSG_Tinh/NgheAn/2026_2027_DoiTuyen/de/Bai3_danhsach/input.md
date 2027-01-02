@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(2 \le k \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $x_1, x_2, \ldots, x_n$ $(1 \le x_i \le n)$.

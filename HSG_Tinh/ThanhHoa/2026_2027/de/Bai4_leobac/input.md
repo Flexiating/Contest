@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k, m, L$ $(1 \le k \le n \le 10^5;\ 0 \le m < n;\ 0 \le L \le 100)$.
+- Dòng thứ hai chứa $m$ số khác nhau $b_1, \ldots, b_m$ $(1 \le b_i < n)$ là các bậc hỏng. Nếu $m = 0$ thì dòng này trống.

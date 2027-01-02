@@ -1,0 +1,7 @@
+[
+ {
+  "input": "10 3\n1 10\n2 7\n5 8\n",
+  "output": "3 9\n1 4\n0 0\n",
+  "explanation": "Các đèn đang bật là $1, 4, 9$."
+ }
+]

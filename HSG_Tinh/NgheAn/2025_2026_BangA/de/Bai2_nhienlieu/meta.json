@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-nghe-an-2025-a-nhienlieu",
+ "title": "Nhiên liệu",
+ "code": "NHIENLIEU",
+ "label": "Bài 2",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 130000
+   },
+   "q": {
+    "min": 1,
+    "max": 130000
+   }
+  }
+ }
+}

@@ -15,6 +15,11 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `HaiPhong/2026_2027_DoiTuyen` | Chọn đội tuyển Hải Phòng, 14 và 15/09/2026 | PUZZLE, GRAVEL, PATH, ANT, CAR, SEQ |
 | `HaiPhong/2025_2026` | Hải Phòng lớp 12, 11/12/2025 | DAOXAU, NTDB, TIMCAP, XOAXAU, TIMKIEM |
 | `HaiPhong/2025_2026_DoiTuyen` | Chọn đội tuyển Hải Phòng, ngày 1, năm học 2025-2026 | HCN, DUONGDI, DOMINO |
+| `NgheAn/2026_2027_BangA` | Nghệ An lớp 12, bảng A, năm học 2026-2027 | KYDIEU, HANGHOA, ROBOT |
+| `NgheAn/2026_2027_DoiTuyen` | Chọn đội tuyển Nghệ An, buổi đầu 11/09/2026 | DUDAY, KIMTUTAP, DANHSACH, XEPHAU, NGAPLUT, TAXI |
+| `NgheAn/2025_2026_BangA` | Nghệ An lớp 12, bảng A, năm học 2025-2026 | MAHANG, NHIENLIEU, HOADEP |
+| `ThanhHoa/2026_2027` | Thanh Hóa, năm học 2026-2027 | TONGUOC, TINHNGUYEN, NONGLEN, LEOBAC, HUYETMACH |
+| `Hue/2026_2027_DoiTuyen` | Chọn đội tuyển Huế, năm học 2026-2027 | LIGHT, SUGGEST, ABGAME, FULLPATH |
 | `DongNai/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Nai, 27 và 28/08/2026 | ANHSANG, OKHOA, GIAOTHONG, XEPHANG, XAUNGOAC, MAUVAT |
 | `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
 | `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |

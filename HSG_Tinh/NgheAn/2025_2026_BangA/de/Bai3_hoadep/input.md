@@ -1,0 +1,3 @@
+- Dòng đầu chứa xâu $S$ độ dài $N$ $(2 \le N \le 10^5$, $N$ chẵn$)$.
+- Dòng thứ hai chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa $x, y$ $(1 \le x, y \le N)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le M < N \le 10^5)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa $u, v, c$: con đường loại $c$ nối $u$ với $v$ $(1 \le c \le M)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $h_1, h_2, \ldots, h_N$ $(1 \le h_i \le 10^9)$.

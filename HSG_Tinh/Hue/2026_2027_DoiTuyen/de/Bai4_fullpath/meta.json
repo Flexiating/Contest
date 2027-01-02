@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-hue-2026-dt-fullpath",
+ "title": "Hành trình đầy đủ",
+ "code": "FULLPATH",
+ "label": "Bài 4",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 100000
+   }
+  }
+ }
+}

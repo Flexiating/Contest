@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-thanh-hoa-2026-tinhnguyen",
+ "title": "Đội tình nguyện viên",
+ "code": "TINHNGUYEN",
+ "label": "Bài 2",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "T": {
+    "min": 1,
+    "max": 100
+   },
+   "n": {
+    "min": 1,
+    "max": 350000
+   }
+  }
+ }
+}

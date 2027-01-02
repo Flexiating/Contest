@@ -1,0 +1,2 @@
+- Dòng đầu ghi $x$.
+- Dòng thứ hai ghi $y$.

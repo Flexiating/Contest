@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n1 4\n3 1\n2\n1 1 3\n1 2 3\n",
+  "output": "9\n5\n",
+  "explanation": "Người thứ nhất trả $1, 5, 9$. Người thứ hai trả $1, 4, 5$."
+ }
+]

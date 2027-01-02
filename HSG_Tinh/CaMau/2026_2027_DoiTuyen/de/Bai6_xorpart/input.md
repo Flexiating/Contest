@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, K$ $(1 \le K \le N;\ K \cdot N \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(0 \le a_i \le 10^9)$.
+- $K$ dòng tiếp theo, dòng thứ $i$ chứa $l_i, r_i$ $(0 \le l_i \le r_i \le 10^9)$.

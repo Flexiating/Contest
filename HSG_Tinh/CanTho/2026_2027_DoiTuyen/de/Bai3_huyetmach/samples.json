@@ -1,0 +1,7 @@
+[
+ {
+  "input": "9 10\n1 2\n2 3\n3 1\n3 4\n4 8\n8 9\n4 5\n6 5\n9 7\n7 8\n",
+  "output": "3\n",
+  "explanation": "Cặp $(1, 6)$ có ba tuyến huyết mạch: $3 - 4$, $4 - 5$ và $5 - 6$."
+ }
+]

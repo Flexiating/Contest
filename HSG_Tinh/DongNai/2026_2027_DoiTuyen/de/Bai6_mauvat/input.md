@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 100;\ 0 \le m \le 100)$.
+- $n$ dòng tiếp theo chứa toạ độ của các trạm.
+- $m$ dòng cuối chứa toạ độ của các mẫu.
+- Các toạ độ là số nguyên từ $-1000$ tới $1000$.

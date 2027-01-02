@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-tay-ninh-2026-v2-crossgcd",
+ "title": "Kết nối khác nhóm",
+ "code": "CROSSGCD",
+ "label": "Bài 4",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 200000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 1000000
+   },
+   "g_i": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ }
+}

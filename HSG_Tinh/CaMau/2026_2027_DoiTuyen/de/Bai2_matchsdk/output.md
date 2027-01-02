@@ -1,0 +1,2 @@
+- Dòng đầu ghi số vị trí tìm được.
+- Dòng thứ hai ghi các vị trí đó theo thứ tự tăng dần (để trống nếu không có).

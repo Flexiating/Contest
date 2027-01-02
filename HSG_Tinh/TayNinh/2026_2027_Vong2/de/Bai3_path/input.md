@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, M, K$ $(2 \le N \le 3000;\ 1 \le M \le 20\,000;\ 0 \le K \le 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa hai đỉnh $x, y$ là hai đầu của một cạnh. Có thể có nhiều cạnh cùng nối hai đỉnh.
+- $K$ dòng cuối, mỗi dòng chứa một bộ cấm $a, b, c$. Các bộ cấm khác nhau.

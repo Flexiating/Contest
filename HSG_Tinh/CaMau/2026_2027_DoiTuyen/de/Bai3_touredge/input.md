@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ và $p$ $(2 \le n \le 2000;\ p$ bằng $0$ hoặc $1)$.
+- $n$ dòng tiếp theo, mỗi dòng gồm $n$ kí tự. Kí tự thứ $j$ của dòng $i$ là `+` nếu cạnh đi từ $i$ tới $j$, là `-` nếu cạnh đi từ $j$ tới $i$, và là `.` nếu $i = j$.

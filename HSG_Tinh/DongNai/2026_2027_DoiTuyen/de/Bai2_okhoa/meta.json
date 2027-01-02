@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-dt-okhoa",
+ "title": "Ổ khoá số",
+ "code": "OKHOA",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 1000
+   },
+   "m": {
+    "min": 1,
+    "max": 18
+   }
+  }
+ }
+}

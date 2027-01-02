@@ -1,0 +1,12 @@
+[
+ {
+  "input": "4\n3 4 4 2\n4\n3 4\n4 4\n1 1\n3 4\n",
+  "output": "1\n",
+  "explanation": "Làm cả bốn thao tác thì phần tử thứ tư bằng $3$, lớn hơn $2$. Bỏ một trong các thao tác phủ vị trí $4$ là đủ."
+ },
+ {
+  "input": "6\n2 3 6 4 1 4\n11\n2 5\n1 5\n2 2\n3 3\n1 1\n3 3\n3 5\n4 4\n2 2\n1 6\n3 5\n",
+  "output": "4\n",
+  "explanation": "Có năm thao tác phủ vị trí $5$ mà $a_5 = 1$, nên phải bỏ ít nhất bốn."
+ }
+]

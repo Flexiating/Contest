@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ca-mau-2026-dt-bsbuild",
+ "title": "Xây dựng dãy đẹp",
+ "code": "BSBUILD",
+ "label": "Bài 1",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "M": {
+    "min": 1,
+    "max": 100000
+   },
+   "a_i": {
+    "min": 0,
+    "max": 100000
+   }
+  }
+ }
+}

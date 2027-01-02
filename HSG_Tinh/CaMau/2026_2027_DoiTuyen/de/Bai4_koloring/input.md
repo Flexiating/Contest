@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, q$ $(2 \le n \le 10^5;\ 1 \le q \le 10^5)$.
+- $q$ dòng tiếp theo, mỗi dòng có dạng `+ v u c` (thêm cạnh màu $c$ nối $v$ với $u$, lúc đó chưa có cạnh như vậy) hoặc `- v u c` (xoá cạnh màu $c$ nối $v$ với $u$, lúc đó đang có), với $v \ne u$, $1 \le c \le 10^5$.

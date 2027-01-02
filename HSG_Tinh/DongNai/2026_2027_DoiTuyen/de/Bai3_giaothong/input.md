@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(4 \le n \le 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa hai nút $u, v$ là hai đầu của một tuyến đường.

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "abaaaaa\nbaab\n3\n",
+  "output": "2\n3 4\n",
+  "explanation": "Hai đoạn bắt đầu ở $3$ và $4$ đều là `aaaa`, khác `baab` ở kí tự thứ nhất và thứ tư."
+ }
+]

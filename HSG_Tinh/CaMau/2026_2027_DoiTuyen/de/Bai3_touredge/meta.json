@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ca-mau-2026-dt-touredge",
+ "title": "Đảo chiều cạnh",
+ "code": "TOUREDGE",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 2000
+   },
+   "p": {
+    "min": 0,
+    "max": 1
+   }
+  }
+ }
+}

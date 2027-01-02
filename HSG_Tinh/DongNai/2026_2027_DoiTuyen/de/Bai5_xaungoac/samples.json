@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n4\n))))((((\n2 7\n5 8\n1 6\n3 4\n4\n(((())))\n1 3\n2 7\n5 6\n4 8\n",
+  "output": "No\nYes\n",
+  "explanation": "Ở bộ thứ hai, xoá các vị trí $3, 7, 6, 4$ thì còn lại `(())`."
+ }
+]

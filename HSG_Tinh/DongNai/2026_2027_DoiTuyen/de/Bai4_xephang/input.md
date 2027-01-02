@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 3000)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 3000)$.

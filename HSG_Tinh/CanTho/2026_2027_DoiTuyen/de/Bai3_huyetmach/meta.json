@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-can-tho-2026-dt-huyetmach",
+ "title": "Tuyến đường huyết mạch",
+ "code": "HUYETMACH",
+ "label": "Bài 3",
+ "exam_points": 100,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "m": {
+    "min": 0,
+    "max": 200000
+   }
+  }
+ }
+}

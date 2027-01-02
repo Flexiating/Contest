@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-can-tho-2026-dt-cum",
+ "title": "Chia cụm dự án",
+ "code": "CUM",
+ "label": "Bài 2",
+ "exam_points": 100,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 10000
+   },
+   "c": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "k": {
+    "min": 1,
+    "max": 10000
+   },
+   "a_i": {
+    "min": -10000,
+    "max": 10000
+   }
+  }
+ }
+}

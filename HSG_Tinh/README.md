@@ -9,6 +9,10 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `HaNoi/2025_2026_BangA` | Hà Nội lớp 12, bảng A, 22/09/2025 | TTNT, DL, RC, DF, TT |
 | `HaNoi/2025_2026_BangB` | Hà Nội lớp 12, bảng B, 22/09/2025 | SBD, CHC, DDC, XDB, TKB |
 | `HoChiMinh/2026_2027_DoiTuyen` | TP. Hồ Chí Minh, chọn đội tuyển quốc gia, năm học 2026-2027 | EMBED, SKYBRIDGE, DATACENTER, NEURON, BLOCKAGE, DRONE |
+| `DongNai/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Nai, 27 và 28/08/2026 | ANHSANG, OKHOA, GIAOTHONG, XEPHANG, XAUNGOAC, MAUVAT |
+| `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
+| `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |
+| `CaMau/2026_2027_DoiTuyen` | Chọn đội tuyển Cà Mau, 26/07/2026 | BSBUILD, MATCHSDK, TOUREDGE, KOLORING, ARITHPR, XORPART |
 | `DongNai/2025_2026_BangA` | Đồng Nai, bảng A, 22/01/2026 | PHATQUA, HANGRAO, CAMBIEN, PHITIEU |
 | `DongNai/2025_2026_BangB` | Đồng Nai, bảng B, 22/01/2026 | SOMM, HOITRAI, DRONE, NGUYENTO, ROBOT |
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |

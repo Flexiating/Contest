@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ và $B$ $(1 \le n \le 500;\ 1 \le B \le 10^{18})$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $c_i$ và $v_i$ $(1 \le c_i \le 10^{18};\ 1 \le v_i \le 100)$.

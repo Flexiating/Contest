@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $a_i, d_i$ $(1 \le a_i, d_i \le 10^9)$.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa $l, r, k$ $(1 \le l \le r \le N;\ 1 \le k \le 10^9)$.

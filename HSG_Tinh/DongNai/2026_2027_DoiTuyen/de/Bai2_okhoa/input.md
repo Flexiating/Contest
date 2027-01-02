@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 1000;\ 1 \le m \le 18)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa một dãy $n$ chữ số viết liền.

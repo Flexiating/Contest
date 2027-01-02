@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7 8 4\n1 2 4\n2 3 6\n3 1 2\n3 4 5\n4 5 8\n5 6 3\n6 4 1\n6 7 7\n1 2\n1 5\n1 7\n4 7\n",
+  "output": "0\n5\n12\n7\n",
+  "explanation": "Chỉ có hai tuyến không nằm trên vòng nào: $3 - 4$ (chi phí $5$) và $6 - 7$ (chi phí $7$)."
+ }
+]

@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 140\,000)$.
+- Dòng thứ hai chứa $x_1, \ldots, x_n$ $(1 \le x_i \le 10^9)$.
+- $q$ dòng tiếp theo, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

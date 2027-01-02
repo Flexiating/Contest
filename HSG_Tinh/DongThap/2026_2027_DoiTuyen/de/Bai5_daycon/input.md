@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k, B, M$ $(1 \le n, k \le 10^5;\ k \le 2^n - 1;\ 1 \le B, M \le 10^6)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 10^5)$.

@@ -1,0 +1,12 @@
+[
+ {
+  "input": "7\n",
+  "output": "4\n",
+  "explanation": "$7! = 5040$."
+ },
+ {
+  "input": "10\n",
+  "output": "8\n",
+  "explanation": "$10! = 3628800$."
+ }
+]

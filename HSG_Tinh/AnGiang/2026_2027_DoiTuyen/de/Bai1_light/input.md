@@ -1,0 +1,2 @@
+- Dòng đầu chứa $M, N, Q$ $(M \cdot N \le 10^6;\ 1 \le Q \le 200\,000)$.
+- $Q$ dòng tiếp theo, mỗi dòng chứa $x, y, u, v$: hình chữ nhật có ô trên trái ở dòng $x$, cột $y$ và ô dưới phải ở dòng $u$, cột $v$ $(1 \le x \le u \le M;\ 1 \le y \le v \le N)$.

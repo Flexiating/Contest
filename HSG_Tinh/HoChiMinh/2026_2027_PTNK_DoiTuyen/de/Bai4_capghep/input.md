@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 120\,000)$.
+- $N$ dòng tiếp theo, dòng thứ $u$ chứa bậc của đỉnh $u$ rồi tới các đỉnh kề với $u$ trong cây ban đầu.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 120\,000)$.
+- $Q$ dòng cuối, mỗi dòng chứa một truy vấn.

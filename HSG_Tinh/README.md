@@ -13,6 +13,10 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
 | `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |
 | `CaMau/2026_2027_DoiTuyen` | Chọn đội tuyển Cà Mau, 26/07/2026 | BSBUILD, MATCHSDK, TOUREDGE, KOLORING, ARITHPR, XORPART |
+| `HoChiMinh/2026_2027_PTNK_DoiTuyen` | Chọn đội tuyển Phổ thông Năng khiếu (TP. Hồ Chí Minh), năm học 2026-2027 | FARM, AUTOWORD, WOODLEN, CAPGHEP, NHAYDAO, DONGXU |
+| `AnGiang/2026_2027_DoiTuyen` | Chọn đội tuyển An Giang, năm học 2026-2027 | LIGHT, ENERGY, GARDEN |
+| `DongThap/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Tháp, năm học 2026-2027 | CAYKHUNG, XOACAY, CAPSOCONG, CUUHOA, DAYCON, BOWLING |
+| `VinhLong/2026_2027_DoiTuyen` | Chọn đội tuyển Vĩnh Long, năm học 2026-2027 | CHUSO, PHANBO, KHOIPHUC, SOKHONG, SIEUNANG, MOITRUONG |
 | `DongNai/2025_2026_BangA` | Đồng Nai, bảng A, 22/01/2026 | PHATQUA, HANGRAO, CAMBIEN, PHITIEU |
 | `DongNai/2025_2026_BangB` | Đồng Nai, bảng B, 22/01/2026 | SOMM, HOITRAI, DRONE, NGUYENTO, ROBOT |
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(2 \le N \le 10^5)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(1 \le A_i \le 10^6)$.

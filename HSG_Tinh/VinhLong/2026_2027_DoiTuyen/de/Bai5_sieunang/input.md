@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ $(1 \le T \le 10^5)$.
+- $T$ dòng tiếp theo, mỗi dòng chứa $a, b$ $(a \le b)$. Hoặc mọi đoạn đều có $1 \le a \le b \le 10^6$, hoặc mọi đoạn đều có $10^6 < a \le b \le 10^{12}$.

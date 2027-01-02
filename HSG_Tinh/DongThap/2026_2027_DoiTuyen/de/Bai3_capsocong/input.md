@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 70\,000)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 10^9)$.
+- Dòng thứ ba chứa $b_1, \ldots, b_n$ $(a_i < b_i \le 10^{18})$.
+- $q$ dòng tiếp theo, mỗi dòng chứa $l, r, x, y$ $(1 \le l \le r \le n;\ 1 \le x \le 10^6;\ 0 \le y \le 10^6)$.

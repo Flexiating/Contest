@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 < k < n \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(|a_i| \le 10^9)$.

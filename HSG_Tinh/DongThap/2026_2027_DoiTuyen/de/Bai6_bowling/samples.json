@@ -1,0 +1,12 @@
+[
+ {
+  "input": "2\n-4 8 4\n8 15 1\n9 17\n",
+  "output": "0.00000\n",
+  "explanation": ""
+ },
+ {
+  "input": "2\n1 -25 1\n-3 -19 1\n5 -19\n",
+  "output": "2.57771\n",
+  "explanation": ""
+ }
+]

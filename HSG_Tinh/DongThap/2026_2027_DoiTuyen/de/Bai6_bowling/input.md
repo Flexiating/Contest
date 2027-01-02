@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa ba số nguyên $x_i, y_i, r_i$ $(1 \le |x_i|, |y_i|, r_i \le 10^9)$.
+- Dòng cuối chứa hai số nguyên $X, Y$ $(1 \le |X|, |Y| \le 10^9)$.

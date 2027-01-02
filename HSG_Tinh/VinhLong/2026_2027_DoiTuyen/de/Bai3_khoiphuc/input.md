@@ -1,0 +1,2 @@
+- Dòng đầu chứa số cặp $T$ $(1 \le T \le 250\,000)$.
+- $T$ dòng tiếp theo, mỗi dòng chứa $a, k$ $(1 \le a, k \le 10^6)$.

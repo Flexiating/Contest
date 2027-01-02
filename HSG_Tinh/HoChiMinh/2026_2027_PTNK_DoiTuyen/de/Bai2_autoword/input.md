@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 100;\ 0 \le m \le 150)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa một từ cấm gồm từ $1$ tới $100$ chữ cái thường.

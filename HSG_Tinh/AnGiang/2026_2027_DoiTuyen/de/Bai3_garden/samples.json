@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 100 200 1\n1 4\n2 3\n3 2\n4 0\n",
+  "output": "210\n",
+  "explanation": "Chuyển $1$ đơn vị từ bồn $3$ sang bồn $2$, $3$ đơn vị từ bồn $4$ sang bồn $1$, và bỏ đi $1$ đơn vị: $1 + 9 + 200$."
+ }
+]

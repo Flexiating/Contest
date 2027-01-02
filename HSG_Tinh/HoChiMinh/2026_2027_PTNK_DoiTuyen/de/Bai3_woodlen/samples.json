@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 3\n12 5 4\n",
+  "output": "2 1 2\n",
+  "explanation": "Cưa hai lần: $12 = 4 + 4 + 4$, các thanh dài $4, 4, 4, 5, 4$."
+ }
+]

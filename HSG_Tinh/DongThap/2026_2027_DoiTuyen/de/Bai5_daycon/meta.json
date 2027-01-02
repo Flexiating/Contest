@@ -1,0 +1,34 @@
+{
+ "slug": "hsg-dong-thap-2026-dt-daycon",
+ "title": "K dãy con nhỏ nhất",
+ "code": "DAYCON",
+ "label": "Bài 5",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "k": {
+    "min": 1,
+    "max": 100000
+   },
+   "B": {
+    "min": 1,
+    "max": 1000000
+   },
+   "M": {
+    "min": 1,
+    "max": 1000000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

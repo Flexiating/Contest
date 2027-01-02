@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7\n8 15 7 11 6 5 12\n",
+  "output": "20\n",
+  "explanation": "Các cạnh được chọn có trọng số $6, 5, 4, 3, 1, 1$."
+ }
+]

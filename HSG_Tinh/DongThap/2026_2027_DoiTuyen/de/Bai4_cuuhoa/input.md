@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, K$ $(1 \le K < N \le 180\,000)$.
+- Dòng thứ hai chứa $h_1, \ldots, h_N$ $(1 \le h_i \le 10^9)$.
+- Dòng thứ ba chứa $t_1, \ldots, t_{N-1}$ $(1 \le t_i \le 10^9)$.

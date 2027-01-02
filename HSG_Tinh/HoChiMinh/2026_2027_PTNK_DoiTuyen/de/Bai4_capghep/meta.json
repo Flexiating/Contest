@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ptnk-2026-dt-capghep",
+ "title": "Cặp ghép trên cây",
+ "code": "CAPGHEP",
+ "label": "Bài 4",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 120000
+   },
+   "Q": {
+    "min": 1,
+    "max": 120000
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-vinh-long-2026-dt-phanbo",
+ "title": "Phân bổ dữ liệu",
+ "code": "PHANBO",
+ "label": "Bài 2",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 3,
+    "max": 100000
+   },
+   "k": {
+    "min": 2,
+    "max": 100000
+   },
+   "a_i": {
+    "min": -1000000000,
+    "max": 1000000000
+   }
+  }
+ }
+}

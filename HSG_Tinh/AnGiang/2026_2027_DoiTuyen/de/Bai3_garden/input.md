@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, X, Y, Z$ $(2 \le N \le 10^5;\ 0 \le X, Y, Z \le 10^6)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $A_i, B_i$ $(0 \le A_i, B_i \le 10)$.

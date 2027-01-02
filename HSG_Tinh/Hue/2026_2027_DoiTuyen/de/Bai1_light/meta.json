@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-hue-2026-dt-light",
+ "title": "Đèn trang trí",
+ "code": "LIGHT",
+ "label": "Bài 1",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "q": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

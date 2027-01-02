@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ha-noi-2026-b-sanlap",
+ "title": "San lấp mặt bằng",
+ "code": "SANLAP",
+ "label": "Bài 7",
+ "exam_points": 5,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 150000
+   },
+   "M": {
+    "min": 1,
+    "max": 150000
+   },
+   "Q": {
+    "min": 1,
+    "max": 150000
+   }
+  }
+ }
+}

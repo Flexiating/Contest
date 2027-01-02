@@ -1,0 +1,22 @@
+[
+ {
+  "input": "AC.123-45\n",
+  "output": "3\n",
+  "explanation": "Kí tự thứ $3$ phải là dấu `-`."
+ },
+ {
+  "input": "AB-123\n",
+  "output": "7\n",
+  "explanation": "Chuỗi thiếu kí tự từ vị trí $7$."
+ },
+ {
+  "input": "AB-123.45\n",
+  "output": "0\n",
+  "explanation": ""
+ },
+ {
+  "input": "AB-123.45.678\n",
+  "output": "10\n",
+  "explanation": ""
+ }
+]

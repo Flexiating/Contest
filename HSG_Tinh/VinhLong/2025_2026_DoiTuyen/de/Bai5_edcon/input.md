@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(3 \le N \le 1000)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(1 \le a_i \le 10^9)$.

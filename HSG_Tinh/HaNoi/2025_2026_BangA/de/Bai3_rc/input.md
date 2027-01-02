@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên dương $N$ và $M$ $(1 \le M \le N \le 10^5)$, trong đó $M$ là số loại cây.
+- Dòng thứ hai chứa $N$ số nguyên $B_1, \ldots, B_N$ $(1 \le B_i \le M)$.
+- Dòng thứ ba chứa $N$ số nguyên $C_1, \ldots, C_N$ $(1 \le C_i \le 10^9)$.

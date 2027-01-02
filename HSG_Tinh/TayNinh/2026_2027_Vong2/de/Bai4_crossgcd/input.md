@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 200\,000)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $a_i$ và $g_i$ $(1 \le a_i \le 10^6;\ g_i$ bằng $1$ hoặc $2)$.

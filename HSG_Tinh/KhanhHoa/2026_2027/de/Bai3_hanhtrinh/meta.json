@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-khanh-hoa-2026-hanhtrinh",
+ "title": "Hành trình",
+ "code": "HANHTRINH",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 100000
+   }
+  }
+ }
+}

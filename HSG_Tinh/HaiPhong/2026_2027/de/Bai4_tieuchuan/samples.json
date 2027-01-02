@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 5\n2 10 4 9 6 12\n",
+  "output": "4\n",
+  "explanation": "Các giá trị $f$ là $1, 8, 3, 4, 6, 16$. Đoạn $10, 4, 9, 6$ là đoạn tiêu chuẩn."
+ }
+]

@@ -1,0 +1,5 @@
+- Dòng đầu chứa $N, M$ $(1 \le N \le 10^5;\ 1 \le M \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $x_1, \ldots, x_M$.
+- Dòng thứ ba chứa $y_1, \ldots, y_M$; cạnh thứ $i$ nối $x_i$ với $y_i$. Hai đỉnh được nối bởi nhiều nhất một cạnh.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa $K, V$ $(1 \le V \le K \le N)$.

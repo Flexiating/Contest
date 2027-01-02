@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-tay-ninh-2026-v2-select",
+ "title": "Chọn không kề nhau",
+ "code": "SELECT",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 500
+   },
+   "B": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "c_i": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "v_i": {
+    "min": 1,
+    "max": 100
+   }
+  }
+ }
+}

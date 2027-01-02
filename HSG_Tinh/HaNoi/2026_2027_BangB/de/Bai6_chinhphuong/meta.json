@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ha-noi-2026-b-chinhphuong",
+ "title": "Chính phương",
+ "code": "CHINHPHUONG",
+ "label": "Bài 6",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 1000000000000
+   },
+   "K": {
+    "min": 1,
+    "max": 1000000
+   }
+  }
+ }
+}

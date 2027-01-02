@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dak-lak-2026-dt-mang",
+ "title": "Hệ thống mạng",
+ "code": "MANG",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "q": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

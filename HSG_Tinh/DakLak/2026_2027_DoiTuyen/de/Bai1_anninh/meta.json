@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dak-lak-2026-dt-anninh",
+ "title": "An ninh",
+ "code": "ANNINH",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 50000
+   },
+   "q": {
+    "min": 1,
+    "max": 50000
+   }
+  }
+ }
+}

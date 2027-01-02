@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(2 \le n, m \le 1000)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $m$ kí tự `0` hoặc `1`.

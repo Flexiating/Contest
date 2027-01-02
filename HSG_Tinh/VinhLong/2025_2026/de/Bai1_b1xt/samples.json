@@ -1,0 +1,12 @@
+[
+ {
+  "input": "3\n6\n1\n3\n",
+  "output": "631\n",
+  "explanation": ""
+ },
+ {
+  "input": "4\n67\n20\n2\n111\n",
+  "output": "67220111\n",
+  "explanation": ""
+ }
+]

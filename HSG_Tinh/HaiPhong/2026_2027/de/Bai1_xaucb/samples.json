@@ -1,0 +1,7 @@
+[
+ {
+  "input": "AbCde56f7\n",
+  "output": "6\n",
+  "explanation": "Đoạn `de56f7` có $3$ chữ cái và $3$ chữ số."
+ }
+]

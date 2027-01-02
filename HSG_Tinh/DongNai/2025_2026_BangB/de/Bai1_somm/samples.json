@@ -1,0 +1,12 @@
+[
+ {
+  "input": "2029\n",
+  "output": "1\n",
+  "explanation": ""
+ },
+ {
+  "input": "2026\n",
+  "output": "0\n",
+  "explanation": ""
+ }
+]

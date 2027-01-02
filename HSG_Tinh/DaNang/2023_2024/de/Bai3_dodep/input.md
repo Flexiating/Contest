@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 120\,000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(|a_i| \le 10^9)$.
+- $q$ dòng tiếp theo, mỗi dòng là một thao tác $(1 \le i, k \le n;\ |x| \le 10^9)$. Có ít nhất một thao tác loại $1$.

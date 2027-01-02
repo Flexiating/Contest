@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-tien-giang-2024-prime",
+ "title": "Ước nguyên tố",
+ "code": "PRIME",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 500000
+   }
+  }
+ }
+}

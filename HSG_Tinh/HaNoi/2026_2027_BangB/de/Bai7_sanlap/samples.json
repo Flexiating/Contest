@@ -1,0 +1,12 @@
+[
+ {
+  "input": "6 4 6 0\n1 1 1 2 1 1\n2 6\n3 4\n5 5\n4 4\n4 3 4 2 5 6\n",
+  "output": "0\n0\n2\n2\n3\n4\n",
+  "explanation": "Sau lệnh thứ ba, lô $3$ và lô $4$ cao $0$ nên hai đoạn $[3,4]$ và $[4,4]$ thoả mãn."
+ },
+ {
+  "input": "5 5 6 1\n4 1 1 1 0\n3 3\n3 4\n2 2\n4 4\n3 4\n5 0 6 1 1 0\n",
+  "output": "0\n0\n1\n2\n5\n5\n",
+  "explanation": ""
+ }
+]

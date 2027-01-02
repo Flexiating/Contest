@@ -1,0 +1,4 @@
+- Dòng đầu chứa ba số nguyên dương $N, K, Q$ $(1 \le N, K, Q \le 10^5)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai trạm được nối bởi một con đường.
+- $K$ dòng tiếp theo, mỗi dòng chứa $s_i, t_i$.
+- $Q$ dòng cuối, mỗi dòng chứa $a_j, b_j$.

@@ -1,0 +1,12 @@
+[
+ {
+  "input": "10\n2\n",
+  "output": "2\n",
+  "explanation": "$M = 2$ và $M = 8$, hàng rào dài $4$ và $16$."
+ },
+ {
+  "input": "28\n3\n",
+  "output": "3\n",
+  "explanation": "$M = 3, 12, 27$."
+ }
+]

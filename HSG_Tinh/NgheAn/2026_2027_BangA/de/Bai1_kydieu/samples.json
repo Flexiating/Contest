@@ -1,0 +1,7 @@
+[
+ {
+  "input": "18\n",
+  "output": "3\n",
+  "explanation": "Các số kỳ diệu là $1, 2, 3$. Số $4$ không được vì $4^2 + 4 = 20$ không nhỏ hơn $18$."
+ }
+]

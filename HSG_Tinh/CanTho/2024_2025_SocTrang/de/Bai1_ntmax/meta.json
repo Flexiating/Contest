@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-soc-trang-2025-ntmax",
+ "title": "Số nguyên tố lớn nhất",
+ "code": "NTMAX",
+ "label": "Bài 1",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

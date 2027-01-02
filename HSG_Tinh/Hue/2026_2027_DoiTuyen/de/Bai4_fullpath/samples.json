@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 3\n1 2 1\n2 3 2\n2 4 2\n3 5 3\n2 6 1\n",
+  "output": "2\n",
+  "explanation": "Hai hành trình là $1, 2, 3, 5$ và $6, 2, 3, 5$."
+ }
+]

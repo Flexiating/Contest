@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-soc-trang-2025-rmoving",
+ "title": "Di chuyển robot trong kho",
+ "code": "RMOVING",
+ "label": "Bài 3",
+ "exam_points": 5,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "m": {
+    "min": 1,
+    "max": 1000
+   },
+   "n": {
+    "min": 1,
+    "max": 1000
+   }
+  }
+ }
+}

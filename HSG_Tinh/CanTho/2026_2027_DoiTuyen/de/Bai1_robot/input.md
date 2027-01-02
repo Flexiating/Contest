@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n$ và $k$ $(1 \le n \le 10^9;\ 0 \le k \le \min(n, 10^5))$.
+- Dòng thứ hai chứa xâu lệnh, dài từ $1$ tới $10^5$.
+- Dòng thứ ba chứa $k$ vị trí bị cấm theo thứ tự tăng dần. Khi $k = 0$, dòng này rỗng.

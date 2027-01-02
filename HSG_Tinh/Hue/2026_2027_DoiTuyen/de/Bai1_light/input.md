@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, q$ $(1 \le N \le 10^{18};\ 1 \le q \le 10^5)$.
+- $q$ dòng tiếp theo, mỗi dòng chứa $L, R$ $(1 \le L \le R \le N)$.

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-da-nang-2026-dt-trongso",
+ "title": "Tổng trọng số",
+ "code": "TRONGSO",
+ "label": "Bài 3",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 20000
+   },
+   "m": {
+    "min": 1,
+    "max": 20000
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ và $m$ $(1 \le n \le 10^5;\ 0 \le m \le 2 \cdot 10^5)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u, v$ $(u \ne v)$ là hai đầu của một tuyến đường. Không có hai tuyến cùng nối một cặp trung tâm.

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-a-phitieu",
+ "title": "Phi tiêu",
+ "code": "PHITIEU",
+ "label": "Bài 4",
+ "exam_points": 5,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 350
+   },
+   "M": {
+    "min": 1,
+    "max": 350
+   }
+  }
+ }
+}

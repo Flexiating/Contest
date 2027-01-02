@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 < n < 10^4;\ 1 < m < 10^5)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa hai trạm $u, v$ $(u \ne v)$ là hai đầu của một tuyến đường. Không có hai tuyến cùng nối một cặp trạm.

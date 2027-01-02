@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-thanh-hoa-2026-leobac",
+ "title": "Leo bậc",
+ "code": "LEOBAC",
+ "label": "Bài 4",
+ "exam_points": 3,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "L": {
+    "min": 0,
+    "max": 100
+   }
+  }
+ }
+}

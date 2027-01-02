@@ -1,0 +1,17 @@
+[
+ {
+  "input": "1 5\n3 3\n",
+  "output": "0\n",
+  "explanation": "Đèn khô ở phút thứ $6$."
+ },
+ {
+  "input": "1 5\n3 2\n",
+  "output": "1\n",
+  "explanation": ""
+ },
+ {
+  "input": "3 10\n4 1\n2 7\n3 3\n",
+  "output": "3\n",
+  "explanation": "Sơn đèn $2$, rồi đèn $3$, rồi đèn $1$; các đèn khô ở phút $9, 8, 10$."
+ }
+]

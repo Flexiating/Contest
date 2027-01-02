@@ -1,0 +1,2 @@
+- Dòng đầu chứa ba số nguyên $N, X, Y$ $(1 \le N \le 10^6;\ 0 < X, Y < 1000)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(1 \le A_i \le 10^8)$.

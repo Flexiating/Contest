@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4\n1 2\n1 3\n1 4\n2 3\n",
+  "output": "2\n",
+  "explanation": "Hai tuyến trọng yếu là $1 - 2$ và $1 - 3$."
+ }
+]

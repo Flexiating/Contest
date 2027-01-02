@@ -1,0 +1,2 @@
+- Dòng đầu chứa $m, n, S$ $(1 \le m, n \le 1000;\ m \cdot n \le 360\,000;\ 1 \le S \le 2 \cdot 10^9)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $n$ số nguyên dương không quá $10^9$.

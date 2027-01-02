@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 100\,000)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $L_i, R_i$ $(0 \le L_i \le R_i \le 10^9)$.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 100\,000)$.
+- $Q$ dòng cuối, mỗi dòng chứa $a, b$ $(0 \le a \le b \le 10^9)$.

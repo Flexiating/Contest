@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-nghe-an-2026-dt-ngaplut",
+ "title": "Ngập lụt",
+ "code": "NGAPLUT",
+ "label": "Bài 5",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 180000
+   },
+   "Q": {
+    "min": 1,
+    "max": 180000
+   }
+  }
+ }
+}

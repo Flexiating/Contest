@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-thap-2026-specnum",
+ "title": "Số đặc biệt",
+ "code": "SPECNUM",
+ "label": "Bài 1",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "L": {
+    "min": 1,
+    "max": 1000000000000000
+   },
+   "R": {
+    "min": 1,
+    "max": 1000000000000000
+   }
+  }
+ }
+}

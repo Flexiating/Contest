@@ -1,0 +1,12 @@
+[
+ {
+  "input": "8\n2 1 1 9 2 1 2 5\n",
+  "output": "16\n",
+  "explanation": "Chọn $2, 9, 5$."
+ },
+ {
+  "input": "6\n7 5 3 1 2 3\n",
+  "output": "0\n",
+  "explanation": ""
+ }
+]

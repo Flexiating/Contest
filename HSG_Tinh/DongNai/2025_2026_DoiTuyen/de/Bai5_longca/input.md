@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 1000)$.
+- $n$ dòng tiếp theo, dòng thứ $i$ mô tả lồng $i - 1$: số $k$ rồi tới $k$ lồng khác nhau mà từ đó có cầu đi tới.

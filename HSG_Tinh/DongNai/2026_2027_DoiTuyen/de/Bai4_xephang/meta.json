@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-dt-xephang",
+ "title": "Xếp hàng",
+ "code": "XEPHANG",
+ "label": "Bài 4",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 3000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 3000
+   }
+  }
+ }
+}

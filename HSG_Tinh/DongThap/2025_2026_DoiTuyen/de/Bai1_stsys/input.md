@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(2 \le n \le 200\,000;\ 2 \le q \le 150\,000)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 10^6)$.
+- $q$ dòng tiếp theo, mỗi dòng mô tả một sự kiện $(1 \le i \le n;\ 1 \le x \le 10^6;\ 1 \le L < R \le n)$.

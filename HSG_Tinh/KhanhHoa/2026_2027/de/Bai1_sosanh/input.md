@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 290\,000)$.
+- Dòng thứ hai chứa $N$ số $a_i$ $(0 \le a_i \le 10^6)$.
+- Dòng thứ ba chứa $M$ số $b_j$ $(0 \le b_j \le 10^6)$.

@@ -1,0 +1,12 @@
+[
+ {
+  "input": "8 8\n########\n.RRR...#\n#RRR....\n####...#\n.......#\n.......#\n#......#\n#...#..#\n",
+  "output": "4\n",
+  "explanation": "Một cách: phải, xuống, trái, xuống."
+ },
+ {
+  "input": "6 8\n........\n..#...#.\n#.RR....\n..RR...#\n..#...#.\n........\n",
+  "output": "-1\n",
+  "explanation": ""
+ }
+]

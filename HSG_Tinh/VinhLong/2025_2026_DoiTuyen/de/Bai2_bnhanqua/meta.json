@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-vinh-long-2025-dt-bnhanqua",
+ "title": "Nhận quà",
+ "code": "BNHANQUA",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "X": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "M": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

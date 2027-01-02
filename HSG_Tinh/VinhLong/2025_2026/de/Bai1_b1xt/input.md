@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(N \le 10^5)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa dãy chữ số trên một thẻ, dài không quá $30$.

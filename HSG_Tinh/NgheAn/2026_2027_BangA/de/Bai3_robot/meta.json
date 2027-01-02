@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-nghe-an-2026-a-robot",
+ "title": "Lắp ráp rô-bốt",
+ "code": "ROBOT",
+ "label": "Bài 3",
+ "exam_points": 3,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 200000
+   },
+   "X": {
+    "min": 1,
+    "max": 1000000000
+   }
+  }
+ }
+}

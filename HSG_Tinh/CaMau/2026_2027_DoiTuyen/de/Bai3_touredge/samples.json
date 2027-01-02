@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5 0\n.-+++\n+.+++\n--.+-\n---.+\n--+-.\n",
+  "output": "1\n0 0 0 3\n",
+  "explanation": "Lúc đầu chỉ đỉnh $2$ là tốt. Đảo chiều cạnh từ $2$ tới $3$, $4$ hoặc $5$ thì cả năm đỉnh đều tốt."
+ },
+ {
+  "input": "5 1\n.-+++\n+.+++\n--.+-\n---.+\n--+-.\n",
+  "output": "1\n7 0 0 0 3\n",
+  "explanation": "Đảo một trong bảy cạnh còn lại thì vẫn có đúng một đỉnh tốt."
+ }
+]

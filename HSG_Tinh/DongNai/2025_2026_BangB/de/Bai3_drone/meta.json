@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-dong-nai-2026-b-drone",
+ "title": "Thiết bị bay",
+ "code": "DRONE",
+ "label": "Bài 3",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 10000
+   },
+   "M": {
+    "min": 1,
+    "max": 10000
+   },
+   "A_i": {
+    "min": 1,
+    "max": 1000000
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 4\n10 0 0 12\n0 5 0 18\n0 0 7 0\n25 0 0 6\n",
+  "output": "58\n",
+  "explanation": "Các ô có nấm $10, 5, 7, 6, 18, 12$ thông với nhau nhờ các bước đi chéo. Ô có $25$ đứng riêng."
+ }
+]

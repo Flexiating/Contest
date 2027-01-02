@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$, dòng thứ hai chứa $P$ $(1 \le |T| \le 200\,000;\ 2 \le |P| \le 200\,000)$.
+- Dòng thứ ba chứa $K$ $(1 \le K < |P|)$.

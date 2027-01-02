@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5\n2\n4\n1\n2\n2\n",
+  "output": "6\n",
+  "explanation": "Bốn cặp đứng cạnh nhau, thêm hai cặp ở vị trí $(2, 4)$ và $(2, 5)$."
+ }
+]

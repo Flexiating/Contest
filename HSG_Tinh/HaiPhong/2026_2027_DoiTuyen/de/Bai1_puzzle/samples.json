@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4\n5\n1 4 3 2 1\n15\n8 8 8 5 7 3 4 2 3 4 3 3 5 6 1\n3\n2 2 2\n3\n2 1 2\n",
+  "output": "0\n3\n1\n1\n",
+  "explanation": "Ở bộ thứ hai, lấy đoạn $3, 4, 2, 3, 4, 3, 3$: ghép hai cặp màu $3$, một cặp màu $4$, miếng màu $2$ làm mái."
+ }
+]

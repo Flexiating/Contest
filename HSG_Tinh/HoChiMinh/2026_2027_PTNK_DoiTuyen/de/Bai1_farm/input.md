@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$, có $|a_1| + \cdots + |a_n| \le 10^5$.

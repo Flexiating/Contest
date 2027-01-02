@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-vinh-long-2025-dt-edcon",
+ "title": "Dãy con",
+ "code": "EDCON",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 3,
+    "max": 1000
+   }
+  }
+ }
+}

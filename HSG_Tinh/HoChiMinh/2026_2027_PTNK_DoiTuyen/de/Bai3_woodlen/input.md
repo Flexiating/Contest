@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 10^5;\ 1 \le m \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 10^9)$. Tổng các $a_i$ không nhỏ hơn $n + m$.

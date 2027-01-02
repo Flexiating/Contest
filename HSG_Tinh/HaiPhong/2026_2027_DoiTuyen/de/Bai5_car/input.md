@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ 1 \le m \le 130\,000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u_i, v_i, c_i, a_i$ $(1 \le u_i < v_i \le n;\ 1 \le c_i \le m;\ 1 \le a_i \le 10^9)$. Giữa hai trạm có không quá một con đường.

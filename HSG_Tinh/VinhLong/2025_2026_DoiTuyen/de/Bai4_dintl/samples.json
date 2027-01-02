@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 3\n20 30 35\n",
+  "output": "40\n",
+  "explanation": "Máy $1$ in hai tài liệu trong $40$ phút, hai máy kia mỗi máy in một tài liệu."
+ }
+]

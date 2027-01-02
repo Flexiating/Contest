@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, D_1, D_2$ $(1 \le N \le 110\,000;\ 0 \le D_1 \le D_2 \le 10^9)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $h_i, c_i, a_i, b_i$ $(0 \le h_i, c_i \le 10^9;\ 1 \le a_i \le b_i \le N)$.

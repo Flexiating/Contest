@@ -1,0 +1,2 @@
+- Dòng đầu ghi tổng các chữ số.
+- Dòng thứ hai ghi xâu sau khi xoá và đảo ngược, hoặc $-1$ nếu xâu không còn kí tự nào.

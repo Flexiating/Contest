@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên dương $M, N$ $(1 \le M, N \le 1000)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $N$ kí tự mô tả một hàng của bảng. Có đúng một ô `@` và một ô `#`.

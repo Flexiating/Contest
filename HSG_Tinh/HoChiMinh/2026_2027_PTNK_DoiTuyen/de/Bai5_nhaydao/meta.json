@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ptnk-2026-dt-nhaydao",
+ "title": "Nhảy đảo",
+ "code": "NHAYDAO",
+ "label": "Bài 5",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 110000
+   },
+   "D_1": {
+    "min": 0,
+    "max": 1000000000
+   },
+   "D_2": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

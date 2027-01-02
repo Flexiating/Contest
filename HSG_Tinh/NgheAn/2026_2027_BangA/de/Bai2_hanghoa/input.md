@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, Q$ $(1 \le N, Q \le 150\,000)$.
+- Dòng thứ hai chứa $A_1, A_2, \ldots, A_N$ $(1 \le A_i \le 10^9)$.
+- $Q$ dòng cuối, mỗi dòng chứa $L, R$ $(1 \le L \le R \le N)$.

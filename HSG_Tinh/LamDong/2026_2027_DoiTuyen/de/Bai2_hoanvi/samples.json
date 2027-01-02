@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 3\n1 5 4 2 3\n1 3\n2 3\n2 5\n",
+  "output": "91\n17\n9\n",
+  "explanation": "Hoán vị gốc có số thứ tự $23$. Học sinh đầu nhận được $(4, 5, 1, 2, 3)$."
+ }
+]

@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(0 \le a_i \le 10^5)$.
+- Dòng thứ ba chứa $M$ $(1 \le M \le 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $l, r$ $(1 \le l \le r \le N)$.

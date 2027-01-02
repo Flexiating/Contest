@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2 5 10\n",
+  "output": "23\n",
+  "explanation": "Các mã còn lại là $1, 3, 7, 9, 11, 13, 17, 19, 21, 23, \\ldots$"
+ }
+]

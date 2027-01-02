@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(0 \le A_i \le 1000)$.
+- Dòng thứ ba chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng tiếp theo, mỗi dòng chứa $X, L, R$ $(1 \le X \le 10^9;\ 1 \le L \le R \le N)$.

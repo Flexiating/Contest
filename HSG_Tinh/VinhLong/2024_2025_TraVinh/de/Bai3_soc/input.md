@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, K$ $(1 \le N \le 10^5;\ 1 \le K \le 100)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(|A_i| \le 10^9)$.

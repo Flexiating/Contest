@@ -1,0 +1,7 @@
+[
+ {
+  "input": "Tin011hoc230lop124muoi17\n",
+  "output": "11\n17\n",
+  "explanation": "Nhóm `011` bắt đầu bằng `0` nên không tính; trong $230, 124, 17$ chỉ có $17$ là số nguyên tố."
+ }
+]

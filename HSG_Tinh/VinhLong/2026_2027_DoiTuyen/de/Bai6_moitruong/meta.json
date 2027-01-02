@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-vinh-long-2026-dt-moitruong",
+ "title": "Bảo vệ môi trường",
+ "code": "MOITRUONG",
+ "label": "Bài 6",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 9999
+   },
+   "m": {
+    "min": 2,
+    "max": 99999
+   }
+  }
+ }
+}

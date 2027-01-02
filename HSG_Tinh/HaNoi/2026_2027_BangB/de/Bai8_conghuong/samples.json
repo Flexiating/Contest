@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 3\n6 10 15\n2 1 3\n1 2 3 2\n2 1 3\n",
+  "output": "5\n6\n",
+  "explanation": "Lần đầu bỏ $6$, còn $10$ và $15$ có ước chung lớn nhất $5$. Sau khi cộng, dãy là $6, 12, 17$; bỏ $17$ được $6$."
+ }
+]

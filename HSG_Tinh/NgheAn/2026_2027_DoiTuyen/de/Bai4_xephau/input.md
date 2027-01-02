@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ 2 \le m \le 10^9)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $x_i, y_i$ $(1 \le x_i, y_i \le m)$.
+- Dòng tiếp theo chứa $q$ $(1 \le q \le 120\,000)$.
+- $q$ dòng cuối, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

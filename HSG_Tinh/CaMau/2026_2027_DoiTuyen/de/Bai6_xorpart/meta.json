@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ca-mau-2026-dt-xorpart",
+ "title": "Phân hoạch xor",
+ "code": "XORPART",
+ "label": "Bài 6",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 100000
+   },
+   "a_i": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

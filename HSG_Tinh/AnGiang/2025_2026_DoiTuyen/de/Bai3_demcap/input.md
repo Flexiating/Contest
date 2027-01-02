@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 10^5;\ 0 \le k \le 10^{12})$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 10^{12})$.

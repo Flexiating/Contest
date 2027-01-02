@@ -1,0 +1,3 @@
+- Dòng đầu chứa số nguyên dương $N$ $(1 \le N \le 10^5)$.
+- Dòng thứ hai chứa $N$ số nguyên dương $A_1, \ldots, A_N$ $(1 \le A_i \le 10^9)$.
+- Dòng thứ ba chứa hai số nguyên dương $X$ và $Y$ $(1 \le X \le Y \le 100)$.

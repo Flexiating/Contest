@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-thap-2025-dt-stsys",
+ "title": "Hệ thống",
+ "code": "STSYS",
+ "label": "Bài 1",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 200000
+   },
+   "q": {
+    "min": 2,
+    "max": 150000
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5\n7\n5\n",
+  "output": "1\n",
+  "explanation": "Máy chủ mở từ giây $1$ tới giây $5$."
+ },
+ {
+  "input": "5\n7\n20\n",
+  "output": "0\n",
+  "explanation": "Máy chủ mở ở các giây $1$–$5$ và $13$–$17$, đóng ở các giây $6$–$12$ và $18$–$24$."
+ }
+]

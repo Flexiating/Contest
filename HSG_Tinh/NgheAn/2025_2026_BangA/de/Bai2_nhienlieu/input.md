@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 130\,000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_N$ $(1 \le a_i \le 10^6)$.
+- Dòng thứ ba chứa $q$ $(1 \le q \le 130\,000)$.
+- $q$ dòng cuối, mỗi dòng chứa $L, R, x$ $(1 \le L \le R \le N;\ 1 \le x \le 10^6)$.

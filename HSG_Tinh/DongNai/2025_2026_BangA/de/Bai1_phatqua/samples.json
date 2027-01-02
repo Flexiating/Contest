@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5\n3 3 4 3 6\n",
+  "output": "2\n",
+  "explanation": "Sau khi xếp: $3, 3, 3, 4, 6$. Vị trí $3$ và vị trí $4$ thoả mãn."
+ },
+ {
+  "input": "5\n5 3 4 7 6\n",
+  "output": "0\n",
+  "explanation": "Sau khi xếp: $3, 4, 5, 6, 7$."
+ }
+]

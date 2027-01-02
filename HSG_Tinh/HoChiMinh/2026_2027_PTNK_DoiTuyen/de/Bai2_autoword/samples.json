@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2 2\na\nbc\n",
+  "output": "624\n",
+  "explanation": "Có $25^2 = 625$ xâu không chứa `a`, trong đó có xâu `bc`."
+ }
+]

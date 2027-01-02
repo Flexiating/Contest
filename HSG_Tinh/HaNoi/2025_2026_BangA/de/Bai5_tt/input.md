@@ -1,0 +1,3 @@
+- Dòng đầu chứa ba số nguyên dương $N, K, S$ $(1 \le K \le N \le 10^5;\ 1 \le S \le 10^{12})$.
+- Dòng thứ hai chứa $N$ số nguyên $A_1, \ldots, A_N$ $(|A_i| \le 10^9)$.
+- Dòng thứ ba chứa $N$ số nguyên $W_1, \ldots, W_N$ $(0 \le W_i \le 10^9)$.

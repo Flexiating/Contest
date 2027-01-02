@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-a-cambien",
+ "title": "Cảm biến",
+ "code": "CAMBIEN",
+ "label": "Bài 3",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 4,
+    "max": 100000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 100
+   }
+  }
+ }
+}

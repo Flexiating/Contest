@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-dong-thap-2026-plan",
+ "title": "Kế hoạch xây dựng",
+ "code": "PLAN",
+ "label": "Bài 3",
+ "exam_points": 5,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 1000
+   },
+   "m": {
+    "min": 1,
+    "max": 10000
+   },
+   "c": {
+    "min": 1,
+    "max": 1000000
+   }
+  }
+ }
+}

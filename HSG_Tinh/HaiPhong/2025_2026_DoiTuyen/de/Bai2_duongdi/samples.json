@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 5\n1 2 1 5\n2 3 2 5\n1 3 3 1\n3 4 3 1\n2 4 9 1\n",
+  "output": "3 2\n",
+  "explanation": "Đường $1 - 2 - 3 - 4$ cũng có độ nguy hiểm $3$ nhưng tổng trọng số là $11$."
+ }
+]

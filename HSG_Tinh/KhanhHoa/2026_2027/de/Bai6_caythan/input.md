@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, Q$ $(1 \le N, Q \le 75\,000)$.
+- Dòng thứ hai chứa $r_1, r_2, \ldots, r_N$, dòng thứ ba chứa $g_1, g_2, \ldots, g_N$ $(|r_i|, |g_i| \le 10^9)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một cạnh.
+- $Q$ dòng cuối, mỗi dòng chứa $u, v$ $(1 \le u, v \le N)$.

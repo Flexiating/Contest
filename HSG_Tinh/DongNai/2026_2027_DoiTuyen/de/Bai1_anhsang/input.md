@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(2 \le n \le 1000)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa toạ độ $x_i, y_i$ của một đèn $(|x_i|, |y_i| \le 20\,000)$.

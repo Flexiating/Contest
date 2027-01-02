@@ -1,0 +1,7 @@
+[
+ {
+  "input": "abacaab\n4\n1 3\n3 6\n2 7\n5 6\n",
+  "output": "4\n6\n8\n3\n",
+  "explanation": "Câu đầu: đoạn `aba` có `a`, `b`, `a` và `aba`."
+ }
+]

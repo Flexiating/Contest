@@ -1,0 +1,3 @@
+- Dòng đầu chứa số bộ dữ liệu $t$ $(1 \le t \le 10^5)$.
+- Mỗi bộ gồm: một dòng chứa $n$ $(1 \le n \le 10^5)$, một dòng chứa xâu $S$, rồi $n$ dòng, dòng thứ $i$ chứa $a_i, b_i$ $(1 \le a_i < b_i \le 2n)$.
+- Tổng các $n$ không quá $10^5$.

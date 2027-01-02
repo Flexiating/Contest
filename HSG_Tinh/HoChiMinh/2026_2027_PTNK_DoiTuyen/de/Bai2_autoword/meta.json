@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ptnk-2026-dt-autoword",
+ "title": "Autoword",
+ "code": "AUTOWORD",
+ "label": "Bài 2",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100
+   },
+   "m": {
+    "min": 0,
+    "max": 150
+   }
+  }
+ }
+}

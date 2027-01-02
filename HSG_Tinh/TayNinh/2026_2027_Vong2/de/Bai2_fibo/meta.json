@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-tay-ninh-2026-v2-fibo",
+ "title": "Fibonacci",
+ "code": "FIBO",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "A_i": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(4 \le N \le 3 \cdot 10^5)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(|A_i| \le 10^9)$.

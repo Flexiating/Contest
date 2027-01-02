@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ho-chi-minh-2026-dt-drone",
+ "title": "Chi phí giữa các trạm",
+ "code": "DRONE",
+ "label": "Bài 6",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

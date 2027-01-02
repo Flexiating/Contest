@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-dong-nai-2026-b-hoitrai",
+ "title": "Hội trại",
+ "code": "HOITRAI",
+ "label": "Bài 2",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

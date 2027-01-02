@@ -1,0 +1,12 @@
+[
+ {
+  "input": "3 1 5\n1 5 5\n",
+  "output": "3\n",
+  "explanation": "Chọn món $2$, chọn món $3$, hoặc chọn cả hai món này."
+ },
+ {
+  "input": "5 2 3\n3 3 3 3 3\n",
+  "output": "15\n",
+  "explanation": ""
+ }
+]

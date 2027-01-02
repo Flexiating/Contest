@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6\n2 3 19 23 29 17\n",
+  "output": "4\n",
+  "explanation": "Các số đặc biệt là $2, 3, 23, 29$."
+ }
+]

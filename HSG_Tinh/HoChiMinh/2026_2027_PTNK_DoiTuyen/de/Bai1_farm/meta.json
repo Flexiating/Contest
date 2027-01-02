@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-ptnk-2026-dt-farm",
+ "title": "Farm",
+ "code": "FARM",
+ "label": "Bài 1",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

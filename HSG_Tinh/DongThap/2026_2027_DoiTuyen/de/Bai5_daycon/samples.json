@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2 7 574\n2 7 3 3 9\n",
+  "output": "2\n17\n",
+  "explanation": "Hai dãy con đầu tiên là $(2)$ và $(2, 3)$."
+ }
+]

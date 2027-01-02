@@ -1,0 +1,2 @@
+- Dòng đầu chứa $M, A, B$ $(1 \le M \le 10;\ 0 \le A, B \le 10^9)$.
+- $M$ dòng tiếp theo, dòng thứ $i$ chứa $a_i, b_i$ $(1 \le a_i, b_i \le 5)$.

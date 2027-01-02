@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T, N$ $(1 \le T \le 10^{12};\ 1 \le N \le 20)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(0 < a_i < 500)$.

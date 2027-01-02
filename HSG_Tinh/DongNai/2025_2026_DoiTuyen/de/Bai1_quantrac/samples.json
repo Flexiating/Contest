@@ -1,0 +1,12 @@
+[
+ {
+  "input": "6 2\n20 100 4\n0 100 3\n1 10 1\n9 10 1\n11 80 1\n12 80 4\n",
+  "output": "370\n",
+  "explanation": "Xây hai đoạn: từ $0$ tới $1$ và từ $11$ tới $20$."
+ },
+ {
+  "input": "6 4\n20 100 4\n0 100 3\n1 10 1\n9 10 1\n11 80 1\n12 80 4\n",
+  "output": "380\n",
+  "explanation": "Xây thêm một đoạn ngắn để bảo vệ trạm ở toạ độ $9$."
+ }
+]

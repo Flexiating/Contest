@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên $N, M$ $(1 \le N, M \le 350)$.
+- Dòng thứ hai chứa số nguyên $K$ $(1 \le K \le N \cdot M)$.
+- $K$ dòng tiếp theo, mỗi dòng chứa $D_i, C_i$ $(1 \le D_i \le N;\ 1 \le C_i \le M)$.

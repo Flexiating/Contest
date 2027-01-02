@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7\n1 cout 10\n1 count 25\n2 co\n1 cin 30\n2 ro\n1 continue 15\n2 con\n",
+  "output": "count\n-1\ncontinue\n",
+  "explanation": "Khi hỏi `con`, chỉ có `continue` bắt đầu bằng `con`."
+ }
+]

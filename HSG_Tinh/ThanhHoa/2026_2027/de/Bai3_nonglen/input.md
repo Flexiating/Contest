@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 340\,000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(|a_i| \le 10^9)$.

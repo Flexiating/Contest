@@ -1,0 +1,2 @@
+- Dòng đầu chứa xâu $S$, độ dài không quá $10^6$.
+- Dòng thứ hai chứa số nguyên $K$ $(0 \le K \le 10^9)$.

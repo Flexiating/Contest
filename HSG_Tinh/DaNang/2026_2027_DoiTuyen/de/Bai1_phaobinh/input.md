@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(3 \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $h_1, h_2, \ldots, h_n$ $(0 \le h_i \le 10^{18})$.

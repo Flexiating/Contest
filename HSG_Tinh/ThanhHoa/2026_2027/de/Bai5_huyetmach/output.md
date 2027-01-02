@@ -1,0 +1,2 @@
+- Dòng đầu ghi $k$ là số con đường huyết mạch.
+- Nếu $k > 0$, dòng thứ hai ghi số hiệu $k$ con đường theo thứ tự tăng dần.

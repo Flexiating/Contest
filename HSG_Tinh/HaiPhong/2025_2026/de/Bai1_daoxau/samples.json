@@ -1,0 +1,12 @@
+[
+ {
+  "input": "12340\n",
+  "output": "10\n-1\n",
+  "explanation": ""
+ },
+ {
+  "input": "a12b3c\n",
+  "output": "6\ncba\n",
+  "explanation": ""
+ }
+]

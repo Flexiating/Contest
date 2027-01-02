@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên $N$ $(1 \le N \le 10^4)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(|A_i| \le 10^9)$.

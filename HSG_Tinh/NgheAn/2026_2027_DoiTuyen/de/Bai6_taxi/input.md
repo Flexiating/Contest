@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- Dòng thứ hai chứa $p_1, p_2, \ldots, p_N$ $(0 \le p_i \le 10^9)$.
+- $N - 1$ dòng cuối, mỗi dòng chứa $u, v$: có đường nối $u$ và $v$.

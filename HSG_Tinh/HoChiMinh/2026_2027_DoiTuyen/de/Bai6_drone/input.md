@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên $N, K$ $\left(2 \le N \le 10^5;\ 1 \le K \le \min\left(10^5, \frac{N(N-1)}{2}\right)\right)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $X_i, Y_i$ $(|X_i|, |Y_i| \le 10^9)$.

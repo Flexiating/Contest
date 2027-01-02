@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-ha-noi-2025-a-dl",
+ "title": "Đèn lồng",
+ "code": "DL",
+ "label": "Bài 2",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

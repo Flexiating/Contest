@@ -1,0 +1,2 @@
+- Dòng đầu ghi số đường đi ngắn nhất, lấy dư cho $10^8 + 7$.
+- Dòng thứ hai ghi số bước ít nhất.

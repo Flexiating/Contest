@@ -1,0 +1,7 @@
+[
+ {
+  "input": "Abdb\n2\n1 3\n1 2\n",
+  "output": "4\n0\n",
+  "explanation": "Câu đầu hỏi hai màu `A` và `d`: các xâu là `Adbb`, `dAbb`, `bbAd`, `bbdA`. Câu sau hỏi `A` và `b`: không có xâu nào."
+ }
+]

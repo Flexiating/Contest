@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ha-noi-2026-b-tuyenxe",
+ "title": "Tuyến xe",
+ "code": "TUYENXE",
+ "label": "Bài 9",
+ "exam_points": 5,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 100000
+   },
+   "Q": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

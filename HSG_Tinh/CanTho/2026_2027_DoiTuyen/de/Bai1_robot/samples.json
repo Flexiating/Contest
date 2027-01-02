@@ -1,0 +1,7 @@
+[
+ {
+  "input": "9 3\nLRRR\n6 7 9\n",
+  "output": "2\n",
+  "explanation": "Robot lệch nhiều nhất $1$ sang trái và $2$ sang phải, nên chỉ xuất phát được từ $2$ và $3$."
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-an-giang-2026-sodep",
+ "title": "Số đẹp",
+ "code": "SODEP",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "A": {
+    "min": 100,
+    "max": 1000000000
+   },
+   "B": {
+    "min": 101,
+    "max": 1000000000
+   }
+  }
+ }
+}

@@ -1,0 +1,2 @@
+- Dòng đầu ghi tử và mẫu của tổng.
+- Dòng thứ hai ghi tử và mẫu của độ chênh lệch. Nếu độ chênh lệch bằng $0$ thì ghi `0 1`.

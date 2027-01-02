@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 10^5;\ n - 1 \le m \le 160\,000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $x_j, y_j, w_j$ $(x_j \ne y_j;\ 1 \le w_j \le 10^9)$. Hai xã có thể được nối bằng nhiều con đường.

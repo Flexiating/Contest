@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(1 \le N \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $N$ số nguyên $A_1, A_2, \ldots, A_N$ $(|A_i| \le 10^9)$.

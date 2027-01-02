@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, Q$ $(1 < N \le 1500;\ 1 \le Q \le 10^5)$.
+- $N$ dòng tiếp theo, mỗi dòng là một xâu $N$ kí tự `0` (trắng) hoặc `1` (đen).
+- $Q$ dòng cuối, mỗi dòng chứa $h, x, y$ $(1 \le h < N;\ 0 \le x, y < N - h)$.

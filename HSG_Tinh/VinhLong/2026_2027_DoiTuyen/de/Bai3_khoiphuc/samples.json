@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3\n8 3\n40 5\n999983 1000000\n",
+  "output": "12\n25\n999982000017\n",
+  "explanation": "$8^3 = 2^9$, và $12!$ là giai thừa đầu tiên có ít nhất chín thừa số $2$."
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2 5\n8\n4\n6\n18\n5\n",
+  "output": "16\n",
+  "explanation": "Ngày $1$ lấy giỏ ($8$), ngày $2$ trả giỏ ($3$), ngày $3$ nghỉ, ngày $4$ lấy giỏ ($21$), ngày $5$ trả giỏ ($16$)."
+ }
+]

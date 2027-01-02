@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 6\nabc\naxbc\nabca\nabbc\nbc\nabc\na 2\nab 1\nabc 3\nb 2\nz 1\na 5\n",
+  "output": "2\n2\n2\n1\n0\n0\n",
+  "explanation": "Truy vấn đầu: các xâu bắt đầu bằng `a` cho hậu tố `bc`, `bc`, `ca`, `bc`, `bc`, có hai xâu khác nhau."
+ }
+]

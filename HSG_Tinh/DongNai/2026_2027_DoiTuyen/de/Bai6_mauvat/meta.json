@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-dt-mauvat",
+ "title": "Thu thập mẫu vật",
+ "code": "MAUVAT",
+ "label": "Bài 6",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 100
+   },
+   "m": {
+    "min": 0,
+    "max": 100
+   }
+  }
+ }
+}

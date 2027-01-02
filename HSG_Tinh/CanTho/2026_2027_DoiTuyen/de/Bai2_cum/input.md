@@ -1,0 +1,2 @@
+- Dòng đầu chứa ba số nguyên dương $n, c, k$ $(n \le 10^4;\ c \le 10^9;\ k \le n)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(|a_i| \le 10^4)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 10^5)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $a_i, b_i, s_i, f_i$ $(|a_i|, |b_i| < 10^9;\ 0 < s_i < f_i < 10^9)$.

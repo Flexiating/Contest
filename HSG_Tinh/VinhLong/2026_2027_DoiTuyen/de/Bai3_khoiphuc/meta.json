@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-vinh-long-2026-dt-khoiphuc",
+ "title": "Khôi phục tín hiệu",
+ "code": "KHOIPHUC",
+ "label": "Bài 3",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "T": {
+    "min": 1,
+    "max": 250000
+   },
+   "a": {
+    "min": 1,
+    "max": 1000000
+   },
+   "k": {
+    "min": 1,
+    "max": 1000000
+   }
+  }
+ }
+}

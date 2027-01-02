@@ -1,0 +1,4 @@
+- Dòng đầu chứa bốn số nguyên $N, M, Q, \theta$ $(1 \le N, M, Q \le 150\,000;\ \theta \in \{0, 1\})$.
+- Dòng thứ hai chứa $H_1, \ldots, H_N$ $(0 \le H_i \le 150\,000)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $L_j, R_j$ $(1 \le L_j \le R_j \le N)$.
+- Dòng cuối chứa $Q$ số nguyên $y$ của các lệnh $(0 \le y \le N)$.

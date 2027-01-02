@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-hai-phong-2026-kcp",
+ "title": "Số K-chính phương",
+ "code": "KCP",
+ "label": "Bài 3",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 40
+   },
+   "K": {
+    "min": 1,
+    "max": 100
+   }
+  }
+ }
+}

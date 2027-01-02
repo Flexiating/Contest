@@ -1,0 +1,34 @@
+{
+ "slug": "hsg-ha-noi-2025-a-tt",
+ "title": "Thông tin",
+ "code": "TT",
+ "label": "Bài 5",
+ "exam_points": 2,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 100000
+   },
+   "S": {
+    "min": 1,
+    "max": 1000000000000
+   },
+   "A_i": {
+    "min": -1000000000,
+    "max": 1000000000
+   },
+   "W_i": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

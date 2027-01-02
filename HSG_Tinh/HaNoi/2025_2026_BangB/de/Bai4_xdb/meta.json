@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-ha-noi-2025-b-xdb",
+ "title": "Xâu đặc biệt",
+ "code": "XDB",
+ "label": "Bài 4",
+ "exam_points": 3,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "K": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

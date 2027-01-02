@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 5 \cdot 10^5)$.
+- Dòng thứ hai chứa $n$ số nguyên dương không quá $10^6$.

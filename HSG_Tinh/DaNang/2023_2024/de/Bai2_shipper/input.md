@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 10^5)$.
+- Dòng thứ hai chứa $N$ số nguyên dương không quá $10^9$, là màu của từng gói.

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7 8\n3 9\n",
+  "output": "29 24\n13 24\n",
+  "explanation": "$\\frac{7}{8} + \\frac{1}{3} = \\frac{29}{24}$."
+ }
+]

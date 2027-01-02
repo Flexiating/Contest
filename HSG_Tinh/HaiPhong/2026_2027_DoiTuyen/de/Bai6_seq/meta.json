@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-hai-phong-2026-dt-seq",
+ "title": "Dãy số",
+ "code": "SEQ",
+ "label": "Bài 6",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "q": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

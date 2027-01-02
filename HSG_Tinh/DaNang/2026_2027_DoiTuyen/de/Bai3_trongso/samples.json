@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3\n0 1 1\n1 2 -2\n5\nSUM 0 2\nN 0 2\nSUM 0 2\nC 1 3\nSUM 0 2\n",
+  "output": "-1\n1\n5\n",
+  "explanation": "Sau thao tác `N`, hai cạnh có trọng số $-1$ và $2$. Sau thao tác `C`, cạnh $1$ có trọng số $3$."
+ }
+]

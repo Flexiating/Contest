@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-ha-noi-2026-a-chianhom",
+ "title": "Chia nhóm",
+ "code": "CHIANHOM",
+ "label": "Bài 5",
+ "exam_points": 2,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 200000
+   },
+   "A_i": {
+    "min": -1000000000,
+    "max": 1000000000
+   }
+  }
+ }
+}

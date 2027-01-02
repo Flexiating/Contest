@@ -1,0 +1,12 @@
+[
+ {
+  "input": "7 6 3\n1 10 1 4 6 3 8\n",
+  "output": "46\n",
+  "explanation": "Chọn các chiếc $2, 5, 7$: $1 \\cdot 10 + 2 \\cdot 6 + 3 \\cdot 8 = 46$."
+ },
+ {
+  "input": "7 6 3\n3 10 1 4 6 3 8\n",
+  "output": "47\n",
+  "explanation": "Chọn các chiếc $1, 2, 7$."
+ }
+]

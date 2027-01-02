@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-da-nang-2024-dodep",
+ "title": "Độ đẹp",
+ "code": "DODEP",
+ "label": "Bài 3",
+ "exam_points": 2,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 120000
+   },
+   "q": {
+    "min": 1,
+    "max": 120000
+   }
+  }
+ }
+}

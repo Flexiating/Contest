@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m, s, t$ $(1 \le s, t \le n \le 10^5;\ 1 \le m \le 10^5;\ s \ne t)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $a_i, b_i, c_i$: tuyến nối $a_i$ với $b_i$ dài $c_i$ $(a_i \ne b_i;\ 0 \le c_i \le 10^9)$.

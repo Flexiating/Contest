@@ -1,0 +1,3 @@
+- Dòng đầu ghi $k$.
+- Nếu $p = 0$: dòng thứ hai ghi $n - k$ số, lần lượt ứng với $i = k + 1, \ldots, n$. Không có dòng này khi $k = n$.
+- Nếu $p = 1$: dòng thứ hai ghi $n$ số, lần lượt ứng với $i = 1, \ldots, n$.

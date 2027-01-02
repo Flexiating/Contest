@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5\n10 18 18 10 18\n",
+  "output": "2\n",
+  "explanation": "Hai bộ là $(1, 2, 4)$ và $(1, 3, 4)$."
+ },
+ {
+  "input": "6\n15 2 60 0 60 7\n",
+  "output": "7\n",
+  "explanation": "Lấy $y = 3$ có $2 \\cdot 2$ bộ, lấy $y = 5$ có $3 \\cdot 1$ bộ."
+ }
+]

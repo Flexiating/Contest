@@ -1,0 +1,34 @@
+{
+ "slug": "hsg-ca-mau-2026-dt-arithpr",
+ "title": "Giá thuê phòng",
+ "code": "ARITHPR",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "Q": {
+    "min": 1,
+    "max": 100000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "d_i": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "k": {
+    "min": 1,
+    "max": 1000000000
+   }
+  }
+ }
+}

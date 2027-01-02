@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-nghe-an-2026-dt-xephau",
+ "title": "Xếp hậu",
+ "code": "XEPHAU",
+ "label": "Bài 4",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 100000
+   },
+   "q": {
+    "min": 1,
+    "max": 120000
+   }
+  }
+ }
+}

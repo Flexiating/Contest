@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-ha-noi-2025-a-df",
+ "title": "Dãy F-Fibonacci",
+ "code": "DF",
+ "label": "Bài 4",
+ "exam_points": 3,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "A_i": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "X": {
+    "min": 1,
+    "max": 100
+   },
+   "Y": {
+    "min": 1,
+    "max": 100
+   }
+  }
+ }
+}

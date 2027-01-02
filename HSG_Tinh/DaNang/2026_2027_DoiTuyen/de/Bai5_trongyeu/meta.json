@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-da-nang-2026-dt-trongyeu",
+ "title": "Con đường trọng yếu",
+ "code": "TRONGYEU",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 100000
+   },
+   "m": {
+    "min": 1,
+    "max": 100000
+   },
+   "k": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

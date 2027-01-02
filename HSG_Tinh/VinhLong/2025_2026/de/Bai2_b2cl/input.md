@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên $N$ $(2 \le N \le 1000)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $N$ số nguyên có giá trị tuyệt đối không quá $10^9$.

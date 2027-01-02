@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên $N$ $(2 \le N \le 10^5)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa chiều cao của một robot, là số nguyên dương không quá $2 \cdot 10^9$.

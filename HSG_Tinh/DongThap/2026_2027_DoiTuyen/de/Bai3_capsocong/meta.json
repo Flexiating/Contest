@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-dong-thap-2026-dt-capsocong",
+ "title": "Cấp số cộng trên đoạn",
+ "code": "CAPSOCONG",
+ "label": "Bài 3",
+ "exam_points": null,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 70000
+   },
+   "q": {
+    "min": 1,
+    "max": 70000
+   },
+   "a_i": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "b_i": {
+    "min": 2,
+    "max": 1000000000000000000
+   }
+  }
+ }
+}

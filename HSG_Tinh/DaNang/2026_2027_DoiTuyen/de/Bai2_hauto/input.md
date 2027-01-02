@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 2 \cdot 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa một xâu khác rỗng. Tổng độ dài các xâu không quá $5 \cdot 10^5$.
+- $q$ dòng cuối, mỗi dòng chứa xâu khác rỗng $p$ và số $k$ $(1 \le k \le 5 \cdot 10^5)$. Tổng độ dài các xâu $p$ không quá $5 \cdot 10^5$.

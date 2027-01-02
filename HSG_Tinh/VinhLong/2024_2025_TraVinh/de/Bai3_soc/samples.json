@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2\n-5 2 -7 -1 5\n",
+  "output": "6\n",
+  "explanation": "Sóc đáp xuống các bậc $2, 4, 5$."
+ }
+]

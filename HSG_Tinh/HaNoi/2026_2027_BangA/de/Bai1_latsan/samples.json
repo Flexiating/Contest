@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n1\n2\n6\n",
+  "output": "1056\n",
+  "explanation": "Mỗi sàn có kích thước $100 \\times 200$ xăng-ti-mét, xếp được $16 \\times 33 = 528$ viên cạnh $6$. Hai sàn cần $1056$ viên."
+ }
+]

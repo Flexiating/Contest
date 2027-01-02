@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m, q$ $(1 \le n, q \le 100\,000;\ n - 1 \le m \le 120\,000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u_i, v_i, w_i$ $(1 \le w_i \le 10^9)$. Có thể có nhiều tuyến cùng nối hai địa điểm.
+- $q$ dòng cuối, mỗi dòng chứa một câu hỏi $u, v$.

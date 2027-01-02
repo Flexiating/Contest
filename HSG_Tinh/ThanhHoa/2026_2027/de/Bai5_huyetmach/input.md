@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ 1 \le m \le 160\,000)$.
+- $m$ dòng tiếp theo, dòng thứ $i$ chứa $u_i, v_i, w_i$ $(u_i \ne v_i;\ 1 \le w_i \le 10^9)$.
+- Luôn đi được từ toà thị chính tới sân bay. Hai địa điểm có thể được nối bằng nhiều con đường.

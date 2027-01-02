@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2\n1 1\n3 1\n2 2\n3 3\n5 2\n1 1 3 3\n2 1 5 2\n",
+  "output": "3\n3\n",
+  "explanation": "Hình đầu tiên có điểm $(1, 1), (3, 1), (3, 3)$ nằm trên cạnh; điểm $(2, 2)$ nằm bên trong nên không tính."
+ }
+]

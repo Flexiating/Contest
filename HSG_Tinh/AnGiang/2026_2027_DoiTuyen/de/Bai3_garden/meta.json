@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-an-giang-2026-dt-garden",
+ "title": "Khu vườn",
+ "code": "GARDEN",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 100000
+   },
+   "X": {
+    "min": 0,
+    "max": 1000000
+   },
+   "Y": {
+    "min": 0,
+    "max": 1000000
+   },
+   "Z": {
+    "min": 0,
+    "max": 1000000
+   }
+  }
+ }
+}

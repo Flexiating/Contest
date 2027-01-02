@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 200\,000)$.
+- Dòng thứ hai chứa xâu gồm $n$ kí tự `0` hoặc `1`, kí tự thứ $i$ là màu của đỉnh $i$.
+- $n - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một cạnh.

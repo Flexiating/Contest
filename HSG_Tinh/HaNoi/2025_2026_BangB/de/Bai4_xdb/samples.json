@@ -1,0 +1,7 @@
+[
+ {
+  "input": "erhdeu\n4\n",
+  "output": "1\n",
+  "explanation": "Chỉ có xâu con `de`: $X - Y = 101 - 100 = 1$."
+ }
+]

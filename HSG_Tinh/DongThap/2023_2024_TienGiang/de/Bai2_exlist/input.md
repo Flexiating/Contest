@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(2 \le n \le 10^6)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(1 \le a_i \le 1000)$.

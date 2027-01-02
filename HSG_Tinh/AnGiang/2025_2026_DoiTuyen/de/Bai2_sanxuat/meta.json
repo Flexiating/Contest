@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-an-giang-2025-dt-sanxuat",
+ "title": "Kế hoạch sản xuất",
+ "code": "SANXUAT",
+ "label": "Bài 2",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "M": {
+    "min": 1,
+    "max": 10
+   },
+   "A": {
+    "min": 0,
+    "max": 1000000000
+   },
+   "B": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

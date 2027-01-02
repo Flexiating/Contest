@@ -1,0 +1,12 @@
+[
+ {
+  "input": "7 0\n2 4 1 3 5 6 1\n",
+  "output": "3\n",
+  "explanation": "Ghép $(2, 5)$, $(4, 3)$, $(1, 6)$, các tổng đều bằng $7$."
+ },
+ {
+  "input": "6 1\n1 2 3 10 30 3\n",
+  "output": "2\n",
+  "explanation": "Ghép $(1, 3)$ và $(2, 3)$, các tổng là $4$ và $5$."
+ }
+]

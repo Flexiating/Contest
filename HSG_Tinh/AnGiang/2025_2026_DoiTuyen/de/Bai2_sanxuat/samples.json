@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 3 3\n1 1\n2 2\n3 3\n",
+  "output": "3\n",
+  "explanation": "Ba kế hoạch: ba sản phẩm loại $1$; một loại $1$ và một loại $2$; một loại $3$."
+ }
+]

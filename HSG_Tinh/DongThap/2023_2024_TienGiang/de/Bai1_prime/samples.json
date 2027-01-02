@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6\n2 10 6 4 8 15\n",
+  "output": "10\n",
+  "explanation": "Các số $10, 6, 15$ đều có hai ước nguyên tố; $10$ đứng trước nhất."
+ }
+]

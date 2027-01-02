@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, Q$ $(3 \le N \le 3 \cdot 10^5;\ 1 \le Q \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(|a_i| \le 3 \cdot 10^5)$.
+- $Q$ dòng tiếp theo, mỗi dòng chứa $l, r$ $(1 \le l < r \le N;\ r - l + 1 \ge 3)$.

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 10\n15 10 3 4 8\n",
+  "output": "11\n",
+  "explanation": "Chẳng hạn cặp $(2, 2)$ thoả mãn vì $10 + 10 - 10 \\le 10$, còn cặp $(1, 1)$ thì không vì $15 > 10$."
+ }
+]

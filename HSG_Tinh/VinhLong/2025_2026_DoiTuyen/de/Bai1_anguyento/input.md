@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ $(1 \le T \le 10^5)$.
+- $T$ dòng tiếp theo, mỗi dòng chứa $X, Y$ $(1 \le X \le Y \le 10^6)$.

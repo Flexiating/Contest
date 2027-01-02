@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 200;\ 1 \le k \le 10)$.
+- $k$ dòng tiếp theo, mỗi dòng chứa một xâu cấm có độ dài từ $1$ tới $n$.

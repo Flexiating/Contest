@@ -17,6 +17,10 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `AnGiang/2026_2027_DoiTuyen` | Chọn đội tuyển An Giang, năm học 2026-2027 | LIGHT, ENERGY, GARDEN |
 | `DongThap/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Tháp, năm học 2026-2027 | CAYKHUNG, XOACAY, CAPSOCONG, CUUHOA, DAYCON, BOWLING |
 | `VinhLong/2026_2027_DoiTuyen` | Chọn đội tuyển Vĩnh Long, năm học 2026-2027 | CHUSO, PHANBO, KHOIPHUC, SOKHONG, SIEUNANG, MOITRUONG |
+| `AnGiang/2025_2026_DoiTuyen` | Chọn đội tuyển An Giang, năm học 2025-2026 | TICHBA, SANXUAT, DEMCAP |
+| `DongThap/2025_2026_DoiTuyen` | Chọn đội tuyển Đồng Tháp, 16/09/2025 | STSYS, DNASEQ, ORCONF |
+| `VinhLong/2025_2026_DoiTuyen` | Chọn đội tuyển Vĩnh Long, 20/09/2025 | ANGUYENTO, BNHANQUA, CGHEPDOI, DINTL, EDCON, FVLT |
+| `DongThap/2023_2024_TienGiang` | Tiền Giang (nay thuộc Đồng Tháp), 27/02/2024 | PRIME, EXLIST, ANT |
 | `DongNai/2025_2026_BangA` | Đồng Nai, bảng A, 22/01/2026 | PHATQUA, HANGRAO, CAMBIEN, PHITIEU |
 | `DongNai/2025_2026_BangB` | Đồng Nai, bảng B, 22/01/2026 | SOMM, HOITRAI, DRONE, NGUYENTO, ROBOT |
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |

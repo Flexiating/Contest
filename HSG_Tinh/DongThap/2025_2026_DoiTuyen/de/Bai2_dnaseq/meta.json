@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-thap-2025-dt-dnaseq",
+ "title": "Chuỗi DNA",
+ "code": "DNASEQ",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 200
+   },
+   "k": {
+    "min": 1,
+    "max": 10
+   }
+  }
+ }
+}

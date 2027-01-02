@@ -1,0 +1,7 @@
+[
+ {
+  "input": "8 7\n1 1 4 4 3 7 5\n6 5 1 8 5 3 2\n2\n4 1\n8 3\n",
+  "output": "1 4\n1 2 3 4 5 6 7 8\n",
+  "explanation": "Trong $H(4)$ chỉ có cạnh $1 - 4$."
+ }
+]

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, K$ $(1 \le N \le 2000;\ K \in \{0, 1\})$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(0 \le a_i \le 10^9)$.

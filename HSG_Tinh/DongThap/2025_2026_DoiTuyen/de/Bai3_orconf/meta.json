@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-thap-2025-dt-orconf",
+ "title": "Hội thảo tối ưu hóa",
+ "code": "ORCONF",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "M": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

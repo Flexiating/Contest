@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, X, M$ $(1 \le N \le 10^5;\ 1 \le X \le 10^{18};\ 1 \le M \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(1 \le a_i \le 10^{20})$.

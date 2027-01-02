@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2 2\n00\n10\n",
+  "output": "2\n",
+  "explanation": "Hai xâu là `01` và `11`."
+ }
+]

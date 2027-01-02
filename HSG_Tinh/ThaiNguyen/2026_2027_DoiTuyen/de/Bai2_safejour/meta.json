@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-thai-nguyen-2026-dt-safejour",
+ "title": "Hành trình an toàn",
+ "code": "SAFEJOUR",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "M": {
+    "min": 1,
+    "max": 180000
+   },
+   "K": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

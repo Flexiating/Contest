@@ -1,0 +1,7 @@
+[
+ {
+  "input": "1\n5\n1 2 2 3 2\n",
+  "output": "0 1 1 0 0\n",
+  "explanation": "Học sinh $2$ và $3$ nhìn thấy nhau. Học sinh $5$ bị học sinh $4$ che."
+ }
+]

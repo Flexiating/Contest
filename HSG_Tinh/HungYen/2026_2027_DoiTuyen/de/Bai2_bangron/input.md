@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, L, R$ $(1 \le L \le R \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa xâu $s$.

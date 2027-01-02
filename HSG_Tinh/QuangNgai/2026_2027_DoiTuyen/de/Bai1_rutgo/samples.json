@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n2\n3 2\n3\n2 3 2\n",
+  "output": "A\nB\n",
+  "explanation": "Ván đầu: An rút $1$ que ở đống $2$ que thì còn hai đống $3$ và $1$; Bình đưa đống $3$ về $2$, An đưa $2$ về $1$ và Bình hết nước đi."
+ }
+]

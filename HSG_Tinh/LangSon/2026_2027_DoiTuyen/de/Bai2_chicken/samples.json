@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6\n1 2\n1 5\n3 1\n3 3\n5 2\n5 3\n4\n2 2\n3 4\n4 2\n4 5\n",
+  "output": "3\n",
+  "explanation": "Chỉ con gà ở $(4, 5)$ không an toàn."
+ }
+]

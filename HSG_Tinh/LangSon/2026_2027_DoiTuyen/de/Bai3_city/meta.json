@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lang-son-2026-dt-city",
+ "title": "Hai trạm phát điện",
+ "code": "CITY",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 4000
+   },
+   "M": {
+    "min": 1,
+    "max": 150000
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, M$ $(2 \le N \le 4000;\ 1 \le M \le 1{,}5 \cdot 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $U_i, V_i, W_i$ $(U_i \ne V_i;\ 1 \le W_i \le 10^9)$. Giữa hai thành phố có thể có nhiều đường dây. Nếu xây mọi đường dây thì các thành phố đều nối được với nhau.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa $A, B$ $(A \ne B)$.

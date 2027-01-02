@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m, S, q$ $(1 \le n \le 10^5;\ n - 1 \le m \le 1{,}2 \cdot 10^5;\ 1 \le S \le n;\ 1 \le q \le 9 \cdot 10^4)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u, v, w$ là hai đầu và độ dài của một con đường $(1 \le w \le 10^9)$.
+- $q$ dòng cuối, mỗi dòng chứa một sự kiện $(1 \le u, v \le n;\ 1 \le x \le 10^9)$.

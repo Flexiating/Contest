@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $N$ số nguyên từ $1$ tới $10^6$.

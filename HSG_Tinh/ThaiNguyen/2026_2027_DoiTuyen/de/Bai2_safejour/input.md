@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M, K$ $(1 \le N, K \le 10^5;\ 1 \le M \le 1{,}8 \cdot 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $u_i, v_i, d_i$ $(1 \le u_i, v_i \le N;\ 1 \le d_i \le 10^9)$.

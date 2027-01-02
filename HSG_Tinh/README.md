@@ -60,6 +60,11 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `HaTinh/2026_2027` | Hà Tĩnh lớp 12, năm học 2026-2027 | DONGKIEN, THUNHAN, SUCO |
 | `QuangTri/2026_2027` | Quảng Trị, 30/11/2026 | HOADANG, LOINHUAN, CHIADOI, TRUNGCHUYEN |
 | `GiaLai/2026_2027` | Gia Lai lớp 12, 06 và 07/10/2026 | BANBE, KHOIMAU, DIAHINH, CANBANG, TAILIEU, TONGXOR |
+| `HungYen/2026_2027_DoiTuyen` | Chọn đội tuyển Hưng Yên | CHIABUT, BANGRON, MECUNG |
+| `LangSon/2026_2027_DoiTuyen` | Chọn đội tuyển Lạng Sơn, 15 và 16/09/2026 | SEE, CHICKEN, CITY, MAUSON, TEMIS, EVALUATE |
+| `QuangNgai/2026_2027_DoiTuyen` | Chọn đội tuyển Quảng Ngãi, 17 và 18/09/2026 | RUTGO, RENLUYEN, ONGDAN, TIEPSUC, PHANKHU, CUUHO |
+| `SonLa/2026_2027_DoiTuyen` | Chọn đội tuyển Sơn La, 12/09/2026 | CPNT, MODEL, SEQ |
+| `ThaiNguyen/2026_2027_DoiTuyen` | Chọn đội tuyển Thái Nguyên, 10/09/2026 | INCLAYER, SAFEJOUR, LAKECAMP |
 
 Trong mỗi đề:
 

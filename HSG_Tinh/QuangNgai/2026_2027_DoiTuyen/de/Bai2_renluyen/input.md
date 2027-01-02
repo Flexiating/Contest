@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $v_1, v_2, \ldots, v_n$ $(1 \le v_i \le 10^9)$.
+- Dòng thứ ba chứa $w_1, w_2, \ldots, w_n$ $(1 \le w_i \le 10^9)$.

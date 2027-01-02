@@ -1,0 +1,2 @@
+- Dòng đầu chứa $q$ $(1 \le q \le 10)$.
+- Mỗi ván gồm hai dòng: dòng đầu chứa $n$ $(1 \le n \le 10^5)$, dòng sau chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^{18})$.

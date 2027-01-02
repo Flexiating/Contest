@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 10^5)$.
+- Dòng thứ hai chứa $t_1, t_2, \ldots, t_n$ $(1 \le t_i \le n)$.
+- Dòng thứ ba chứa $g_1, g_2, \ldots, g_n$ $(1 \le g_i \le 10^9)$.
+- $q$ dòng cuối, mỗi dòng chứa $u, k$ $(1 \le u \le n;\ 0 \le k \le 10^9)$.

@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên $N, M$ $(1 \le N \le 2 \cdot 10^5;\ N - 1 \le M \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa bốn số nguyên $s, t, h_s, h_t$ $(1 \le s, t \le N;\ 1 \le h_s, h_t \le 10^9)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa ba số nguyên $u, v, c$ $(u \ne v;\ 1 \le c \le 10^9)$.

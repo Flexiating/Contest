@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(1 \le N \le 2 \cdot 10^5)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai trạm được nối bởi một đường truyền.

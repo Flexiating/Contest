@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ho-chi-minh-2026-dt-embed",
+ "title": "Giá trị đại diện",
+ "code": "EMBED",
+ "label": "Bài 1",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 200000
+   },
+   "K": {
+    "min": 1,
+    "max": 200000
+   },
+   "a_i": {
+    "min": 0,
+    "max": 1000000000
+   }
+  }
+ }
+}

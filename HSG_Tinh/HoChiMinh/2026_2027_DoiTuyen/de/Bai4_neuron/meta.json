@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-ho-chi-minh-2026-dt-neuron",
+ "title": "Mạng nơ-ron",
+ "code": "NEURON",
+ "label": "Bài 4",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "L": {
+    "min": 2,
+    "max": 10
+   },
+   "N_i": {
+    "min": 1,
+    "max": 20
+   },
+   "K": {
+    "min": 1,
+    "max": 20
+   }
+  }
+ }
+}

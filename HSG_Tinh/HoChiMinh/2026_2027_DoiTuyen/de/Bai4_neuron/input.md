@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên $L, K$ $(2 \le L \le 10;\ 1 \le K \le N_L)$.
+- Dòng thứ hai chứa $N_1, \ldots, N_L$ $(1 \le N_i \le 20)$.
+- Tiếp theo là $L - 1$ nhóm dòng. Nhóm thứ $i$ gồm $N_i$ dòng, dòng thứ $u$ chứa $N_{i+1}$ số, số thứ $v$ là $W_i(u, v)$.

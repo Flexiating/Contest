@@ -1,0 +1,17 @@
+[
+ {
+  "input": "7 2\n1 3 10 20 19 9 2\n",
+  "output": "5\n",
+  "explanation": "Chọn hai giá trị đại diện $5$ và $15$: các số $1, 2, 3, 9, 10$ gán cho $5$, các số $19, 20$ gán cho $15$."
+ },
+ {
+  "input": "5 3\n10 2 7 2 10\n",
+  "output": "0\n",
+  "explanation": ""
+ },
+ {
+  "input": "4 1\n1 3 8 10\n",
+  "output": "5\n",
+  "explanation": ""
+ }
+]

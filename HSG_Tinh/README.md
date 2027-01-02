@@ -8,6 +8,7 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `HaNoi/2026_2027_BangB` | Hà Nội lớp 12, bảng B, 15/09/2026 | CHINHPHUONG, SANLAP, CONGHUONG, TUYENXE |
 | `HaNoi/2025_2026_BangA` | Hà Nội lớp 12, bảng A, 22/09/2025 | TTNT, DL, RC, DF, TT |
 | `HaNoi/2025_2026_BangB` | Hà Nội lớp 12, bảng B, 22/09/2025 | SBD, CHC, DDC, XDB, TKB |
+| `HoChiMinh/2026_2027_DoiTuyen` | TP. Hồ Chí Minh, chọn đội tuyển quốc gia, năm học 2026-2027 | EMBED, SKYBRIDGE, DATACENTER, NEURON, BLOCKAGE, DRONE |
 
 Trong mỗi đề:
 

@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-ho-chi-minh-2026-dt-datacenter",
+ "title": "Trung tâm dữ liệu",
+ "code": "DATACENTER",
+ "label": "Bài 3",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 200000
+   }
+  }
+ }
+}

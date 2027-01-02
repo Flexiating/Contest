@@ -1,0 +1,5 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa toạ độ của một điểm, lần lượt từ điểm $0$.
+- Dòng tiếp theo chứa $T$ $(1 \le T \le 7 \cdot 10^4)$.
+- $T$ dòng cuối, mỗi dòng chứa một thao tác $(0 \le i < N;\ 0 \le L \le R < N)$.
+- Các toạ độ là số nguyên có trị tuyệt đối không quá $10^9$.

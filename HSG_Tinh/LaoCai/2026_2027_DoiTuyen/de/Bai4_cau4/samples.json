@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7 4\n3 2 3 2 1 2 3\n1 2 5\n2 3 5\n3 5 3\n7 7 5\n",
+  "output": "4\n",
+  "explanation": "Sửa các đoạn $1, 2, 3, 7$ tốn $11$, thu được $15$ từ các cuộc đua $1, 2, 4$."
+ }
+]

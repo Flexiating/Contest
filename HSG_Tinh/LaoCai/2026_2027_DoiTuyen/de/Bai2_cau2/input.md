@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, c$ $(1 \le n \le 5 \cdot 10^5;\ -10^6 \le c \le 10^6)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(-10^6 \le a_i \le 10^6)$.

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-phu-tho-2026-dt-bai2",
+ "title": "Quy hoạch",
+ "code": "BAI2",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 10
+   }
+  }
+ }
+}

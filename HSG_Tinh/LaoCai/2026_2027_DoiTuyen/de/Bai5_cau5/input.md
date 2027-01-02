@@ -1,0 +1,5 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 1{,}2 \cdot 10^5)$.
+- Dòng thứ hai chứa $w_1, w_2, \ldots, w_n$ $(1 \le w_i \le 10^9)$.
+- Dòng thứ ba chứa $n - 1$ số, lần lượt là cha của các đỉnh $2, 3, \ldots, n$.
+- Dòng tiếp theo chứa $Q$ $(1 \le Q \le 1{,}2 \cdot 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa $v, k$ $(1 \le v, k \le n)$.

@@ -65,6 +65,10 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `QuangNgai/2026_2027_DoiTuyen` | Chọn đội tuyển Quảng Ngãi, 17 và 18/09/2026 | RUTGO, RENLUYEN, ONGDAN, TIEPSUC, PHANKHU, CUUHO |
 | `SonLa/2026_2027_DoiTuyen` | Chọn đội tuyển Sơn La, 12/09/2026 | CPNT, MODEL, SEQ |
 | `ThaiNguyen/2026_2027_DoiTuyen` | Chọn đội tuyển Thái Nguyên, 10/09/2026 | INCLAYER, SAFEJOUR, LAKECAMP |
+| `LaoCai/2026_2027_DoiTuyen` | Chọn đội tuyển Lào Cai, 15 và 16/09/2026 | CAU1, CAU2, CAU3, CAU4, CAU5, CAU6 |
+| `NinhBinh/2026_2027_DoiTuyen` | Chọn đội tuyển Ninh Bình, 15/09/2026 và ngày thứ hai | GOODCHAR, DISTANCE, TREE, DVIRUS, CIRCUIT, PRODUCT |
+| `PhuTho/2026_2027_DoiTuyen` | Chọn đội tuyển Phú Thọ, 18 và 19/09/2026 | BAI1, BAI2, BAI3, BAI4, BAI5, BAI6 |
+| `TuyenQuang/2026_2027_DoiTuyen` | Chọn đội tuyển Tuyên Quang | CHANLE, DAYCON, DODAI, ROBOT, XEPTHE, NGUYHIEM |
 
 Trong mỗi đề:
 

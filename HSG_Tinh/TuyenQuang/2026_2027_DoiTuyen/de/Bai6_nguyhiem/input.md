@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m, k, s, t$ $(1 \le n, m \le 10^5;\ 0 \le k \le 20;\ 1 \le s, t \le n)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u_i, v_i, w_i$ $(1 \le w_i \le 10^9)$.

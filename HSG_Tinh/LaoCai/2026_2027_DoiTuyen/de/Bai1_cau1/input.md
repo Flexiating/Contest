@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, Q$ $(1 \le n, Q \le 1{,}2 \cdot 10^5)$.
+- Dòng thứ hai chứa $A_1, A_2, \ldots, A_n$ $(1 \le A_i \le 10^9)$.
+- $Q$ dòng cuối, mỗi dòng chứa $L, R, K$ $(1 \le L \le R \le n;\ 1 \le K \le 10^9)$.

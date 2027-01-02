@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-ninh-binh-2026-dt-dvirus",
+ "title": "Virus",
+ "code": "DVIRUS",
+ "label": "Bài 4",
+ "exam_points": null,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "T": {
+    "min": 1,
+    "max": 3
+   }
+  }
+ }
+}

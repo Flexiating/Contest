@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n, m \le 1{,}2 \cdot 10^5)$.
+- Dòng thứ hai chứa $c_1, c_2, \ldots, c_n$ $(0 \le c_i \le 10^9)$.
+- $m$ dòng cuối, mỗi dòng chứa $l_j, r_j, p_j$ $(1 \le l_j \le r_j \le n;\ 1 \le p_j \le 10^9)$.

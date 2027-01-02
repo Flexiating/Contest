@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-phu-tho-2026-dt-bai3",
+ "title": "Nới dãy",
+ "code": "BAI3",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "t": {
+    "min": 1,
+    "max": 10000
+   }
+  }
+ }
+}

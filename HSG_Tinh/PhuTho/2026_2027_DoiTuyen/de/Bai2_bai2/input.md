@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, K$ $(1 \le n \le 10^5;\ 1 \le K \le 10)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $x_1, y_1, x_2, y_2$ của một khu đất $(0 \le x_1 < x_2 \le 10^9;\ 0 \le y_1 < y_2 \le 10^9)$.

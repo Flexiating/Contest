@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 3)$.
+- $T$ dòng tiếp theo, mỗi dòng chứa $N$ chữ số viết liền nhau là sức mạnh của các con virus $(1 \le N \le 1{,}5 \cdot 10^5)$.

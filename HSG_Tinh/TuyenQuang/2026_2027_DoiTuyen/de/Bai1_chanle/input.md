@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 10^6;\ 0 \le k \le n)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^9)$.

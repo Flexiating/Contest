@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 1{,}7 \cdot 10^5)$.
+- $n - 1$ dòng tiếp theo, mỗi dòng chứa $u, v, w$ là hai đầu và độ dài của một cây cầu $(1 \le w \le 10^9)$.

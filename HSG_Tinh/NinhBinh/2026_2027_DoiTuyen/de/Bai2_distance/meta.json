@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-ninh-binh-2026-dt-distance",
+ "title": "Khoảng cách",
+ "code": "DISTANCE",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

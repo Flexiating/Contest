@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $n$ số nguyên đôi một khác nhau $x_1, x_2, \ldots, x_n$ $(1 \le x_i \le 10^9)$.

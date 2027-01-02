@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 2\n1 2 3 6 5 3\n2 5 3\n3 3 2\n",
+  "output": "2\n0\n",
+  "explanation": "Trong các số $2, 3, 6, 5$ có hai số không lớn hơn $3$."
+ }
+]

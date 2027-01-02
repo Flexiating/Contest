@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 3000;\ n \le m \le 3 \cdot 10^6)$.
+- Dòng thứ hai chứa xâu $T$.
+- Dòng thứ ba chứa xâu $S$.

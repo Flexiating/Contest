@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, Q, C$ $(1 \le n, Q \le 10^5;\ 0 \le C \le 10^9)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^9)$.
+- $Q$ dòng cuối, mỗi dòng mô tả một thao tác $(1 \le l \le r \le n;\ 0 \le h \le 10^9)$.

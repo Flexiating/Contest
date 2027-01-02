@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, K$ $(1 \le N \le 190\,000;\ 1 \le K \le 20)$.
+- Dòng thứ hai chứa $M_1, M_2, \ldots, M_K$ $(1 \le M_j \le 10^9)$.
+- $N$ dòng cuối, dòng thứ $i$ chứa $K$ số là điểm các bài của học sinh $i$, điểm bài $j$ từ $0$ tới $M_j$.
+- Đặt $P = (M_1 + 1)(M_2 + 1) \ldots (M_K + 1)$. Dữ liệu luôn thoả mãn ít nhất một điều kiện: $N \le 1000$, hoặc $K \le 2$, hoặc $P \le 3 \cdot 10^5$.

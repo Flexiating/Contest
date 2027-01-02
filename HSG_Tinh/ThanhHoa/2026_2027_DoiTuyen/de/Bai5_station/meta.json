@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-thanh-hoa-2026-dt-station",
+ "title": "Đặt trạm",
+ "code": "STATION",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 20000
+   },
+   "K": {
+    "min": 1,
+    "max": 30
+   }
+  }
+ }
+}

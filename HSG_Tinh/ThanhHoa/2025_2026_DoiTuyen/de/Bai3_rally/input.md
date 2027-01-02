@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, Q$ $(2 \le N \le 150\,000;\ 1 \le Q \le 10^5)$.
+- Dòng thứ hai chứa $N$ chữ cái viết liền, chữ cái thứ $i$ là của đỉnh $i$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một cạnh.
+- $Q$ dòng cuối, mỗi dòng chứa $u, v$ và xâu $A$ gồm các chữ cái thường. Tổng độ dài các xâu $A$ không quá $3 \cdot 10^5$.

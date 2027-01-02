@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, K$ $(1 \le n \le 20\,000;\ 1 \le K \le \min(30, n))$.
+- Dòng thứ hai chứa $x_1, x_2, \ldots, x_n$ $(0 \le x_1 < x_2 < \ldots < x_n \le 10^5)$.
+- Dòng thứ ba chứa $w_1, w_2, \ldots, w_n$ $(1 \le w_i \le 10^4)$.
+- Dòng thứ tư chứa $c_1, c_2, \ldots, c_n$ $(0 \le c_i \le 10^9)$.

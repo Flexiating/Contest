@@ -1,0 +1,17 @@
+[
+ {
+  "input": "5 2 5\n1 9 4 6 7\n",
+  "output": "2\n",
+  "explanation": "Đặt tường sau quân $1$ và sau quân $3$, chỉ quân $1$ và quân $3$ đổ."
+ },
+ {
+  "input": "5 1 42\n13 37 47 11 42\n",
+  "output": "4\n",
+  "explanation": ""
+ },
+ {
+  "input": "2 1 10\n10 9\n",
+  "output": "2\n",
+  "explanation": "Cả hai quân đều tự đổ."
+ }
+]

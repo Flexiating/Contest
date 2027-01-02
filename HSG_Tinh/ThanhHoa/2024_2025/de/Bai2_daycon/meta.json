@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-thanh-hoa-2024-daycon",
+ "title": "Dãy con",
+ "code": "DAYCON",
+ "label": "Bài 2",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

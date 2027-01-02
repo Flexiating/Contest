@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 3)$.
+- Mỗi bộ gồm ba dòng: dòng đầu chứa $N$ $(1 \le N \le 2 \cdot 10^5)$, dòng thứ hai chứa $a_1, a_2, \ldots, a_N$, dòng thứ ba chứa $b_1, b_2, \ldots, b_N$. Mỗi dãy là một hoán vị của $1, 2, \ldots, N$.
+- Tổng các $N$ không quá $270\,000$.

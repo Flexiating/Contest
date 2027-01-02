@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ n - 1 \le m \le 160\,000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u, v, w$ $(1 \le u, v \le n;\ u \ne v;\ 1 \le w \le 10^9)$: con đường nối $u$ và $v$ có chi phí $w$. Hai thành phố có không quá một con đường nối trực tiếp.

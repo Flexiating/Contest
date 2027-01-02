@@ -1,0 +1,12 @@
+[
+ {
+  "input": "3 12\naab\nabcnbaabfkjd\n",
+  "output": "2\n",
+  "explanation": "Hai đoạn là `baa` và `aab`."
+ },
+ {
+  "input": "3 4\nabc\na**c\n",
+  "output": "2\n",
+  "explanation": "Cả hai đoạn `a**` và `**c` đều được."
+ }
+]

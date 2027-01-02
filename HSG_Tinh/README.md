@@ -19,6 +19,10 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `NgheAn/2026_2027_DoiTuyen` | Chọn đội tuyển Nghệ An, buổi đầu 11/09/2026 | DUDAY, KIMTUTAP, DANHSACH, XEPHAU, NGAPLUT, TAXI |
 | `NgheAn/2025_2026_BangA` | Nghệ An lớp 12, bảng A, năm học 2025-2026 | MAHANG, NHIENLIEU, HOADEP |
 | `ThanhHoa/2026_2027` | Thanh Hóa, năm học 2026-2027 | TONGUOC, TINHNGUYEN, NONGLEN, LEOBAC, HUYETMACH |
+| `ThanhHoa/2026_2027_DoiTuyen` | Chọn đội tuyển Thanh Hóa, 11 và 12/09/2026 | NUMPATHS, SPANEDGE, BARRIER, MONITOR, STATION, PLAYDOM |
+| `ThanhHoa/2025_2026` | Thanh Hóa, năm học 2025-2026 | CAPSO, OTOBAY, CUNGNHAU, XAUCON, BOHOA |
+| `ThanhHoa/2025_2026_DoiTuyen` | Chọn đội tuyển Thanh Hóa, 23 và 24/09/2025 | WONDERFUL, ZEN, RALLY, RING, SUPERIOR, ARRAY |
+| `ThanhHoa/2024_2025` | Thanh Hóa, năm học 2024-2025 | CHIAHET, DAYCON, MATMA, SANDAU, NGANXEP |
 | `Hue/2026_2027_DoiTuyen` | Chọn đội tuyển Huế, năm học 2026-2027 | LIGHT, SUGGEST, ABGAME, FULLPATH |
 | `KhanhHoa/2026_2027` | Khánh Hòa, 22 và 23/09/2026 | SOSANH, HAINAM, HANHTRINH, LAYHANG, SAPXEP, CAYTHAN |
 | `DakLak/2026_2027_DoiTuyen` | Chọn đội tuyển Đắk Lắk, 22 và 23/09/2026 | ANNINH, LOINHUAN, XEBUYT, TAPTHUAN, MANG, MECUNG |

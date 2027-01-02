@@ -1,0 +1,12 @@
+[
+ {
+  "input": "3 2\nABC\n",
+  "output": "-1\n",
+  "explanation": ""
+ },
+ {
+  "input": "8 2\nAABCAABA\n",
+  "output": "3\n",
+  "explanation": "Xâu `AAB` xuất hiện ở vị trí $1$ và vị trí $5$."
+ }
+]

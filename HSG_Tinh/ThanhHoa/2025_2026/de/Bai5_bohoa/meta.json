@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-thanh-hoa-2025-bohoa",
+ "title": "Bó hoa",
+ "code": "BOHOA",
+ "label": "Bài 5",
+ "exam_points": 2,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   },
+   "k": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

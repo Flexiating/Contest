@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-tra-vinh-2025-soc",
+ "title": "Sóc",
+ "code": "SOC",
+ "label": "Bài 3",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "K": {
+    "min": 1,
+    "max": 100
+   }
+  }
+ }
+}

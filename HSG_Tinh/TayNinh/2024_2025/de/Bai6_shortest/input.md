@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, M_1, M_2$ $(3 \le N \le 30\,000;\ 1 \le M_1, M_2 \le 120\,000)$.
+- $M_1$ dòng tiếp theo, mỗi dòng chứa $a, b, w$: tuyến đường bộ từ $a$ tới $b$ dài $w$ $(1 \le w \le 100)$.
+- $M_2$ dòng tiếp theo mô tả các tuyến đường sắt theo cùng cách.
+- Dòng cuối chứa $U, V$ $(U \ne V)$.

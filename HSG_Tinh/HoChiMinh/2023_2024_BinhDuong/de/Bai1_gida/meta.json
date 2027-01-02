@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-binh-duong-2023-gida",
+ "title": "Giao đấu",
+ "code": "GIDA",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

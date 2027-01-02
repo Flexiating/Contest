@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-tay-ninh-2024-tree",
+ "title": "Bảo tồn rừng quốc gia",
+ "code": "TREE",
+ "label": "Bài 3",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "q": {
+    "min": 2,
+    "max": 100000
+   }
+  }
+ }
+}

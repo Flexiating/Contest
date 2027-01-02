@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 10^5)$.
+- Dòng thứ hai chứa trình độ của đội khách $a_1, \ldots, a_n$ $(1 \le a_i \le 10^9)$.
+- Dòng thứ ba chứa trình độ của đội chủ nhà $b_1, \ldots, b_n$ $(1 \le b_i \le 10^9)$.

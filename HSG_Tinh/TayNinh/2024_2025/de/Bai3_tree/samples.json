@@ -1,0 +1,7 @@
+[
+ {
+  "input": "8\n+ 0\n+ 0\n+ 0\n- 1\n? 0\n+ 2\n- 3\n? 2\n",
+  "output": "3\n2\n",
+  "explanation": "Lúc hỏi lần đầu, cây còn các đỉnh $0, 2, 3$. Đỉnh $4$ được thêm làm con của đỉnh $2$."
+ }
+]

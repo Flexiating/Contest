@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M, K$ $(1 \le M \le N \le 2 \cdot 10^5;\ 1 \le K \le \min(N, 200))$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(1 \le A_i \le 10^9)$.

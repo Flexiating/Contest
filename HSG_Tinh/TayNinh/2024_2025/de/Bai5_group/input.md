@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n \le 200\,000;\ 1 \le q \le 100\,000)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_n$ $(|a_i| \le 10^8)$.
+- $q$ dòng tiếp theo, mỗi dòng mô tả một sự kiện $(1 \le l \le r \le n;\ |x| \le 10^8)$.

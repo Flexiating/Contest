@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-tay-ninh-2024-music",
+ "title": "Bản nhạc hoàn hảo",
+ "code": "MUSIC",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 4,
+    "max": 300000
+   }
+  }
+ }
+}

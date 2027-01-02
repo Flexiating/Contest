@@ -1,0 +1,12 @@
+[
+ {
+  "input": "2\n",
+  "output": "9\n",
+  "explanation": "$1^3 + 2^3 = 9$."
+ },
+ {
+  "input": "3\n",
+  "output": "36\n",
+  "explanation": ""
+ }
+]

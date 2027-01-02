@@ -21,6 +21,9 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `DongThap/2025_2026_DoiTuyen` | Chọn đội tuyển Đồng Tháp, 16/09/2025 | STSYS, DNASEQ, ORCONF |
 | `VinhLong/2025_2026_DoiTuyen` | Chọn đội tuyển Vĩnh Long, 20/09/2025 | ANGUYENTO, BNHANQUA, CGHEPDOI, DINTL, EDCON, FVLT |
 | `DongThap/2023_2024_TienGiang` | Tiền Giang (nay thuộc Đồng Tháp), 27/02/2024 | PRIME, EXLIST, ANT |
+| `TayNinh/2024_2025` | Tây Ninh, 25 và 26/09/2024 | MUSIC, CAKE, TREE, COVER, GROUP, SHORTEST |
+| `HoChiMinh/2023_2024_BinhDuong` | Bình Dương (nay thuộc TP. Hồ Chí Minh), 20/10/2023 | GIDA, DUONGHOA, VANCHUYEN |
+| `VinhLong/2024_2025_TraVinh` | Trà Vinh (nay thuộc Vĩnh Long), năm học 2024-2025 | CHIENTHANG, KHOBAU, SOC |
 | `DongNai/2025_2026_BangA` | Đồng Nai, bảng A, 22/01/2026 | PHATQUA, HANGRAO, CAMBIEN, PHITIEU |
 | `DongNai/2025_2026_BangB` | Đồng Nai, bảng B, 22/01/2026 | SOMM, HOITRAI, DRONE, NGUYENTO, ROBOT |
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |

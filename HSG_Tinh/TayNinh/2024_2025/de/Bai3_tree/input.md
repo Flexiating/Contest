@@ -1,0 +1,2 @@
+- Dòng đầu chứa $q$ $(1 < q \le 10^5)$.
+- $q$ dòng tiếp theo, mỗi dòng mô tả một thao tác.

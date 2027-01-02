@@ -55,6 +55,11 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |
 | `VinhLong/2025_2026` | Vĩnh Long, 23/01/2026 | B1XT, B2CL, B3ND |
 | `AnGiang/2025_2026` | An Giang, 13/03/2026 | BIENDOI, SODEP, DAYCON |
+| `QuangNinh/2026_2027` | Quảng Ninh, 03/12/2026 | CNT, REC, SPL, CAR |
+| `BacNinh/2026_2027_DoiTuyen` | Chọn đội tuyển Bắc Ninh, 15 và 16/09/2026 | TASK, MAP, NETWORK, SEQ, GAME, FPATH |
+| `HaTinh/2026_2027` | Hà Tĩnh lớp 12, năm học 2026-2027 | DONGKIEN, THUNHAN, SUCO |
+| `QuangTri/2026_2027` | Quảng Trị, 30/11/2026 | HOADANG, LOINHUAN, CHIADOI, TRUNGCHUYEN |
+| `GiaLai/2026_2027` | Gia Lai lớp 12, 06 và 07/10/2026 | BANBE, KHOIMAU, DIAHINH, CANBANG, TAILIEU, TONGXOR |
 
 Trong mỗi đề:
 

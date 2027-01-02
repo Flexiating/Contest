@@ -1,0 +1,17 @@
+[
+ {
+  "input": "aabaab\n",
+  "output": "4\n",
+  "explanation": "Các xâu con ở vị trí $1..2$, $1..6$, $3..6$ và $5..6$."
+ },
+ {
+  "input": "acbbaca\n",
+  "output": "3\n",
+  "explanation": "Ba xâu con là `acbbac`, `cbbaca`, `bb`."
+ },
+ {
+  "input": "toiyeuquangtri\n",
+  "output": "0\n",
+  "explanation": ""
+ }
+]

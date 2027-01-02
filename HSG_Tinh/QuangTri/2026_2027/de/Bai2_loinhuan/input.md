@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le M \le N \le 10^6)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_N$ $(-10^9 \le a_i \le 10^9)$.

@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m, a$ $(2 \le n \le 2000;\ 1 \le m \le 10^4;\ 1 \le a \le 200)$.
+- Dòng thứ hai chứa $t_1, t_2, \ldots, t_n$ $(t_i = -1$ hoặc $0 \le t_i \le 1000)$.
+- $m$ dòng cuối, mỗi dòng chứa $u_i, v_i, w_i$ là hai đầu và độ dài của một con đường $(u_i \ne v_i;\ 1 \le w_i \le 10^4)$.

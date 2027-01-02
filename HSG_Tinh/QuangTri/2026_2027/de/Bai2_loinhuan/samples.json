@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 3\n4 -5 6 9 -12 7\n",
+  "output": "10\n",
+  "explanation": "Ba gian hàng $2, 3, 4$ có tổng $-5 + 6 + 9 = 10$."
+ }
+]

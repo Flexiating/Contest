@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m, q$ $(2 \le n \le 5 \cdot 10^4;\ n - 1 \le m \le 10^5;\ 1 \le q \le 10^5)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa hai đầu của một đường nối.
+- $q$ dòng cuối, mỗi dòng chứa $u, v, w, k$ $(1 \le u, v, w \le n;\ 0 \le k \le n)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 2 \cdot 10^5;\ 1 \le m \le 10^9)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $s_i, t_i, c_i$ $(0 \le s_i, c_i \le 10^9;\ 1 \le t_i \le 10^9)$.

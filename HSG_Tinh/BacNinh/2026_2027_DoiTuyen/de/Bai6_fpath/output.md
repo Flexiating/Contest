@@ -1,0 +1,2 @@
+- Dòng đầu ghi số địa điểm tìm được, hoặc $0$ nếu không có.
+- Nếu có, dòng thứ hai ghi các địa điểm đó theo thứ tự tăng dần.

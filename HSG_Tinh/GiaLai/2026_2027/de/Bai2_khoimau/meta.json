@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-gia-lai-2026-khoimau",
+ "title": "Xếp khối màu",
+ "code": "KHOIMAU",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "T": {
+    "min": 1,
+    "max": 5
+   }
+  }
+ }
+}

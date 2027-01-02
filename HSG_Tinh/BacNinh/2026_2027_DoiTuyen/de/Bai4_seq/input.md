@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^5)$.
+- $q$ dòng cuối, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

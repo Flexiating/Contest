@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-quang-ninh-2026-cnt",
+ "title": "Đếm bội",
+ "code": "CNT",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "l": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "r": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "a": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "b": {
+    "min": 1,
+    "max": 1000000000
+   }
+  }
+ }
+}

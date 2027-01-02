@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, k, m, t$ $(n \le 100;\ m \le 1000;\ t$ là số hiệu dự án$)$.
+- Dòng thứ hai chứa số hiệu của $k$ trạm chính.
+- $m$ dòng cuối, mỗi dòng chứa $u, v, w$ $(1 \le w \le 10^6)$.
+- Dữ liệu đảm bảo thực hiện được dự án.

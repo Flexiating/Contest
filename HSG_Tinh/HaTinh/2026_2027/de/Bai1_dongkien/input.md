@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, K, L$ $(1 \le n \le 2 \cdot 10^5;\ 1 \le K, L \le n;\ n \le K \cdot L)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^9)$.

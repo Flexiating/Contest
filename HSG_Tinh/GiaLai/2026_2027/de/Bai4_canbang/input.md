@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 6)$.
+- Mỗi bộ: dòng đầu chứa $m, n, k$ $(1 < m \cdot n \le 60\,000;\ 0 \le k \le 1000)$, $m$ dòng tiếp theo, mỗi dòng chứa $n$ kí tự.

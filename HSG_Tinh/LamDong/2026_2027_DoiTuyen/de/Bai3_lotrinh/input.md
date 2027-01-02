@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, m$ $(1 \le m \le n \le 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$.
+- $n - 1$ dòng cuối, mỗi dòng chứa hai đầu của một con đường.
+- Luôn có ít nhất một lộ trình.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $Q$ $(1 \le Q \le 50\,000)$.
+- $Q$ dòng tiếp theo, mỗi dòng chứa $N, K, X, D$ $(0 \le X < K \le N \le 10^{18};\ 1 \le D \le N + 1)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $M, N$ $(1 \le M, N \le 600)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $N$ số nguyên từ $0$ tới $10^9$.

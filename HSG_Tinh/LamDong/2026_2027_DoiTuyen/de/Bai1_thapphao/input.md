@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 10^5)$.
+- Dòng thứ hai chứa xâu $s$ độ dài $n$.
+- $q$ dòng cuối, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

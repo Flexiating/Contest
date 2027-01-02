@@ -1,0 +1,3 @@
+- Dòng đầu chứa xâu $s$ độ dài $n$ $(1 \le n \le 50\,000)$.
+- Dòng thứ hai chứa $q$ $(1 \le q \le 50\,000)$.
+- $q$ dòng cuối, mỗi dòng chứa $u, v$ $(1 \le u \le v \le n)$.

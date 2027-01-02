@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(2 \le n \le 500;\ 1 \le q \le 150\,000)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $n$ số $a_{ij}$ $(1 \le a_{ij} \le 10^5)$.
+- $q$ dòng cuối, mỗi dòng chứa $x, y, u, v$; hai ô $(x, y)$ và $(u, v)$ khác nhau.

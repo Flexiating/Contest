@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lam-dong-2026-dt-hoanvi",
+ "title": "Hoán vị",
+ "code": "HOANVI",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "k": {
+    "min": 2,
+    "max": 300000
+   },
+   "n": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+[
+ {
+  "input": "8\n5 1 9 1 9 9 9\n",
+  "output": "5\n",
+  "explanation": "Dừng ở trạm $1$ (trả $1$), trạm $2$ (trả $2$, thêm một lớp áo), trạm $4$ và trạm $6$ (mỗi trạm trả $1$)."
+ }
+]

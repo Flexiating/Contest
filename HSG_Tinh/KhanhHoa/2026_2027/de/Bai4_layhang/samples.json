@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 4 2\nS##X\n....\n....\n...X\n",
+  "output": "14\n",
+  "explanation": "Một chuyến lấy cả hai món: từ trạm tới món ở góc trên bên phải, xuống món ở góc dưới bên phải rồi về trạm."
+ }
+]

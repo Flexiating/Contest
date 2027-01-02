@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ 1 \le m \le 160\,000)$.
+- Dòng thứ hai chứa $s, t$, dòng thứ ba chứa $u, v$ $(s \ne t;\ u \ne v)$.
+- $m$ dòng cuối, mỗi dòng chứa $a_i, b_i, c_i$ $(1 \le c_i \le 10^9)$. Từ điểm nào cũng đi được tới mọi điểm khác.

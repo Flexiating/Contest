@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 10^5)$.
+- Dòng thứ hai chứa hoán vị $a$, dòng thứ ba chứa hoán vị $b$.
+- $q$ dòng cuối, mỗi dòng chứa $x, y, u, v$ $(1 \le x \le y \le n;\ 1 \le u \le v \le n)$.

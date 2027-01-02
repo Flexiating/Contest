@@ -1,0 +1,3 @@
+- Dòng đầu chứa $k, n$ $(2 \le k \le 3 \cdot 10^5;\ 1 \le n \le 10^5)$.
+- Dòng thứ hai chứa hoán vị gốc.
+- $n$ dòng cuối, mỗi dòng chứa $a, b$ $(1 \le a < b \le k)$.

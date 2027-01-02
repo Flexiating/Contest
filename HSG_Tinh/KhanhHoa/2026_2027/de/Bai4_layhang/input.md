@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M, K$ $(1 \le N, M \le 500;\ 1 \le K \le 22)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $M$ kí tự. Bảng có đúng một kí tự `S` và đúng $K$ kí tự `X`.

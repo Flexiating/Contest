@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(6 \le n \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(|a_i| \le 10^9)$.

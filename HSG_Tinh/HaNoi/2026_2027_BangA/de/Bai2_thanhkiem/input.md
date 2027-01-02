@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(1 \le N \le 10^5)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa hai số nguyên dương $a_i, b_i$ $(1 \le a_i, b_i \le 10^9)$.

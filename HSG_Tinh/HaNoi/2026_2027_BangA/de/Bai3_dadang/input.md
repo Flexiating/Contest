@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên dương $K$ và $X$ $(1 \le K \le 26;\ 1 \le X \le 10^5)$.
+- Dòng thứ hai chứa chuỗi $S$ chỉ gồm các chữ cái thường, độ dài không quá $10^5$.

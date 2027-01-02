@@ -10,6 +10,7 @@
 | `PreVOI_MinhfxbCP_Ngay2` | PreVOI MinhfxbCP ngày 2 | THEMAYMAN, PHATSONG, KENHTUOI |
 | `PREVOI_CoThu_Ngay1` | PREVOI cô Thu, ngày 1 | EVENSUB, SIMULATION, LOTTERY |
 | `PreVOI_LQL_Ngay5` | PREVOI LQL ngày 5 | STREETFOOD, DRONE, ISASIGNAL |
+| `HSG_Tinh` | Đề học sinh giỏi các tỉnh, mỗi tỉnh một thư mục | xem `HSG_Tinh/README.md` |
 
 Mỗi ngày thi có:
 

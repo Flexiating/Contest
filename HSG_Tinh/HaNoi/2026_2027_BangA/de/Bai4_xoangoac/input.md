@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(1 \le N \le 10^5)$.
+- Dòng thứ hai chứa chuỗi $S$.

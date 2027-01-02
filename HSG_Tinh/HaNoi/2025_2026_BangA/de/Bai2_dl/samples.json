@@ -1,0 +1,7 @@
+[
+ {
+  "input": "VDVVDDVVD\n",
+  "output": "6\n",
+  "explanation": "Đoạn từ vị trí $3$ tới vị trí $8$ là `VVDDVV`, có $4$ đèn vàng và $2$ đèn đỏ."
+ }
+]

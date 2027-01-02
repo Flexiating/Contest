@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4\n3 2\n2 4\n4 1\n1 3\n",
+  "output": "3\n",
+  "explanation": "Thanh $4$ kém thanh $2$ ở cả hai chỉ số nên vô dụng. Ba thanh còn lại hữu ích."
+ }
+]

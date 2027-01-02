@@ -1,0 +1,12 @@
+[
+ {
+  "input": "2 3\nabcacbabac\n",
+  "output": "6\n",
+  "explanation": "Chọn đoạn `acbaba` rồi đổi `c` thành `b`, được `abbaba`: mỗi chữ `a`, `b` xuất hiện $3$ lần."
+ },
+ {
+  "input": "2 2\nabcde\n",
+  "output": "-1\n",
+  "explanation": "Cả chuỗi chỉ có năm chữ cái khác nhau, thay một kí tự không thể tạo ra hai chữ cái cùng xuất hiện $2$ lần."
+ }
+]

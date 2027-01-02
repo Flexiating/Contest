@@ -1,0 +1,12 @@
+[
+ {
+  "input": "6 5\n898196\n",
+  "output": "4\n888188\n",
+  "explanation": "Đổi hai chữ số $9$ và chữ số $6$ thành $8$: $1 + 1 + 2 = 4$."
+ },
+ {
+  "input": "10 6\n0001112223\n",
+  "output": "3\n0000002223\n",
+  "explanation": ""
+ }
+]

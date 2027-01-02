@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, K$ $(1 \le N, K \le 10^5)$.
+- Dòng thứ hai chứa xâu $S$.

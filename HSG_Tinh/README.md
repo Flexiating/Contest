@@ -18,11 +18,21 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `NgheAn/2026_2027_BangA` | Nghệ An lớp 12, bảng A, năm học 2026-2027 | KYDIEU, HANGHOA, ROBOT |
 | `NgheAn/2026_2027_DoiTuyen` | Chọn đội tuyển Nghệ An, buổi đầu 11/09/2026 | DUDAY, KIMTUTAP, DANHSACH, XEPHAU, NGAPLUT, TAXI |
 | `NgheAn/2025_2026_BangA` | Nghệ An lớp 12, bảng A, năm học 2025-2026 | MAHANG, NHIENLIEU, HOADEP |
+| `NgheAn/2023_2024` | Nghệ An lớp 12, năm học 2023-2024 | SHENYUN, TENGOI, CUOCTHI, TROCHOI |
 | `ThanhHoa/2026_2027` | Thanh Hóa, năm học 2026-2027 | TONGUOC, TINHNGUYEN, NONGLEN, LEOBAC, HUYETMACH |
+| `ThanhHoa/2026_2027_DoiTuyen` | Chọn đội tuyển Thanh Hóa, 11 và 12/09/2026 | NUMPATHS, SPANEDGE, BARRIER, MONITOR, STATION, PLAYDOM |
+| `ThanhHoa/2025_2026` | Thanh Hóa, năm học 2025-2026 | CAPSO, OTOBAY, CUNGNHAU, XAUCON, BOHOA |
+| `ThanhHoa/2025_2026_DoiTuyen` | Chọn đội tuyển Thanh Hóa, 23 và 24/09/2025 | WONDERFUL, ZEN, RALLY, RING, SUPERIOR, ARRAY |
+| `ThanhHoa/2024_2025` | Thanh Hóa, năm học 2024-2025 | CHIAHET, DAYCON, MATMA, SANDAU, NGANXEP |
 | `Hue/2026_2027_DoiTuyen` | Chọn đội tuyển Huế, năm học 2026-2027 | LIGHT, SUGGEST, ABGAME, FULLPATH |
 | `KhanhHoa/2026_2027` | Khánh Hòa, 22 và 23/09/2026 | SOSANH, HAINAM, HANHTRINH, LAYHANG, SAPXEP, CAYTHAN |
+| `KhanhHoa/2024_2025` | Khánh Hòa, 06/12/2024 | DAYSO, SODEP, DICHUYEN |
 | `DakLak/2026_2027_DoiTuyen` | Chọn đội tuyển Đắk Lắk, 22 và 23/09/2026 | ANNINH, LOINHUAN, XEBUYT, TAPTHUAN, MANG, MECUNG |
+| `DakLak/2025_2026` | Đắk Lắk, 10/03/2026 | PHUONGTRINH, MATKHAU, DAYSO, TROCHOI, MANGMAY |
+| `DakLak/2025_2026_DoiTuyen` | Chọn đội tuyển Đắk Lắk, 17 và 18/09/2025 | SOHOC, TENLUA, THAMQUAN, MAKIEMSOAT, TRANGSUC, NANGCAP |
 | `LamDong/2026_2027_DoiTuyen` | Chọn đội tuyển Lâm Đồng, 15/09/2026 | THAPPHAO, HOANVI, LOTRINH |
+| `LamDong/2025_2026` | Lâm Đồng, 15/01/2026 | XAUCON, CAMBAY, MATMA, DULICH |
+| `LamDong/2025_2026_DoiTuyen` | Chọn đội tuyển Lâm Đồng, 19/09/2025 | KYTU, KINHDOANH, TOMAU |
 | `DongNai/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Nai, 27 và 28/08/2026 | ANHSANG, OKHOA, GIAOTHONG, XEPHANG, XAUNGOAC, MAUVAT |
 | `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
 | `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |
@@ -45,6 +55,20 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `DongThap/2025_2026` | Đồng Tháp, 06/03/2026 | SPECNUM, COUNT, PLAN, AICONF |
 | `VinhLong/2025_2026` | Vĩnh Long, 23/01/2026 | B1XT, B2CL, B3ND |
 | `AnGiang/2025_2026` | An Giang, 13/03/2026 | BIENDOI, SODEP, DAYCON |
+| `QuangNinh/2026_2027` | Quảng Ninh, 03/12/2026 | CNT, REC, SPL, CAR |
+| `BacNinh/2026_2027_DoiTuyen` | Chọn đội tuyển Bắc Ninh, 15 và 16/09/2026 | TASK, MAP, NETWORK, SEQ, GAME, FPATH |
+| `HaTinh/2026_2027` | Hà Tĩnh lớp 12, năm học 2026-2027 | DONGKIEN, THUNHAN, SUCO |
+| `QuangTri/2026_2027` | Quảng Trị, 30/11/2026 | HOADANG, LOINHUAN, CHIADOI, TRUNGCHUYEN |
+| `GiaLai/2026_2027` | Gia Lai lớp 12, 06 và 07/10/2026 | BANBE, KHOIMAU, DIAHINH, CANBANG, TAILIEU, TONGXOR |
+| `HungYen/2026_2027_DoiTuyen` | Chọn đội tuyển Hưng Yên | CHIABUT, BANGRON, MECUNG |
+| `LangSon/2026_2027_DoiTuyen` | Chọn đội tuyển Lạng Sơn, 15 và 16/09/2026 | SEE, CHICKEN, CITY, MAUSON, TEMIS, EVALUATE |
+| `QuangNgai/2026_2027_DoiTuyen` | Chọn đội tuyển Quảng Ngãi, 17 và 18/09/2026 | RUTGO, RENLUYEN, ONGDAN, TIEPSUC, PHANKHU, CUUHO |
+| `SonLa/2026_2027_DoiTuyen` | Chọn đội tuyển Sơn La, 12/09/2026 | CPNT, MODEL, SEQ |
+| `ThaiNguyen/2026_2027_DoiTuyen` | Chọn đội tuyển Thái Nguyên, 10/09/2026 | INCLAYER, SAFEJOUR, LAKECAMP |
+| `LaoCai/2026_2027_DoiTuyen` | Chọn đội tuyển Lào Cai, 15 và 16/09/2026 | CAU1, CAU2, CAU3, CAU4, CAU5, CAU6 |
+| `NinhBinh/2026_2027_DoiTuyen` | Chọn đội tuyển Ninh Bình, 15/09/2026 và ngày thứ hai | GOODCHAR, DISTANCE, TREE, DVIRUS, CIRCUIT, PRODUCT |
+| `PhuTho/2026_2027_DoiTuyen` | Chọn đội tuyển Phú Thọ, 18 và 19/09/2026 | BAI1, BAI2, BAI3, BAI4, BAI5, BAI6 |
+| `TuyenQuang/2026_2027_DoiTuyen` | Chọn đội tuyển Tuyên Quang | CHANLE, DAYCON, DODAI, ROBOT, XEPTHE, NGUYHIEM |
 
 Trong mỗi đề:
 

@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5\n1 3 2 4 6\n",
+  "output": "1\n",
+  "explanation": "Nửa đường tròn trên đoạn $[1, 3]$ cắt nửa đường tròn trên đoạn $[2, 4]$. Dời điểm có hoành độ $3$ tới $1{,}5$ là đủ."
+ },
+ {
+  "input": "5\n1 3 6 4 5\n",
+  "output": "0\n",
+  "explanation": ""
+ }
+]

@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 1{,}2 \cdot 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^9)$.
+- $n - 1$ dòng tiếp theo, mỗi dòng chứa hai khu được nối trực tiếp.
+- $q$ dòng cuối, mỗi dòng chứa một sự kiện $(1 \le u \le n;\ 1 \le x \le 10^4)$.

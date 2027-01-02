@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, M$ $(1 \le N \le 10^5;\ 1 \le M \le 1{,}2 \cdot 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $u, v, w$: con đường từ $u$ tới $v$ đi hết $w$ đơn vị thời gian $(1 \le w \le 10^8)$.
+- $N$ dòng cuối, dòng thứ $v$ chứa số $l_v$ rồi $l_v$ số hiệu thành phố đặt trạm phát của $v$. Nếu $l_v = 0$ thì $v$ không có lá chắn. Tổng các số $l_v$ không quá $10^5$.
+- Thành phố $1$ không có lá chắn. Dữ liệu đảm bảo vào được thành phố $N$.

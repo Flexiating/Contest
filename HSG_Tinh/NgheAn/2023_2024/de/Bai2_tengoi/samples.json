@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3\nABRBCDAB\nLCKHABWCHTHUR\nABCKHTWE\n",
+  "output": "5 2\n",
+  "explanation": "Hai tên gọi là `CHTHU` và `BCKHT`."
+ }
+]

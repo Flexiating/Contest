@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 < N < 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $b_1, b_2, \ldots, b_N$ $(1 \le b_i \le N)$.

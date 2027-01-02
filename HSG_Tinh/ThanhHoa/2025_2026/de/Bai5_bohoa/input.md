@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le k \le n \le 10^5;\ n \cdot k \le 5 \cdot 10^6)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^9)$.

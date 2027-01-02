@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, Q$ $(1 \le n, Q \le 9 \cdot 10^4)$.
+- Dòng thứ hai chứa $A_1, A_2, \ldots, A_n$ $(1 \le A_i \le 10^9)$.
+- $n - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một con đường.
+- $Q$ dòng cuối, mỗi dòng chứa một sự kiện $(1 \le u, v \le n;\ 1 \le x \le 10^9)$.

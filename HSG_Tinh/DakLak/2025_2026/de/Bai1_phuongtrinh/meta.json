@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dak-lak-2026-phuongtrinh",
+ "title": "Phương trình",
+ "code": "PHUONGTRINH",
+ "label": "Bài 1",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "a": {
+    "min": -1000000000000000000,
+    "max": 1000000000000000000
+   },
+   "b": {
+    "min": -1000000000000000000,
+    "max": 1000000000000000000
+   }
+  }
+ }
+}

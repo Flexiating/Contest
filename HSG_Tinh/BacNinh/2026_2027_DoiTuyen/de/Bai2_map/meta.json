@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-bac-ninh-2026-dt-map",
+ "title": "So khớp bản đồ",
+ "code": "MAP",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 4000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "T": {
+    "min": 1,
+    "max": 10
+   }
+  }
+ }
+}

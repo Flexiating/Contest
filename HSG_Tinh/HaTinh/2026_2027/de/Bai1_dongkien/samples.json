@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 3 3\n4 2 7 3 5 4\n",
+  "output": "10\n",
+  "explanation": "Ba kiện là $4, 2 \\mid 7, 3 \\mid 5, 4$, nặng $6, 10, 9$."
+ }
+]

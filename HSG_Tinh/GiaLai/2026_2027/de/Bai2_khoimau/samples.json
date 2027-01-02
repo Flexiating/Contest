@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n4\n3 15 1\n1 30 4\n3 10 3\n2 20 1\n4\n3 15 1\n1 30 4\n3 10 3\n2 20 4\n",
+  "output": "55\n75\n",
+  "explanation": "Bộ đầu: xếp các khối $[3|10|3]$, $[3|15|1]$, $[1|30|4]$. Bộ thứ hai: xếp thêm khối cuối sau khi lật thành $[4|20|2]$."
+ }
+]

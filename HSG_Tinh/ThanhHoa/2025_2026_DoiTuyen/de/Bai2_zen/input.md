@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 1000)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $M$ kí tự `.` hoặc `#`.

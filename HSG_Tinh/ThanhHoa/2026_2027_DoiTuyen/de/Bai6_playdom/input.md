@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, D, T$ $(2 \le N \le 380\,000;\ 1 \le D < N;\ 1 \le T \le 10^9)$.
+- Dòng thứ hai chứa $t_1, t_2, \ldots, t_N$ $(1 \le t_i \le 10^9)$.

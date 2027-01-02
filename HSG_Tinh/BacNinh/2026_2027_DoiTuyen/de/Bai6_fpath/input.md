@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m, k$ $(1 \le k \le n \le 2 \cdot 10^5;\ 1 \le m \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $k$ địa điểm có nhân chứng.
+- $m$ dòng cuối, mỗi dòng chứa hai đầu và độ dài của một con đường. Độ dài từ $1$ tới $10^9$.

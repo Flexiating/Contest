@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-dak-lak-2025-dt-trangsuc",
+ "title": "Trang sức",
+ "code": "TRANGSUC",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 100000
+   },
+   "X": {
+    "min": 1,
+    "max": 7
+   },
+   "Y": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

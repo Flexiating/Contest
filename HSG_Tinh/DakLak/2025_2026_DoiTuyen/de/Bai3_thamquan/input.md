@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 300\,000)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một con đường.

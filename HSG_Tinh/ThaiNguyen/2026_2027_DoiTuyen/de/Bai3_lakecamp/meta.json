@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-thai-nguyen-2026-dt-lakecamp",
+ "title": "Trại hè ven hồ",
+ "code": "LAKECAMP",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 3000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 3,
+    "max": 100000
+   }
+  }
+ }
+}

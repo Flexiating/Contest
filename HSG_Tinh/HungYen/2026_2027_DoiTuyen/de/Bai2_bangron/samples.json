@@ -1,0 +1,17 @@
+[
+ {
+  "input": "7 2 4\naabcbaa\n",
+  "output": "3\n",
+  "explanation": "Một cách cắt là `aa`, `bcb`, `aa` với các dấu rỗng, `c`, rỗng."
+ },
+ {
+  "input": "8 2 4\nabbaabba\n",
+  "output": "3\n",
+  "explanation": "Hai đoạn `abba`, `abba` cùng có dấu rỗng nên không được."
+ },
+ {
+  "input": "4 2 2\naabb\n",
+  "output": "-1\n",
+  "explanation": "Chỉ cắt được thành `aa`, `bb` nhưng hai đoạn này cùng dấu."
+ }
+]

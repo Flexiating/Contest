@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ $(1 \le T \le 2{,}5 \cdot 10^5)$.
+- $T$ dòng tiếp theo, mỗi dòng chứa $A, B$ $(1 \le A \le B \le 10^6)$.

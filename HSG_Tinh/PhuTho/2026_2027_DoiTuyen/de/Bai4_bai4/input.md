@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 10^5)$.
+- Mỗi bộ: dòng đầu chứa $n, k, m$ $(3 \le n \le 10^{18};\ 1 \le k \le 10^9;\ 0 \le m \le n)$, $m$ dòng tiếp theo, mỗi dòng chứa số hiệu và màu của một ghế đã sơn. Các ghế này khác nhau và được cho theo thứ tự tuỳ ý.
+- Tổng các số $m$ không quá $10^5$.

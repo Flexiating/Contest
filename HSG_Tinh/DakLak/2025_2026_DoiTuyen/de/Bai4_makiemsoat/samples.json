@@ -1,0 +1,7 @@
+[
+ {
+  "input": "12\n3 0 4 1 9 7 5 4 1 9 7 5\n",
+  "output": "8 12\n",
+  "explanation": "Đoạn $4, 1, 9, 7, 5$ xuất hiện hai lần, lần cuối từ vị trí $8$ tới vị trí $12$."
+ }
+]

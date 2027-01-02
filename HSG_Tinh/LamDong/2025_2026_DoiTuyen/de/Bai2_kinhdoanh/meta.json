@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lam-dong-2025-dt-kinhdoanh",
+ "title": "Kinh doanh cà phê",
+ "code": "KINHDOANH",
+ "label": "Bài 2",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 200000
+   },
+   "m": {
+    "min": 0,
+    "max": 199999
+   }
+  }
+ }
+}

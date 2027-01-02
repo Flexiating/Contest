@@ -1,0 +1,7 @@
+[
+ {
+  "input": "7 3\n2 5 1 8 9 2 6\n",
+  "output": "15\n",
+  "explanation": "Chia thành $2, 5 \\mid 1 \\mid 8, 9, 2, 6$ với chi phí $5 + 1 + 9 = 15$."
+ }
+]

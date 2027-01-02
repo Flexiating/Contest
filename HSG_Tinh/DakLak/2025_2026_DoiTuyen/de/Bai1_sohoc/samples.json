@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n19\n200\n",
+  "output": "12 6\n180 18\n",
+  "explanation": "Số $12$ và số $18$ đều có $6$ ước, lấy số nhỏ hơn."
+ }
+]

@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 100)$.
+- Mỗi bộ gồm hai dòng: dòng đầu chứa $N, K$ $(1 \le N \le 10^5;\ |K| \le 1000)$, dòng sau chứa xâu $A$ gồm $N$ chữ cái thường.
+- Tổng các số $N$ không quá $2 \cdot 10^5$.

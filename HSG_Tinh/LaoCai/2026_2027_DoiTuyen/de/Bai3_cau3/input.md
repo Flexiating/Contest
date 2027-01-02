@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(1 \le n \le 1{,}5 \cdot 10^5;\ 1 \le q \le 5 \cdot 10^4)$.
+- $n - 1$ dòng tiếp theo, mỗi dòng chứa $u, v, w$ là hai đầu và độ dài của một lối đi $(1 \le w \le 10^6)$.
+- $q$ dòng cuối, mỗi dòng chứa số $k$ và $k$ số hiệu trạm. Tổng các số $k$ không quá $10^5$.

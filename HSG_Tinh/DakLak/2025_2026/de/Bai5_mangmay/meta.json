@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dak-lak-2026-mangmay",
+ "title": "Mạng máy tính",
+ "code": "MANGMAY",
+ "label": "Bài 5",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 100000
+   },
+   "m": {
+    "min": 1,
+    "max": 200000
+   }
+  }
+ }
+}

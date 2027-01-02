@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 2\n6 7 25\n4 6\n",
+  "output": "2\n",
+  "explanation": "Hai số thoả mãn là $7$ và $25$."
+ }
+]

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(N, M \ge 1;\ N \cdot M \le 380\,000)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $M$ số nguyên dương không quá $10^9$.

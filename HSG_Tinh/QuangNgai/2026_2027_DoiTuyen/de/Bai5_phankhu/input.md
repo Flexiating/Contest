@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 5 \cdot 10^4;\ 1 \le k \le \min(20, n))$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le n)$.

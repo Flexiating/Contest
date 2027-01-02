@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 3\n1 1 2 2\n1 3 4\n2 1 3\n2 2 4\n",
+  "output": "15\n25\n",
+  "explanation": "Sau thao tác đầu, dãy là $1, 1, 4, 2$. Trên đoạn $[1, 3]$, các giá trị XOR là $1, 0, 4, 1, 5, 4$, tổng bằng $15$."
+ }
+]

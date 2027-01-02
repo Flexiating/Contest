@@ -1,0 +1,12 @@
+[
+ {
+  "input": "1 10 2 3\n",
+  "output": "6\n",
+  "explanation": "Sáu số là $2, 3, 4, 8, 9, 10$. Số $6$ chia hết cho cả hai nên không được tính."
+ },
+ {
+  "input": "5 15 2 4\n",
+  "output": "3\n",
+  "explanation": "Ba số là $6, 10, 14$."
+ }
+]

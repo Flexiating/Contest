@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3\n5 3 0\n6 3 2\n1 1\n4 2\n4 2 1\n1 1\n",
+  "output": "30\n9\n1\n",
+  "explanation": "Bộ thứ hai: hai ghế $2, 3$ có $3$ cách sơn, hai ghế $5, 6$ cũng có $3$ cách."
+ }
+]

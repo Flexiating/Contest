@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 2\n2 2\n1 1\n2 1\n1 2\n",
+  "output": "0\n1\n1\n",
+  "explanation": "Học sinh $2$ và học sinh $3$ đều vượt trội hoàn toàn học sinh $1$."
+ }
+]

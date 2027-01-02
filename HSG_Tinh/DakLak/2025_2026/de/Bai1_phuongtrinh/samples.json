@@ -1,0 +1,7 @@
+[
+ {
+  "input": "1 9\n",
+  "output": "NDN\n",
+  "explanation": "Nghiệm duy nhất là $x = -9$."
+ }
+]

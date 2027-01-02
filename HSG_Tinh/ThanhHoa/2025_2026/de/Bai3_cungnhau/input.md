@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n, m \le 300\,000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^6)$.
+- Dòng thứ ba chứa $b_1, b_2, \ldots, b_m$ $(1 \le b_j \le 10^6)$.

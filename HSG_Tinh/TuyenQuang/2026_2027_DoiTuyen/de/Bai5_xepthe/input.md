@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q, m$ $(1 \le n, q \le 10^5;\ 1 \le m \le n)$.
+- Dòng thứ hai chứa số ghi trên các thẻ theo thứ tự ban đầu.
+- $q$ dòng cuối, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

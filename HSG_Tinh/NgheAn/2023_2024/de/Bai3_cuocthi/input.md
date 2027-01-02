@@ -1,0 +1,3 @@
+- Dòng đầu chứa $N, Q$ $(1 \le N, Q \le 10^5)$.
+- Dòng thứ hai chứa $x_1, x_2, \ldots, x_N$ $(0 \le x_i \le 10^9)$.
+- $Q$ dòng cuối, mỗi dòng chứa $A, B$ $(0 \le A \le B \le 10^9)$.

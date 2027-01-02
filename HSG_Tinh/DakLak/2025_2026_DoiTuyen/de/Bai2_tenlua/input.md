@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, P$ $(1 \le N, P \le 5000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_N$ $(1 \le a_i \le 10^9)$. Tổng của chúng không nhỏ hơn $P$.

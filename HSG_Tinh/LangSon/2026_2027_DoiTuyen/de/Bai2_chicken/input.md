@@ -1,0 +1,5 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 9 \cdot 10^4)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa toạ độ của một con chó.
+- Dòng tiếp theo chứa $k$ $(1 \le k \le 9 \cdot 10^4)$.
+- $k$ dòng cuối, mỗi dòng chứa toạ độ của một con gà.
+- Các toạ độ là số nguyên có trị tuyệt đối không quá $10^9$. Các con chó ở những vị trí khác nhau, các con gà cũng vậy.

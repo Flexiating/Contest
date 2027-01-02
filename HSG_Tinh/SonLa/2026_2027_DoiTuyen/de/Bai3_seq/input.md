@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 5 \cdot 10^5)$.
+- Dòng thứ hai chứa $N$ số nguyên có trị tuyệt đối không quá $10^6$.

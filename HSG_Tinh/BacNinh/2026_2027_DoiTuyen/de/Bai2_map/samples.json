@@ -1,0 +1,12 @@
+[
+ {
+  "input": "1\n5 6\nbanana\norange\napplep\ngrapes\ncherry\npqpqpq\nwxange\nwxplep\nwxapes\nzzzzzz\n",
+  "output": "12\n",
+  "explanation": "Hình chữ nhật $3 \\times 4$ gồm ba hàng `ange`, `plep`, `apes`."
+ },
+ {
+  "input": "1\n1 5\nacbcb\ncacbc\n",
+  "output": "4\n",
+  "explanation": "Đoạn `acbc` bắt đầu ở cột $1$ của $A$ và cột $2$ của $B$."
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "slug": "hsg-thanh-hoa-2025-dt-array",
+ "title": "Dãy không giảm",
+ "code": "ARRAY",
+ "label": "Bài 6",
+ "exam_points": 6,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 120000
+   },
+   "t": {
+    "min": 1,
+    "max": 5
+   },
+   "q": {
+    "min": 1,
+    "max": 120000
+   }
+  }
+ }
+}

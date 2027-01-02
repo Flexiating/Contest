@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-lam-dong-2025-dt-kytu",
+ "title": "Thay kí tự",
+ "code": "KYTU",
+ "label": "Bài 1",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

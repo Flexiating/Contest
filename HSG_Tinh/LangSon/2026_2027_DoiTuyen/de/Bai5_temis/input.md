@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, Q$ $(1 \le N, Q \le 10^5)$.
+- Dòng thứ hai chứa $W_1, W_2, \ldots, W_N$ $(0 \le W_i \le 10^9)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai máy được nối trực tiếp với nhau.
+- $Q$ dòng cuối, mỗi dòng chứa một thao tác $(1 \le U \le N;\ 0 \le X \le 10^9)$.

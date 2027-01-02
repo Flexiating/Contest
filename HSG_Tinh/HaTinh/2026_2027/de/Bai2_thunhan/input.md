@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, K$ $(2 \le n \le 5 \cdot 10^4;\ 1 \le K \le 30)$.
+- Dòng thứ hai chứa $x_1, x_2, \ldots, x_n$ $(0 \le x_i \le 10^9)$.
+- Dòng thứ ba chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^9)$.
+- $n - 1$ dòng tiếp theo, lần lượt với $j = 2, 3, \ldots, n$, mỗi dòng chứa $L_j, R_j$ $(1 \le L_j \le R_j \le 10^9)$.

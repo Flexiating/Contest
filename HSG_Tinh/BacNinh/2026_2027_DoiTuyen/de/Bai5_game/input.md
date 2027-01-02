@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k, x, y$ $(1 \le x, y \le n \le 10^9;\ 1 \le k \le 10^5)$.
+- $k$ dòng tiếp theo, mỗi dòng chứa hàng và cột của một ô phát sáng.

@@ -1,0 +1,5 @@
+- Dòng đầu chứa $n, q$ $(1 \le n, q \le 9 \cdot 10^4)$.
+- Dòng thứ hai chứa $f_1, f_2, \ldots, f_n$ $(1 \le f_i \le n)$.
+- Dòng thứ ba chứa $w_1, w_2, \ldots, w_n$ $(1 \le w_i \le 10^9)$.
+- Dòng thứ tư chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^9)$.
+- $q$ dòng cuối, mỗi dòng chứa một thao tác $(1 \le u, v, x \le n;\ 1 \le k \le 10^9;\ 0 \le c \le 10^9)$.

@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lam-dong-2025-dt-tomau",
+ "title": "Tô màu lưới",
+ "code": "TOMAU",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "r": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "c": {
+    "min": 1,
+    "max": 1000000000
+   }
+  }
+ }
+}

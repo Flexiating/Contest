@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, t$ $(1 \le n \le 120\,000;\ 1 \le t \le 5)$, $t$ là số thứ tự của nhóm ràng buộc.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(|a_i| \le 10^6)$.
+- Dòng thứ ba chứa $q$ $(1 \le q \le 120\,000)$.
+- $q$ dòng cuối, mỗi dòng mô tả một sự kiện $(1 \le L \le R \le n;\ |x| \le 10^6)$.

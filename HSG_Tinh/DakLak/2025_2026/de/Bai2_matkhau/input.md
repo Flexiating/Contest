@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 1000)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa một xâu có độ dài không quá $1000$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $m, n, k$ $(1 \le m, n \le 2000;\ 1 \le k \le 10^5)$.
+- $k$ dòng tiếp theo, mỗi dòng chứa $x_p, y_p, u_p, v_p$ $(1 \le x_p \le u_p \le m;\ 1 \le y_p \le v_p \le n)$.

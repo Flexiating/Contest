@@ -1,0 +1,2 @@
+- Dòng đầu ghi chi phí nhỏ nhất.
+- Dòng thứ hai ghi dãy nhận được.

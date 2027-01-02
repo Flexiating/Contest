@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4 4\n1 2\n2 3\n3 1\n3 4\n",
+  "output": "0\n0\n1\n0\n",
+  "explanation": "Sau ba cạnh, các đỉnh $1, 2, 3$ tạo thành vòng. Cạnh thứ tư làm đỉnh $3$ có ba đỉnh kề."
+ }
+]

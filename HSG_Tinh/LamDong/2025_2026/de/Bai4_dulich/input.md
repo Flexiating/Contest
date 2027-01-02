@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(6 \le N \le 15)$.
+- $N$ dòng tiếp theo, dòng thứ $i$ chứa $C_{i1}, C_{i2}, \ldots, C_{iN}$ $(0 \le C_{ij} \le 10^9;\ C_{ii} = 0)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le N \le 10^5;\ 1 \le M \le 500)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa $u, v, w$ là hai đầu và trọng số của một cạnh $(1 \le w \le 10^9)$.

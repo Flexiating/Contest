@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N$ $(1 \le N \le 10^5)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa một số $a_i$ $(1 \le a_i \le 10^{18})$.

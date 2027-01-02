@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu.
+- Mỗi bộ gồm hai dòng: dòng đầu chứa xâu $a$ $(2 \le |a| \le 10^5)$, dòng sau chứa xâu $b$ $(1 \le |b| \le 10^6)$.
+- Tổng độ dài các xâu $a$ không quá $5 \cdot 10^5$, tổng độ dài các xâu $b$ không quá $3{,}5 \cdot 10^6$.

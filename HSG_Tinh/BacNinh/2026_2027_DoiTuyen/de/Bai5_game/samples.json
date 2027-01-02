@@ -1,0 +1,12 @@
+[
+ {
+  "input": "5 2 4 3\n1 4\n4 1\n",
+  "output": "1\n",
+  "explanation": "Nhảy tới ô $(4, 1)$ rồi sang ô $(5, 1)$."
+ },
+ {
+  "input": "5 1 4 2\n1 4\n",
+  "output": "2\n",
+  "explanation": "Đi từ ô $(4, 2)$ tới ô $(5, 1)$ qua một ô trung gian."
+ }
+]

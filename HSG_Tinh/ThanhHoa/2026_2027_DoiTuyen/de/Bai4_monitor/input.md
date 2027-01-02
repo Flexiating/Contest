@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le k \le n \le 4000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^9)$.

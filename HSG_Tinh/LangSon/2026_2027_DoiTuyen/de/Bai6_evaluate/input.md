@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N, Q$ $(1 \le N, Q \le 9 \cdot 10^4)$.
+- $N$ dòng tiếp theo, mỗi dòng chứa $X_i, Y_i$.
+- $Q$ dòng cuối, mỗi dòng chứa toạ độ $U_j, V_j$ của một vị trí đề xuất.
+- Các toạ độ là số nguyên từ $0$ tới $10^9$.

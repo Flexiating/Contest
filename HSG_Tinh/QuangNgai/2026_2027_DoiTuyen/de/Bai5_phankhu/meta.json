@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-quang-ngai-2026-dt-phankhu",
+ "title": "Phân khu",
+ "code": "PHANKHU",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 50000
+   },
+   "k": {
+    "min": 1,
+    "max": 20
+   }
+  }
+ }
+}

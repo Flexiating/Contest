@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 5)$.
+- Mỗi bộ: dòng đầu chứa $N$ $(1 \le N \le 10^5)$, $N$ dòng tiếp theo, mỗi dòng chứa $c_1, v, c_2$ $(1 \le c_1, c_2 \le 4;\ 1 \le v \le 10^5)$.

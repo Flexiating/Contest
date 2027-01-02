@@ -1,0 +1,7 @@
+[
+ {
+  "input": "2\n3 5 0\nAAAAB\nBBBBA\nBAAAA\n3 4 1\nAAAA\nBBBB\nBAAA\n",
+  "output": "10\n9\n",
+  "explanation": "Bộ đầu: lấy hai hàng đầu. Bộ thứ hai: lấy ba cột đầu."
+ }
+]

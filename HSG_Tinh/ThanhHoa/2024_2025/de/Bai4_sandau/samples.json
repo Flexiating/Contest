@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 6 4\n2 2 3 6\n2 2 6 3\n2 4 4 5\n4 2 6 4\n",
+  "output": "3\n",
+  "explanation": "Các ô từ hàng $2$ tới hàng $4$, từ cột $2$ tới cột $4$ đều có độ cao $2$."
+ }
+]

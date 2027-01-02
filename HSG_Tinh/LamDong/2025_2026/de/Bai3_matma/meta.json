@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lam-dong-2026-matma",
+ "title": "Mật mã",
+ "code": "MATMA",
+ "label": "Bài 3",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "a": {
+    "min": 1,
+    "max": 1000000000
+   },
+   "n": {
+    "min": 1,
+    "max": 1000000000000000000
+   }
+  }
+ }
+}

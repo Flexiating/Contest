@@ -1,0 +1,4 @@
+- Dòng đầu chứa $N$ $(3 \le N \le 10^5)$.
+- $N - 1$ dòng tiếp theo, mỗi dòng chứa hai nhà có lối đi nối trực tiếp.
+- Dòng tiếp theo chứa $Q$ $(3 \le Q \le 10^5)$.
+- $Q$ dòng cuối, mỗi dòng chứa một thao tác $(1 \le v \le N;\ 1 \le f \le 10^9;\ 1 \le d < N)$.

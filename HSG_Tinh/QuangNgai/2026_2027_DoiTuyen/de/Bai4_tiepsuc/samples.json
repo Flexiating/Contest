@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 1\n2 3 4 5 5\n1 2 3 4 5\n1 10\n",
+  "output": "5 40\n",
+  "explanation": "Bốn chuyến đầu đón $1 + 2 + 3 + 4 = 10$, sáu chuyến sau đều từ trạm $5$, đón $30$."
+ }
+]

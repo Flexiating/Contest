@@ -1,0 +1,7 @@
+[
+ {
+  "input": "6 3\n5 1 6 5 0 1\n",
+  "output": "82\n",
+  "explanation": "Nghỉ đêm ở các thành phố $1, 2, 3, 5, 6$ và lướt qua thành phố $4$: $16 + 25 + 4 + 36 + 1 = 82$."
+ }
+]

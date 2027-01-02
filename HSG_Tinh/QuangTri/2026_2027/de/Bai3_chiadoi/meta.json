@@ -1,0 +1,13 @@
+{
+ "slug": "hsg-quang-tri-2026-chiadoi",
+ "title": "Xâu chia đôi",
+ "code": "CHIADOI",
+ "label": "Bài 3",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {}
+ }
+}

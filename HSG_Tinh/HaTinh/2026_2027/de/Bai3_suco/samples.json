@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 5 7\n1 2\n2 3\n3 1\n3 4\n4 5\n1 2 3 0\n1 5 3 0\n4 5 3 2\n1 2 3 2\n1 2 3 3\n2 2 4 1\n3 4 3 1\n",
+  "output": "1\n0\n5\n2\n0\n1\n0\n",
+  "explanation": "Khi trạm $3$ hỏng, mạng còn hai phần $\\{1, 2\\}$ và $\\{4, 5\\}$."
+ }
+]

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, K$ $(1 \le K \le N \le 3000)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_N$ $(1 \le a_i \le 10^5)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, L, R$ $(1 \le n \le 2 \cdot 10^5;\ 1 \le L \le R \le 10^6)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^6)$.

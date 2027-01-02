@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-lam-dong-2026-dulich",
+ "title": "Du lịch",
+ "code": "DULICH",
+ "label": "Bài 4",
+ "exam_points": 4,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 6,
+    "max": 15
+   }
+  }
+ }
+}

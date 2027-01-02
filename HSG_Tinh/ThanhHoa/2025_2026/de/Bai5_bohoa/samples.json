@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2\n3 4 1 5 2\n",
+  "output": "4\n",
+  "explanation": "Chia thành $[3]$ và $[4, 1, 5, 2]$, tổng là $3 + 1 = 4$."
+ }
+]

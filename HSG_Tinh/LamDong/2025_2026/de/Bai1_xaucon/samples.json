@@ -1,0 +1,7 @@
+[
+ {
+  "input": "abco\n",
+  "output": "4\n",
+  "explanation": "Bốn xâu con là `ab`, `co`, `abc`, `bco`."
+ }
+]

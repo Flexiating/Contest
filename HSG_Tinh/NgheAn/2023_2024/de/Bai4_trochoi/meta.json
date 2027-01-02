@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-nghe-an-2023-trochoi",
+ "title": "Trò chơi",
+ "code": "TROCHOI",
+ "label": "Bài 4",
+ "exam_points": 4,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 2,
+    "max": 199999
+   }
+  }
+ }
+}

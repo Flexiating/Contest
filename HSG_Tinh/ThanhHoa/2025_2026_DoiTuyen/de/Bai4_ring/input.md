@@ -1,0 +1,2 @@
+- Dòng đầu chứa $N, M$ $(1 \le N, M \le 3 \cdot 10^5)$.
+- $M$ dòng tiếp theo, mỗi dòng chứa $u, v$ là cạnh được thêm $(1 \le u, v \le N;\ u \ne v)$. Không có cạnh nào được thêm hai lần.

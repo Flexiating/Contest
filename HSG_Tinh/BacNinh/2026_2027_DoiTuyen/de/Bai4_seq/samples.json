@@ -1,0 +1,7 @@
+[
+ {
+  "input": "5 2\n2 3 10 7 5\n2 4\n3 5\n",
+  "output": "1\n2\n",
+  "explanation": "Dãy $3, 10, 7$ là dãy đặc biệt. Dãy $10, 7, 5$ thì không, chia thành $10, 7$ và $5$."
+ }
+]

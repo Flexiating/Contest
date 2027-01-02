@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n, m \le 10^5)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(0 \le a_i \le 10^8)$.
+- $m$ dòng cuối, mỗi dòng chứa một thao tác $(1 \le i \le n;\ 0 \le x \le 10^8;\ 1 \le L \le R \le n)$.

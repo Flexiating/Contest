@@ -1,0 +1,2 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 10)$.
+- Mỗi bộ: dòng đầu chứa $M, N$ $(1 \le M, N \le 100)$, $M$ dòng tiếp theo là bảng $A$, rồi $M$ dòng là bảng $B$. Các bảng chỉ gồm chữ cái thường.

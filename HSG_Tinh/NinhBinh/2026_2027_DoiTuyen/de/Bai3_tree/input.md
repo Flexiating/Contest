@@ -1,0 +1,3 @@
+- Dòng đầu chứa $T$ là số bộ dữ liệu $(1 \le T \le 10)$.
+- Mỗi bộ: dòng đầu chứa $N, Q$; dòng thứ hai chứa $A_1, A_2, \ldots, A_N$ $(0 \le A_i \le 10^9)$; $N - 1$ dòng tiếp theo, mỗi dòng chứa hai đầu của một cạnh; $Q$ dòng cuối, mỗi dòng chứa một đỉnh $V$.
+- Tổng các số $N$ và tổng các số $Q$ đều không quá $1{,}2 \cdot 10^5$.

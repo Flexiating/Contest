@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, m$ $(1 \le n \le 10^5;\ n - 1 \le m \le 2 \cdot 10^5)$.
+- Dòng thứ hai chứa $p_1, p_2, \ldots, p_n$ $(1 \le p_i \le 10^9)$.
+- $m$ dòng cuối, mỗi dòng chứa hai đầu của một ống. Giữa hai trạm có thể có nhiều ống.

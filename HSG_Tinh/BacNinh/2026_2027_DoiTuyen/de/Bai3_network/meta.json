@@ -1,0 +1,30 @@
+{
+ "slug": "hsg-bac-ninh-2026-dt-network",
+ "title": "Sửa chữa mạng",
+ "code": "NETWORK",
+ "label": "Bài 3",
+ "exam_points": 7,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 100
+   },
+   "k": {
+    "min": 1,
+    "max": 100
+   },
+   "m": {
+    "min": 1,
+    "max": 1000
+   },
+   "t": {
+    "min": 1,
+    "max": 2
+   }
+  }
+ }
+}

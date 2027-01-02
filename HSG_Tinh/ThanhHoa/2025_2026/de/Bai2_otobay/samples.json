@@ -1,0 +1,17 @@
+[
+ {
+  "input": "5 0\n7 9 2 5 8\n",
+  "output": "14\n",
+  "explanation": "Xe bay suốt ở độ cao $9$."
+ },
+ {
+  "input": "6 -1\n5 4 6 8 3 6\n",
+  "output": "10\n",
+  "explanation": "Xe xuất phát ở độ cao $5$, trước chướng ngại vật thứ ba thì nâng lên $8$."
+ },
+ {
+  "input": "7 1\n5 4 6 8 9 3 7\n",
+  "output": "12\n",
+  "explanation": "Xe xuất phát ở độ cao $6$, trước chướng ngại vật thứ tư thì nâng lên $9$. Tổng lãng phí là $1 + 2 + 0 + 1 + 0 + 6 + 2 = 12$."
+ }
+]

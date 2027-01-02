@@ -1,0 +1,3 @@
+- Dòng đầu chứa $t$ là số bộ dữ liệu $(1 \le t \le 10^4)$.
+- Mỗi bộ gồm hai dòng: dòng đầu chứa $n$ $(1 \le n \le 10^5)$, dòng sau chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^5)$.
+- Tổng các số $n$ không quá $10^5$.

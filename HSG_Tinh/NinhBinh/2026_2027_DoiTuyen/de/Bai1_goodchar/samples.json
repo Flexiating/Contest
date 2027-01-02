@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3\n4 0\nabcd\n4 -1\nabac\n3 1\naab\n",
+  "output": "6\n4\n4\n",
+  "explanation": "Bộ đầu: ba xâu con `ab`, `bc`, `cd` đều có hai chữ tốt. Bộ thứ ba: `a`, `a`, `b` có chữ tốt là chính nó, `aab` có chữ tốt là `a`."
+ }
+]

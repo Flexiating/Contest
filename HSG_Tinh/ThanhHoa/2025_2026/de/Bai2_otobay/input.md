@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 380\,000;\ -1 \le k \le 1)$.
+- Dòng thứ hai chứa $h_1, h_2, \ldots, h_n$ $(0 \le h_i \le 10^9)$.

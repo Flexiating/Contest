@@ -1,0 +1,7 @@
+[
+ {
+  "input": "4\n10 10\n10 20\n20 20\n20 10\n3\nU 1 20 20\nQ 0 3\nQ 1 1\n",
+  "output": "20\n0\n",
+  "explanation": "Sau thao tác đầu, điểm $0$ và điểm $1$ cách nhau $10 + 10 = 20$."
+ }
+]

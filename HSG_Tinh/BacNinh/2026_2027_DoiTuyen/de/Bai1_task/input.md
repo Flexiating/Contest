@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, k$ $(1 \le n \le 10^5;\ 1 \le k \le \min(n, 100);\ n \cdot k \le 10^6)$.
+- Dòng thứ hai chứa $a_1, a_2, \ldots, a_n$ $(1 \le a_i \le 10^9)$.
+- Dòng thứ ba chứa $b_1, b_2, \ldots, b_n$ $(1 \le b_i \le 10^9)$.

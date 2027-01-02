@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 70;\ 1 \le m \le 300\,000)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $a_i, b_i, t_i$ $(1 \le a_i, b_i \le n;\ 1 \le t_i \le 10^6)$.
+- Dòng tiếp theo chứa $k, q$ $(1 \le k \le 10^9;\ 1 \le q \le n^2)$.
+- $q$ dòng cuối, mỗi dòng chứa $c, d$ $(1 \le c, d \le n)$.

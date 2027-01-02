@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-lao-cai-2026-dt-cau5",
+ "title": "Cây con gốc v",
+ "code": "CAU5",
+ "label": "Bài 5",
+ "exam_points": 7,
+ "time_limit_ms": 2000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 1,
+    "max": 120000
+   },
+   "Q": {
+    "min": 1,
+    "max": 120000
+   }
+  }
+ }
+}

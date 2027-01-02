@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, k$ $(2 \le k \le n \le 10^4)$.
+- Dòng thứ hai chứa $n$ chữ số viết liền nhau.

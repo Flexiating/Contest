@@ -1,0 +1,12 @@
+[
+ {
+  "input": "8 12 3\n1 2 7\n1 3 4\n1 4 9\n2 5 6\n2 6 3\n3 5 5\n3 6 8\n4 6 2\n5 7 5\n6 7 4\n6 8 6\n7 8 3\n",
+  "output": "5\n",
+  "explanation": "Hành trình $1 \\to 3 \\to 5 \\to 7$ có các mức $4, 5, 5$."
+ },
+ {
+  "input": "6 6 4\n1 2 3\n1 3 6\n2 4 2\n3 4 1\n4 5 4\n2 6 5\n",
+  "output": "-1\n",
+  "explanation": "Từ địa điểm $1$ chỉ đi được nhiều nhất $3$ lối."
+ }
+]

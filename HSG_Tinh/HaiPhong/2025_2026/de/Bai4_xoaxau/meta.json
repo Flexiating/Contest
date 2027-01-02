@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-hai-phong-2025-xoaxau",
+ "title": "Xoá xâu",
+ "code": "XOAXAU",
+ "label": "Bài 4",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "n": {
+    "min": 2,
+    "max": 200000
+   },
+   "q": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

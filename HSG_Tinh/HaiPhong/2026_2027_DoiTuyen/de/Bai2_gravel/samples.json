@@ -1,0 +1,7 @@
+[
+ {
+  "input": "8\n8 3 5 7 13 7 4 13\n2 3 4 9 3 2 8 1\n",
+  "output": "7\n",
+  "explanation": "Một người nhận các viên $1, 8$, người kia nhận các viên $2, 4, 6, 7$. Hai bên cùng có trọng lượng $21$, hai viên chủ tướng có giá trị $2$ và $9$."
+ }
+]

@@ -9,6 +9,12 @@ Mỗi tỉnh một thư mục, bên trong mỗi đề một thư mục theo năm
 | `HaNoi/2025_2026_BangA` | Hà Nội lớp 12, bảng A, 22/09/2025 | TTNT, DL, RC, DF, TT |
 | `HaNoi/2025_2026_BangB` | Hà Nội lớp 12, bảng B, 22/09/2025 | SBD, CHC, DDC, XDB, TKB |
 | `HoChiMinh/2026_2027_DoiTuyen` | TP. Hồ Chí Minh, chọn đội tuyển quốc gia, năm học 2026-2027 | EMBED, SKYBRIDGE, DATACENTER, NEURON, BLOCKAGE, DRONE |
+| `DaNang/2026_2027_DoiTuyen` | Chọn đội tuyển Đà Nẵng, 23 và 24/09/2026 | PHAOBINH, HAUTO, TRONGSO, TRUNGTHU, TRONGYEU, VANTAI |
+| `DaNang/2023_2024` | Đà Nẵng lớp 12, năm học 2023-2024 | TONG, SHIPPER, DODEP, HBAOXUAN |
+| `HaiPhong/2026_2027` | Hải Phòng, 30/10/2026 | XAUCB, MAYMAN, KCP, TIEUCHUAN |
+| `HaiPhong/2026_2027_DoiTuyen` | Chọn đội tuyển Hải Phòng, 14 và 15/09/2026 | PUZZLE, GRAVEL, PATH, ANT, CAR, SEQ |
+| `HaiPhong/2025_2026` | Hải Phòng lớp 12, 11/12/2025 | DAOXAU, NTDB, TIMCAP, XOAXAU, TIMKIEM |
+| `HaiPhong/2025_2026_DoiTuyen` | Chọn đội tuyển Hải Phòng, ngày 1, năm học 2025-2026 | HCN, DUONGDI, DOMINO |
 | `DongNai/2026_2027_DoiTuyen` | Chọn đội tuyển Đồng Nai, 27 và 28/08/2026 | ANHSANG, OKHOA, GIAOTHONG, XEPHANG, XAUNGOAC, MAUVAT |
 | `TayNinh/2026_2027_Vong2` | Tây Ninh, vòng 2, 19 và 20/09/2026 | CHIAHET, FIBO, PATH, CROSSGCD, SELECT, WEIGHT |
 | `CanTho/2026_2027_DoiTuyen` | Chọn đội tuyển Cần Thơ, năm học 2026-2027 | ROBOT, CUM, HUYETMACH |

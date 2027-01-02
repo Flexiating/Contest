@@ -1,0 +1,18 @@
+{
+ "slug": "hsg-hai-phong-2026-xaucb",
+ "title": "Xâu cân bằng",
+ "code": "XAUCB",
+ "label": "Bài 1",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "|S|": {
+    "min": 1,
+    "max": 10000
+   }
+  }
+ }
+}

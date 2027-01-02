@@ -1,0 +1,7 @@
+[
+ {
+  "input": "10 4\nADBAACDABC\n0 1 1 0\n",
+  "output": "BACABC\n",
+  "explanation": "Lần lượt xoá chữ `A` đầu tiên, hai chữ `D`, rồi chữ `A` bên trái nhất còn lại."
+ }
+]

@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, k$ $(1 \le n, k \le 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $a_i, b_i$ $(1 \le a_i, b_i \le 10^9)$.
+- $k$ dòng cuối, dòng thứ $j$ chứa $t_j$ $(1 \le t_j \le 10^9)$.

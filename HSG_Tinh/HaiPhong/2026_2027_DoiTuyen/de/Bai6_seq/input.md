@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $a_i, x_i, y_i$ $(1 \le a_i \le 10^9;\ 1 \le x_i \le y_i \le n)$.
+- Dòng tiếp theo chứa số truy vấn $q$ $(1 \le q \le 10^5)$.
+- $q$ dòng cuối, mỗi dòng chứa $l, r$ $(1 \le l \le r \le n)$.

@@ -1,0 +1,2 @@
+- Dòng đầu chứa $n, T$ $(1 \le n \le 190\,000;\ 1 \le T \le 10^{15})$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $a_i, b_i$ $(1 \le a_i, b_i \le 10^9)$.

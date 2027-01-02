@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 2\n1 5\n4 2\n6 3\n4\n2\n",
+  "output": "15\n",
+  "explanation": "Sau thao tác đầu, mặt trên là $5, 2, 6$. Sau thao tác thứ hai, mặt trên là $5, 4, 6$."
+ }
+]

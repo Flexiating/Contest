@@ -1,0 +1,3 @@
+- Dòng đầu chứa $n, q$ $(2 \le n \le 2 \cdot 10^5;\ 1 \le q \le 10^5;\ q < n)$.
+- Dòng thứ hai chứa xâu $S$.
+- Dòng thứ ba chứa $q$ số $0$ hoặc $1$, là các thao tác theo thứ tự.

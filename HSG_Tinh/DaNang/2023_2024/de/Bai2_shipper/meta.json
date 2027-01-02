@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-da-nang-2024-shipper",
+ "title": "Shipper",
+ "code": "SHIPPER",
+ "label": "Bài 2",
+ "exam_points": 3,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 100000
+   },
+   "M": {
+    "min": 1,
+    "max": 100000
+   }
+  }
+ }
+}

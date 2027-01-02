@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n$ $(1 \le n \le 2 \cdot 10^4)$.
+- $n - 1$ dòng tiếp theo, dòng thứ $i$ chứa $u_i, v_i, w_i$ $(|w_i| \le 1000)$.
+- Dòng tiếp theo chứa $m$ $(1 \le m \le 2 \cdot 10^4)$.
+- $m$ dòng cuối, mỗi dòng là một thao tác. Với thao tác `C`, $|x| \le 1000$.

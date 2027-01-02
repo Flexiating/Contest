@@ -1,0 +1,4 @@
+- Dòng đầu chứa $n, m$ $(2 \le n \le 10^5;\ 1 \le m \le 10^5)$.
+- $m$ dòng tiếp theo, mỗi dòng chứa $u_i, v_i$ $(u_i \ne v_i)$. Hai khu có thể được nối bằng nhiều con đường.
+- Dòng tiếp theo chứa số truy vấn $k$ $(1 \le k \le 10^5)$.
+- $k$ dòng cuối, mỗi dòng chứa $s_i, l_i$.

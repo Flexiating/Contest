@@ -1,0 +1,3 @@
+- Dòng đầu chứa hai số nguyên $N, M$ $(1 \le M \le N \le 10^4)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(1 \le A_i \le 10^6)$.
+- Dòng thứ ba chứa $B_1, \ldots, B_N$.

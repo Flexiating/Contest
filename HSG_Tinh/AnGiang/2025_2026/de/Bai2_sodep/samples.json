@@ -1,0 +1,7 @@
+[
+ {
+  "input": "11111 22222\n",
+  "output": "23\n",
+  "explanation": "Số đẹp nhỏ nhất trong đoạn là $11311$, lớn nhất là $19991$."
+ }
+]

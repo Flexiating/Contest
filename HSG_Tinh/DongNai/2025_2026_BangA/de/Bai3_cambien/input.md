@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên $N$ $(4 \le N \le 10^5)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(1 \le a_i \le 100)$.

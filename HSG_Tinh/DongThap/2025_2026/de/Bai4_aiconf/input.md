@@ -1,0 +1,2 @@
+- Dòng đầu chứa hai số nguyên $n, m$ $(1 \le n, m \le 10^5)$.
+- $n$ dòng tiếp theo, mỗi dòng chứa $a_i, b_i, s_i, f_i$ $(|a_i|, |b_i| \le 10^9;\ 0 < s_i < f_i < 10^9)$.

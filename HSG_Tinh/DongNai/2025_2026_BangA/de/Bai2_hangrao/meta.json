@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-dong-nai-2026-a-hangrao",
+ "title": "Hàng rào",
+ "code": "HANGRAO",
+ "label": "Bài 2",
+ "exam_points": 5,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "K": {
+    "min": 1,
+    "max": 1000000000000000000
+   },
+   "N": {
+    "min": 1,
+    "max": 1000000000
+   }
+  }
+ }
+}

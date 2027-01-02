@@ -1,0 +1,2 @@
+- Dòng đầu chứa số nguyên dương $N$ $(N \le 10^6)$.
+- Dòng thứ hai chứa $a_1, \ldots, a_N$ $(1 \le a_i \le 10^9)$.

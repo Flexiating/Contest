@@ -1,0 +1,2 @@
+- Dòng đầu chứa ba số nguyên $N, U, V$ $(1 \le U \le V \le N \le 10^5)$.
+- Dòng thứ hai chứa $A_1, \ldots, A_N$ $(|A_i| \le 10^9)$.

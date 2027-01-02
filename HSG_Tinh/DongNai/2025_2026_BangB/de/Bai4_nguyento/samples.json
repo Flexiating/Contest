@@ -1,0 +1,7 @@
+[
+ {
+  "input": "3 20\n",
+  "output": "39\n",
+  "explanation": "Các số nguyên tố là $3, 5, 7, 11, 13, 17, 19$."
+ }
+]

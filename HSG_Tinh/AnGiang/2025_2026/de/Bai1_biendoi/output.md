@@ -1,0 +1,2 @@
+- Dòng đầu là dãy sau bước 1, theo thứ tự ban đầu.
+- Dòng thứ hai là dãy sau bước 2.

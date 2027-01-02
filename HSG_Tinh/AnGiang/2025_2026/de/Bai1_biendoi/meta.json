@@ -1,0 +1,22 @@
+{
+ "slug": "hsg-an-giang-2026-biendoi",
+ "title": "Biến đổi",
+ "code": "BIENDOI",
+ "label": "Bài 1",
+ "exam_points": 6,
+ "time_limit_ms": 1000,
+ "memory_limit_mb": 256,
+ "checker": "tokens",
+ "constraints": {
+  "variables": {
+   "N": {
+    "min": 1,
+    "max": 1000000
+   },
+   "A_i": {
+    "min": 1,
+    "max": 100000000
+   }
+  }
+ }
+}
